@@ -1,0 +1,1095 @@
+\documentclass[a4paper]{article}
+\usepackage[utf8]{inputenc}  % Umlaute
+\usepackage{amsmath}         % Mathematische Symbole und Umgebungen
+\usepackage{graphicx}        % Bilder
+\usepackage{hyperref}        % Hyperlinks 
+\usepackage{booktabs}        % Tabellen
+\usepackage{listings}        % Zum Darstellen von Code + Anhänge
+\usepackage[ngerman]{babel}  % Deutsche Sprache
+\usepackage{minted}  
+\usepackage{cite}
+\usepackage[T1]{fontenc}
+\usepackage{xcolor}  % Syntax-Highlighting 
+
+
+
+\title{Projekt: Reach-IT}
+\author{Marlene Winter, Andreas Gröber}
+\date{\today}  
+
+\begin{document}
+
+\maketitle  % Generiert den Titel, basierend auf \title, \author und \date
+
+\newpage
+
+\tableofcontents  % Inhaltsverzeichnis automatisch erstellen
+\newpage          % Seitenumbruch nach dem Inhaltsverzeichnis
+\section{Motivation und Ausgangslage}
+\sloppy
+
+\subsection {Motivation}
+Heutzutage sind Städte und Regionen durch ein engmaschiges Netz aus Straßen, Bahnverbindungen und weiteren Verkehrsinfrastrukturen miteinander verknüpft. Von wesentlicher Bedeutung ist dabei die Erreichbarkeit, da sie sowohl innerhalb einzelner urbaner Gebiete als auch zwischen verschiedenen Standorten in Deutschland eine entscheidende Bedeutung für Mobilität, wirtschaftliche Entwicklungen und gesellschaftliche Partizipation besitzt. In der Graphentheorie gilt ein Knoten als erreichbar, wenn eine Verbindung von einem Startknoten zu diesem Knoten existiert, fehlt eine solche Verbindung, so ist der Knoten nicht erreichbar. \cite{WikipediaMitwirkende2024}
+\newline
+
+
+Besonders im öffentlichen Nah- und Fernverkehr stellt sich die Frage, 
+welche Verkehrsknoten besonders gut erreichbar sind und welche Herausforderungen entstehen. 
+Dabei ist insbesondere für die Verwaltung von Interesse, 
+welche Konsequenzen solche Änderungen im Verkehrsnetz auf die Erreichbarkeit haben, da solche Veränderungen unmittelbare Auswirkungen auf die Verkehrsplanung, Infrastrukturinvestitionen und das Leben der Bevölkerung haben. Durch eine Analyse der Erreichbarkeit können Engpässe vermieden werden und langfristige Verbesserungen in der Verkehrsinfrastruktur entwickelt werden.
+Ein aktuelles Beispiel hierfür ist der Einsturz der Carola-Brücke in Dresden am 11.09.2024\cite{MDR2024},
+ der eine erhebliche Umstrukturierung des Verkehrs zur Folge hatte. 
+Der plötzliche Ausfall einer zentralen Verbindung über die Elbe führte dazu, 
+dass alternative Routen verstärkt genutzt werden, 
+andere Verkehrsknoten plötzlich überlastet sind und die Reisezeiten sich für viele Verkehrsteilnehmer/-innen signifikant verlängern. 
+Die Erreichbarkeit einer ganzen Stadt wird durch das Fehlen einer einzigen Brücke stark beeinträchtigt.
+\newline
+Das Ziel des Projekts Reach-IT ist es auf Basis von Daten des DELFI e.V \cite{DELFI}, 
+die Erreichbarkeit verschiedener Verkehrsknoten (z.B. Bahnhöfen, Straßenbahn- und Bus-Haltestellen) zu vergleichen. 
+Und diese wenn möglich, mit einem Punktesystem oder auf einer Rangliste zu bewerten. 
+\newline
+Ein Ansatz zur Bestimmung der Bedeutung einzelner Knoten in einem Netzwerk (Graphennetzwerk) ist der Pagerank-Algorithmus, 
+der ursprünglich zur Bewertung der Relevanz von Websites entwickelt wurde\cite{Wolters2011/2012}. 
+Übertragen auf Verkehrsnetze kann dieser Algorithmus helfen, 
+die Erreichbarkeit von Bahnhöfen, Straßenbahn- und Bushaltestellen nicht nur lokal innerhalb einer Stadt, 
+sondern auch im gesamten Verkehrsnetz Deutschlands zu quantifizieren. 
+Dabei fließen sowohl die Anzahl der Verbindungen, 
+als auch Faktoren wie Taktung, Fahrtzeiten und alternative Routen in die Bewertung mit ein.
+\newpage
+
+
+\subsection{gegebene Datensätze}
+Die bereitgestellten Datensätze befinden sich in einem Neo4J-Datenbanksystem, das zwei Datenbanken (Knoten [Verkehrsknoten],Kanten[existierende Verbindung zwischen 2 Knoten]) enthält:
+\begin{enumerate}
+    \item Knoten-Datenbank mit Attributen:
+    \begin{enumerate}
+        \item Knoten-ID
+        \item Knoten-Name
+        \item Longitude (Längengrad)
+        \item Latitude (Breitengrad)
+        \item Vorhandener Pagerank-Wert (ohne Gewichtung der Kanten)
+    \end{enumerate}
+    \item Kanten-Datenbank mit Attributen:
+    \begin{enumerate}
+        \item Quell-Knotenname
+        \item Quell-Knoten-ID
+        \item Ziel-Knotenname
+        \item Ziel-Knoten-ID
+        \item Relationship-Properties (ein Zeitplan der Verkehrsverbindungen dieser Kante)
+    \end{enumerate}
+\end{enumerate}
+
+\begin{verbatim}
+    Ein Beispiel Knoten-Datensatz:
+    ID    Name                    Längengrad  Breitengrad  Pagerank
+    129   Dresden Zwinglistraße   13.7        51.0         1.240
+\end{verbatim}
+
+\begin{verbatim}
+    Ein Beispiel Kanten-Datensatz:
+    ID1   Name1                      ID2   Name2                Properties
+    13    Dresden Pirnaischer Platz  29    Dresden Albertplatz  Timetable: Anhang A
+    \end{verbatim}
+
+\newpage
+    
+\subsection{Forschungsfragen}
+
+    \begin{enumerate}
+        \item Wie kann der Pagerank-Algorithmus so angepasst werden, dass er für urbane Verkehrsnetzwerke geeignet ist?
+        \item Welche Aussagekraft besitzt der Pagerank-Wert in einem Verkehrsnetzwerk? Inwiefern lassen sich Pagerank-Werte interpretieren und mit realen Verkehrsflüssen in Verbindung bringen?
+        \item Welche Methoden existieren, um verschiedene Pagerank-Ranglisten miteinander zu vergleichen? Welche quantitativen und qualitativen Metriken sind hierfür geeignet, und wie können Visualisierungen dabei unterstützen?
+        \item Wie lassen sich unterschiedliche Verkehrsmittel wie Bus und Zug in den Pagerank-Algorithmus integrieren? Ist eine gemeinsame Betrachtung über Gewichtungen und Modifikatoren sinnvoll, oder sollten verschiedene Verkehrsmittel getrennt betrachtet werden?
+        \item Unterscheidet sich die Berechnung des Pagerank-Algorithmus in Neo4j \cite{neo4j} von der klassischen Variante \cite{wikipedia}? Falls ja, welche Auswirkungen haben diese Unterschiede auf die resultierenden Ranglisten?
+        \item Welche Abweichungen bestehen zwischen dem Random Hopper Algorithmus (dem zufälligen Benutzen von Verkehrsmitteln innerhalb eines Netzwerkes, ausgeführt in) und den verschiedenen Pagerank-Ansätzen?
+        \item Wie kann eine vollständige Pagerank-Rangliste für alle relevanten Knoten erstellt werden, insbesondere für solche mit dem Präfix „Dresden“ oder „DD“?
+    \end{enumerate}
+
+    \newpage
+
+\subsection{Aufbau der folgenden Kapitel}
+
+Die folgenden Kapitel untersuchen die Anwendung verschiedener
+ Pagerank-Varianten zur Analyse eines öffentlichen Verkehrsnetzwerks. 
+ Der Schwerpunkt liegt auf der Bewertung von Haltestellen anhand ihrer berechneten Erreichbarkeit. Das weitere Paper ist in folgende Abschnitte gegliedert:
+
+\begin{itemize}
+    
+    \item \textbf{Kapitel 2: Grundlagen und Vorgehen} \\
+    In diesem Kapitel werden zunächst Anpassungen an unserem Modell erläutert. Danach werden die Algorithmen vorgestellt,
+    die zur Berechnung der Wertigkeit, der Knoten verwendet werden. Welche im Anschluss ab 2.5.1 konkret auf unser Datenmodell angewendet werden.
+    Am Ende des Kapitels befindet sich noch eine kurze Betrachtung über die Vergleichbarkeit mehrerer Ranglisten, insbesondere der Pagerank-Ranglisten.
+    \item \textbf{Kapitel 3: Ergebnisse} \\
+    Kapitel 3 präsentiert die Ergebnisse der durchgeführten Analysen und Berechnungen. Zunächst werden die Pagerank-Werte für das untersuchte Netzwerk ausgegeben und interpretiert. 
+    Anschließend werden die Auswirkungen von Modifikationen am Netzwerk, wie dem Entfernen einzelner Kanten, untersucht und grafisch dargestellt.
+    Ein weiterer Schwerpunkt liegt auf den Ergebnissen des Random Hopper-Algorithmus, 
+    der die Erreichbarkeit von Knoten auf Basis zufälliger Bewegungsmuster bewertet. 
+    Abschließend wird die Heatmap als Form der grafischen Veranschaulichung vorgestellt
+    \item \textbf{Kapitel 4 Mögliche Erweiterungen} \\
+    In diesem Kapitel befindet sich eine kurze tabellarische Übersicht über denkbare Erweiterungen dieses Projekts, 
+    für die unsere zeitlichen Mittel nicht ausreichten.
+    \item \textbf{Kapitel 5: Neo4j Abfragen und Python-Programme}\\
+    Dieses Kapitel fasst kurz kritische Abschnitte innerhalb der verwendeten Neo4j Abfragen zusammen. 
+    Zudem werden Abhängigkeiten und die generelle Funktionsweise der Python-Programme dokumentiert.
+\end{itemize}
+
+\newpage 
+
+\section{Grundlagen und Vorgehen}
+
+    \subsection{Definition Erreichbarkeit}
+    Erreichbarkeit bezeichnet die Möglichkeit, einen beliebigen Knoten im Netzwerk zu erreichen, basierend auf der Struktur des gesamten Netzwerks.
+    \subsection{Modellanpassungen}
+    \subsubsection{Anpassungen am Neo4j Netzwerk}
+    \begin{enumerate}
+        \item Kanten, die denselben Start- und Zielknoten haben, werden entfernt.
+        \item Knoten, die auf den ersten Blick falsche Daten enthalten, werden entfernt.
+              Dazu zählen z.B. Knoten mit den Koordinaten (0.0,0.0) oder Knoten, die keine Verbindungen zu anderen Knoten haben.
+        \item Der in Neo4j implementierte Pagerank führt zwar nicht zu denselben Pagerank-Werten wie der allgemein bekannte Pagerank-Algorithmus, 
+        jedoch gehen wir davon aus, dass die entstandenen Ranglisten gleich sind.
+
+    \end{enumerate}
+    \subsubsection{Anpassung an Parameter für die Pagerank-Berechnung}
+    \begin{enumerate}
+    \item Die Distanzen werden als Luftlinie gemessen, diese korreliert jedoch stark schwankend zu den reellen Distanzen zwischen den Knoten. 
+    In der ``Rail Accessibility in Germany'' (F.Wenner,2020)\cite{rail_accessibility}, wurden reelle Distanzen gegenüber Luftlinien Distanzen von Bahnstrecken betrachtet. 
+    Man kann erkennen das beim Bahnverkehr Abweichungen von bis zu 65 Prozent entstehen können. 
+    Innerhalb von Dresden sind die Unterschiede jedoch kaum merkbar.
+    \item Falls Abfahrts- und Ankunftszeit gleich sind, werden 30 Sekunden zwischen Anfahrt und Abfahrt gesetzt (für die Berechnung der gewichteten Kanten relevant)
+    \end{enumerate}
+
+\newpage
+
+\subsection{Einführung in den Pagerank-Algorithmus}
+
+	Der Pagerank-Algorithmus findet maßgeblich seine Anwendung bei der Wichtung von Webseiten. 
+    Anhand von Verlinkungen auf eine Webseite wird mithilfe des Pagerank-Algorithmus die Wichtigkeit einer Webseite bestimmt. Eine Webseite, die von vielen anderen hoch bewerteten Seiten referenziert wird, erhält einen höheren Pagerank-Wert, da dies als Indikator für deren Bedeutung innerhalb des Netzwerks interpretiert wird.
+    Ein Knoten wird also anhand seiner "Verbindungen" gewertet. 
+    Dieses Prinzip wenden wir in dieser Arbeit an, um die Erreichbarkeit von Verkehrsknoten zu bestimmen und zu vergleichen. 
+
+Der Pagerank ist wie folgt definiert\cite{Wolters2011/2012}:
+\[
+P(i) = (1 - d) \cdot \frac{1}{N} + d \cdot \sum_{j \in M(i)} \frac{P(j)}{N_j} 
+\]
+mit\newline
+  \( P(i) \) ... Pagerank-Wert des Knotens \( i \). \newline
+  \( d \) ... Dämpfungsfaktor mit \( 0 \leq d \leq 1 \) (üblich ist \( d = 0.85 \)).\newline
+  \( N \) ... Anzahl der Knoten im Netzwerk.\newline
+  \( M(i) \) ... Menge der Knoten, die auf \( i \) verlinken.\newline
+  \( N_j \) ... Anzahl der ausgehenden Verbindungen von Knoten \( j \).\newline
+
+Der Dämpfungsfaktor  beeinflusst die Gewichtung der Knoten, indem er zufällige Sprünge innerhalb des Netzwerks simuliert. Ein Wert von 0.85 hat sich empirisch als angemessen erwiesen \cite{Wolters2011/2012}. Dadurch werden Knoten mit wenigen eingehenden Links nicht ausgeschlossen und eine unkontrollierte Akkumulation von Gewichtungen verhindert. Der Faktor modelliert das reale Nutzerverhalten, indem er die Wahrscheinlichkeit beschreibt, mit der ein Nutzer einem Link folgt oder zufällig zu einem anderen Knoten wechselt \cite{Tortosa2021}.
+
+Der Pagerank-Algorithmus kann als zufälliges Surfen im Internet verstanden werden \cite{neo4j}. 
+Ein Nutzer beginnt auf einer zufälligen Webseite und folgt mit einer gewissen Wahrscheinlichkeit einem ausgehenden Link. 
+Mit der Wahrscheinlichkeit  \(  1-d  \) springt er zu einer zufälligen Seite. 
+Dadurch entsteht eine stationäre Verteilung der Wahrscheinlichkeit, 
+dass sich ein Nutzer auf einer bestimmten Seite befindet, die als deren "Wichtigkeit" interpretiert wird.
+\newline
+\newline
+Mathematisch gesehen handelt es sich bei einem Netzwerk um einen gerichteten Graphen, 
+wobei die Menge der Knoten (z.B. Webseiten bzw. Verkehrsknoten) und die Menge der gerichteten Kanten (z.B. Links bzw. Straßenverbindungen) ist.
+Der Pagerank-Wert eines Knotens ergibt sich aus der iterativen Berechnung über die ein- und ausgehenden Kanten \cite{Tortosa2021}.
+\newline
+
+\newpage
+
+\subsection{Einführung in das Prinzip des Random Hopper}
+Das Konzept des Random Hopper beschreibt eine zufällige Bewegung innerhalb eines Netzwerks. 
+Dabei kombiniert es zwei Mechanismen: zufällige Übergänge zu benachbarten Knoten und gelegentliche Sprünge zu beliebigen Knoten. \cite{Wolters2011/2012}. 
+Der Random Hopper funktioniert ähnlich wie ein Nutzer, der zufällig die Links auf Webseiten anklickt. 
+ Nach einer bestimmten Anzahl an Übergängen springt er zufällig zu einer anderen Seite, um nicht in einem begrenzten Bereich des Netzwerks gefangen zu bleiben. 
+Dies verhindert zyklisches Verhalten und sorgt dafür, dass alle Knoten im Netzwerk mit einer Mindestwahrscheinlichkeit berücksichtigt werden \cite{Bowater2023}.
+Die Wahrscheinlichkeit für diese Sprünge wird durch die Konstante \(d\) bestimmt \cite{Wolters2011/2012}. 
+
+
+Ein bekanntes Problem in diesem Zusammenhang sind sogenannte Dead-Ends, 
+also Knoten ohne ausgehende Verbindungen. Wenn der Random Hopper auf einen solchen Knoten trifft, 
+gibt es keine natürliche Weiterbewegung innerhalb des Netzwerks. 
+Um dieses Problem zu beheben, wird entweder ein zufälliger Sprung zu einem anderen Knoten im Netzwerk durchgeführt oder die Wahrscheinlichkeitsverteilung wird so angepasst,
+dass der Algorithmus weiterhin konsistent bleibt und nicht in einer Sackgasse endet \cite{Bowater2023}. \newline 
+
+\newpage
+
+\subsection{Vorgehen}
+Die gesamte Datenbank umfasst 308576 Knoten und 764292 Kanten, 
+was eine direkte Analyse erschwert. 
+Daher beschränken wir uns zunächst auf die Knoten aus Dresden (mit dem Präfix ``DD'' oder ``Dresden''), 
+wodurch die Anzahl auf etwa 670 Knoten und 1550 Kanten reduziert wird. 
+Dieser fokussierte Datenausschnitt ermöglicht eine gezieltere Analyse und eine bessere Einordnung der Ergebnisse.
+\\
+Darauffolgend sehen wir vor dieselben Berechnungen und Programme für alle Knoten der Datenbank zu nutzen.
+\subsubsection{Pagerank über gewichtete Kanten}
+Da der Pagerank-Algorithmus für Google als Web-Suchmaschine entwickelt wurde und nicht für urbane Netzwerke, 
+müssen wir beachten, 
+dass die räumliche Nähe der Haltestellen in der echten Welt nicht vom Algorithmus an sich beachtet wird.
+Da diese jedoch wesentlich für unsere Betrachtung ist,
+müssen wir die Gewichte der Kanten über Attribute so anpassen, 
+dass eine ``gute``(kurze, schnelle, häufig verfügbare) Verbindung ein größeres 
+Kantengewicht besitzt als eine ``schlechte`` (lange, langsam, unregelmäßig verfügbare) Verbindung.
+\\
+Um die Knoten zu bewerten verwenden wir vorerst den gewichteten Pagerank-Algorithmus, der von Neo4J bereitgestellt wird \cite{neo4j},
+mit einem d-Wert von 0.85.
+\\
+\\
+Um möglichst nahe an unserer Definition von Erreichbarkeit zu sein, berechnet sich das Gewicht der Kanten wie folgt:
+
+\[
+Gewicht_{uv} = \frac{\text{Distanz}(u,v)}{t_{\text{arit}}(u, v)} \times f(u,v)
+\]
+mit  \\
+\textbf{\(Distanz(u,v)\)}: die Länge der Strecke zwischen \( u \) und \( v \), \\
+\textbf{\( t_{\text{arit}}(u,v) \)}: die mittlere Fahrtzeit von \( u \) nach \( v \), \\
+\textbf{\( f(u,v) \)}: die Anzahl der Fahrten pro Stunde von \( u \) nach \( v \) \\
+\\
+
+Um Fehler beim berechnen des Pageranks in Neo4j zu vermeiden 
+und die physikalischen Einheiten zu normalisieren, ist die genaue Berechnung wie folgt:
+\[
+Gewicht_{uv} = 60/1000 \times \frac{\text{Distanz}}{\frac{1}{n} \sum_{i=1}^{n} {((a_i - d_i+1440) mod 1440)}} \times \frac{n}{24}
+\] 
+mit \\
+d.. Startzeit \\
+a.. Ankunftszeit \\
+i.. Aktueller Eintrag im timetable der Kantendatenbank \\
+n.. Summe aller Einträge im timetable \\
+Distanz.. die Distanz zwischen u und v in Metern (diese wird durch eine Neo4j-Spatial Funktion berechnet\cite{neo4jspatial}) \\
+
+
+Die Modulo-Berechnung ist notwendig, da d größere Werte als a annehmen kann (beim Nacht-Tag-Wechsel). 
+Zudem können in Neo4j nur positive Werte fehlerfrei mit der Modulo-Operation berechnet werden. 
+Die Konstruktion \textbf{\((a_i - d_i+1440) mod 1440\)} ist daher bei der Berechnung der mittleren Fahrtzeit erforderlich.
+\\
+Zudem wird in Neo4J eine unübliche Berechnung des Pageranks verwendet, die nicht normalisierte Werte erzeugt. 
+Dadurch bilden diese Pagerank-Werte keine als Aufenthaltswahrscheinlichkeit interpretierbaren Werte. 
+Allerdings lassen sich über den Befehl ``scale'' Anpassungen an der Normalisierung der Werte vornehmen \cite{gdsscale}. 
+
+\newpage
+
+\subsubsection{Pagerank über große Anzahl randomwalks}
+
+%1. so rechnen, dass es jedes mal neu bestimmt
+%-> mit übergangsmatrizen
+%-> 2 wege des umgangs mit dead ends
+Als erster Ansatz zur Simulation des Random Hopper wird ein zufälliger Knoten im Netzwerk als Startpunkt gewählt. Anschließend werden die möglichen Verbindungen des Knotens anhand der vorhandenen Daten ermittelt, und eine der möglichen Verbindungen wird zufällig als nächste ausgewählt. So wandert der Random Hopper von Knoten zu Knoten bzw. von Haltestelle zu Haltestelle. Dabei wird jedoch nicht berücksichtigt, ob der Random Hopper das Verkehrsmittel wechselt oder nicht.
+\\
+Mit zunehmender Anzahl an Iterationen stieg die benötigte Rechenleistung erheblich, was die Ausführungszeit des Programms verlängerte. Daher wurde das Vorgehen angepasst:
+\\
+Anstatt in jeder Iteration die möglichen Verbindungen eines Knotens neu zu bestimmen, wird nun zu Beginn der Simulation eine Übergangsmatrix mit allen möglichen Verbindungen erstellt.  Diese Matrix wird zeilenweise normalisiert, sodass sie Wahrscheinlichkeiten für den Übergang von einem Knoten zu einem anderen beschreibt.  Der Random Hopper startet erneut zufällig an einem Knoten und folgt für jede Iteration folgendem Verfahren:
+\begin{itemize}
+\item Mit einer Wahrscheinlichkeit von \(d\) wird einer der Nachbarknoten des aktuellen Knotens als nächster Knoten ausgewählt.
+\item Mit einer Wahrscheinlichkeit von \(1-d\) wird ein zufälliger Knoten im Netzwerk gewählt.
+\end{itemize}
+
+Zur Bestimmung des Pagerank werden die Besuche eines Knotens gezählt. Durch Normalisierung dieser Werte auf eine Summe von 1 erhält man vergleichbare Pagerank-Werte.
+
+
+\newpage
+
+\subsubsection{Vergleich mehrerer Pagerankwerte}
+    Durch die vorher beschriebenen Verfahren erhalten wir für jeden Knoten mehrere Pagerank Werte. Um diese zu vergleichen, werden aus den jeweiligen 
+    Pagerankwerten jeweils eine Rangliste erstellt. 
+    Der höchste Pagerankwert erhält die Ranglistenposition 1, der niedrigste Pagerankwert die Position, die der Anzahl eingegebener Knoten entspricht.
+     \\
+    Wir berechnen nun an jedem Knoten die Differenz der Pagerank Werte und addieren diese über die alle Knoten auf um auf einen Wert auf um auf ein ''totaldiff'' zu kommen 
+    
+    \[
+    \Delta_{\text{PR}} = \sum_{i=1}^N \left| \text{PR}_i^{(1)} - \text{PR}_i^{(2)} \right|
+    \]
+
+    oder schauen uns die Differenz an jedem Knoten einzeln an (in 3.1 und 3.2 ausgeführt). \\
+    Der Wert von totaldiff stellt einen quantitativen Vergleichswert dar.
+    \\
+    \\
+    Ist ein \textbf{\(\Delta_{\text{PR}} \)} größer als ein anderes (zu der gleichen Bezugsrangliste), lässt sich daraus schließen, dass die Werte Stärker abweichen.
+    Daraus folgt, dass die Modifikation an dem Netzwerk eine stärkere Auswirkung auf die Basis-Daten haben als die Modifikation die ein kleineres
+    \textbf{\(\Delta_{\text{PR}} \)} aufweist.
+    \\
+    \\
+    Der totaldiff-Wert ist jedoch nur quantitativ zu betrachten, da er nicht beachtet, bei welchen Knoten die Abweichungen entstehen.
+
+   
+
+\newpage
+    
+\section{Ergebnisse}
+   \subsection{Ausgabe der Pagerank Werte und Interpretation}
+     Durch die veränderten Pagerank Werte lassen sich mindestens 2 Ranglisten ausgeben. 
+     In dem folgenden Segment eine mit ungewichteten Kanten und eine mit gewichteten.
+     Aus diesen beiden kann man für jeden Knoten die Differenz bilden, um zu sehen, 
+     welche Knoten die größten Unterschiede durch die Modifikation aufweisen.
+    \\
+    \\
+    Hier nun jeweils die ersten 5 Datensätze der Pageranks zur Veranschaulichung
+    \begin{verbatim}
+    ungweichtete Kanten    Name                                     Pagerank_ungewichtet
+    0                1                    Dresden Tharandter Straße      3.573752
+    1                2                    Dresden Altenberger Straße     2.723585
+    2                3                    Dresden Albertplatz            2.596961
+    3                4                    Dresden Pirnaischer Platz      2.581230
+    4                5                    Dresden Waldschlößchen         2.509250
+
+    gewichtete Kanten      Name                                     Pagerank_gewichtet
+    0              1                   Dresden-Neustadt                  3.987786
+    1              2                   Dresden Tharandter Straße         3.404445
+    2              3                   Dresden Meußlitzer Straße         3.085994
+    3              4                   Dresden Trachenberger Platz       3.022473
+    4              5                   Dresden Pirnaischer Platz         2.933016
+
+    Rangdifferenzen - Größte Differenzen:
+    die größten "Gewinner" im Vergleich zu den ungewichteten Pagerank-Werten
+    Name                     Rank_ungewichtet  Rank_gewichtet   Rank_Diff
+    Dresden Merianplatz            567           44        523
+    Dresden Reichenbachstraße      517            7        510
+    Dresden Industriegelände       491           19        472
+    Dresden Mordgrundbrücke        487           41        446
+    Dresden Gewerbegebiet Kaditz   542          104        438
+        
+    Rangdifferenzen - Größte negative Differenzen:
+    Name                        Rank_ungewichtet   Rank_gewichtet  Rank_Diff
+    Dresden Hbf (Strehlener Str.)       81          650       -569
+    Dresden Tatzberg                    135         660       -525
+    Dresden Helmholtzstraße             117         587       -470
+    Dresden Baudissinstraße             164         626       -462
+    Dresden Waldschlößchenstraße        85          546       -461    
+    \end{verbatim}
+
+    \newpage
+    Aus den Daten geht hervor, dass der ungewichtete Pagerank überwiegend Knoten hoch bewertet die einen hohen Knotengrad aufweisen. \\
+    Der gewichtete Pagerank bewertet hingegen  Knoten hoch, 
+    die Kantenverbindungen (möglichst viele) mit hoher Frequenz von Fahrten mit niedriger Fahrtzeit besitzen. 
+     \\
+     \\
+     Im nächsten Plot ist die Differenz aus den zwei Pagerankwerten (gewichtet und ungewichtet) aus dem Dresden Netzwerk, im Vergleich zu einer zufälligen 
+     Rangdifferenz (zufällige Permutation über alle 681 Werte und Vergleich dieser) abgebildet. Die Werte sind geordnet, und beziehen sich nicht auf dieselben Indizes, das heißt sie sind von klein nach groß sortiert. 
+     Die Y-Achse spiegelt die absolut Werte der Rangdifferenz wieder. \\
+     Durch die Berechnung der Rangdifferenzen welche in 2.5.3 erläutert wurde, bildet das Integral der Kurve den Wert  \[  \Delta_{\text{PR}}  \] (aus 2.5.3) ab.
+    \\
+    \\
+    Grundsätzlich weisen beide Kurven eine ähnliche Struktur auf. 
+    Da sich aber in unserem Datensatz noch einige isolierte Knoten (die auf beiden Ranglisten nahezu identisch sind) befinden 
+    und einige mit sehr wenigen Verbindungen (z.B. die Fährenhaltestellen) sich
+    kaum verändern, weist die grüne Kurve aus dem Datensatz relativ viele kleine Werte bei der Abweichung auf. 
+    Ob andere Pagerank-Vergleiche ebenfalls diese Kurvenform aufweisen bleibt zu überprüfen.
+    \\
+    \\
+    Generell gibt die Kurvensteigung Auskunft darüber, wie stark und häufig sich die Werte an den einzelnen Indizes unterscheiden. Sie könnte deshalb eine Grundlage für eine Aussage über die Ähnlichkeit zweier Ranglisten bilden.
+
+    \begin{figure}[h!]
+        \centering
+        \includegraphics[width=0.8\textwidth]{Bilder/2graphen.png}
+        \caption{Vergleich von zwei Ranglisten.}
+        \label{fig:Graphen_vgl}
+    \end{figure}
+
+    \newpage
+
+    \subsection{Grafische Darstellung von mehreren Ranglisten Differenzen}
+    Aus den Rangdifferenzen (zu einer Referenz-Rangliste) mehrerer Ranglisten lässt sich auf jedem Knoten ein Verhältnis darstellen, 
+    welches ausdrückt, wie stark sich das jeweilige Szenario (der veränderte Pagerank im Bezug auf die Referenz-Rangliste) 
+    in Abhängigkeit der anderen Szenarios ausdrückt. 
+    Ein Beispiel hierfür ist die nächste Abbildung, 
+    in der einige Knoten aus Dresden dargestellt sind. 
+    In jedem Szenario (Blau, Grün, Rot) fehlt jeweils eine Kante, die in der Realität einer Brücke entsprechen würde. 
+    Abgesehen davon, ist das verwendete Netzwerk sowie der verwendende Pagerank-Algorithmus identisch.
+    \\
+    Wenn man diese Verhältnisse in der folgenden Abbildung aufreiht, 
+    entsteht ein Diagramm, 
+    aus dem sich ablesen lässt, 
+    wie groß die relativen Einflüsse der einzelnen Szenarien auf die Gesamtbetrachtung sind.
+    \\
+    \\
+    Bei Interesse an einzelnen Knoten können diese anhand der Beschriftung auf der x-Achse genauer betrachtet werden. 
+    Zudem ist es in der gezeigten Variante möglich, 
+    die absoluten Werte der Ranglistendifferenz in den jeweiligen Balkensegmenten anzuzeigen.
+
+    \begin{figure}[h!]
+        \centering
+        \begin{minipage}{0.49\textwidth}
+            \centering
+            \includegraphics[width=\textwidth, height=8cm, keepaspectratio]{Bilder/brückenvgl_dd.png}
+            \caption{Ausschnitt des Plots, x-Achse: Knotenname | y-Achse: Prozentuale Differenz zur Gesamtdifferenz. 
+                     Grün: Albertbrücke fehlt, Blau: Waldschlösschenbrücke fehlt, Rot: Carolabrücke fehlt}
+            \label{fig:brückenvergleich_dresden1}
+        \end{minipage}
+        \hfill
+        \begin{minipage}{0.49\textwidth}
+            \centering
+            \includegraphics[width=\textwidth, height=10cm, keepaspectratio]{Bilder/brückenvgl_dd2.png}
+            \caption{Vergrößerter Ausschnitt}
+            \label{fig:brückenvergleich_dresden2}
+        \end{minipage}
+    \end{figure}
+        
+    
+
+    \newpage
+ 
+
+    \subsection{Randomwalk Ergebnisse}
+
+Bei der Simulation des Random Hopper, mit einem Dämpfungsfaktor von 0.85, kamen, wie in 3.1, Ranglisten der Pagerank-Werte heraus. Während in Abschnitt 3.1 zwei verschiedene Varianten des Pagerank-Algorithmus – eine mit ungewichteten Kanten (ungewichteter Pagerank) und eine mit gewichteten Kanten (gewichteter Pagerank) – betrachtet wurden, zeigt die aktuelle Analyse die Ergebnisse des Random Hopper, der zufällige Pfade durch das Netzwerk verfolgt.
+
+Exemplarisch sind die ersten fünf Knoten der Rangliste dargestellt:
+
+\begin{verbatim}
+    Rank     Name                   
+    0           Dresden Tharandter Straße    
+    1           Dresden Zschertnitzer Straße   
+    2           Dresden Postplatz         
+    3           Dresden Liststraße     
+    4           Dresden Schillerplatz        
+\end{verbatim}
+
+Im Vergleich zu den höchsten Pagerank-Werten aus Abschnitt 3.1 fällt bereits auf, dass abgesehen von der Tharandter Straße, keine gleichen Knoten aufgelistet sind. Dennoch zeigt die folgende Abbildung, dass diese Knoten unter den 30 höchst gewerteten Knoten des Randomwalk-Algorithmus zu finden sind. Die Abbildung \ref{fig:randomwalk_alpha85} visualisiert die Top 30 Knoten nach Random Hopper Pagerank. Besonders auffällig ist die weiterhin hohe Platzierung der Haltestelle Dresden Tharandter Straße, die sowohl in der ungewicheten als auch in der gewicheten Pagerank-Liste in Abschnitt 3.1 weit oben rangierte. Dies bestätigt, dass diese Haltestelle eine zentrale Rolle im Netzwerk spielt.
+Allerdings gibt es einige Unterschiede zwischen den Methoden: In Abschnitt 3.1 waren Knoten wie Dresden Altenberger Straße und Dresden Albertplatz unter den höchstbewerteten, während sie beim Random Hopper nicht in den obersten Positionen auftauchen. Stattdessen rückt die Haltestelle Dresden Zschertnitzer Straße auf den zweiten Platz der Randomwalk-Liste. Daraus lässt sich schließen, dass der Random Hopper eine andere Priorisierung vornimmt als der ursprüngliche und der gewichtete Algorithmus aus Abschnitt 3.1.
+
+ \begin{figure}[h!]
+        \centering
+        \includegraphics[width=0.9\textwidth]{Bilder/randomwalker_alpha85_darstellung.png}
+        \caption{Top 30 Ränke des Randomwalk - Vergrößerte Darstellung im \hyperref[sec:randomwalkanhang]{Anhang E}}
+        \label{fig:randomwalk_alpha85}
+    \end{figure}
+
+Die Unterschiede zwischen den Ranglisten sind vermutlich auf den Fahrplan zurückzuführen, der den Random Hopper einschränkt. Bei Änderungen im Fahrplan sind dadurch auch Veränderungen in der Erreichbarkeit der Knoten wahrscheinlich. Beispielsweise würde eine Anpassung der Fahrzeiten, bei gleichbleibender Anzahl an Fahrten, die Erreichbarkeit der Knoten im Random Hopper beeinflussen, während sie den ursprünglichen oder den gewichteten Pagerank kaum verändern würde. Der gewichtete Pagerank hängt zwar unter anderem von den Anzahlen der Fahrten pro Stunde ab, jedoch nicht von den konkreten Fahrzeiten.
+
+\newpage 
+
+Ein entscheidender Faktor bei der Simulation des Random Hopper ist die Anzahl der Durchläufe. Erst durch eine hohe Anzahl von Durchläufen erhält man stabile  und aussagekräftige Ergebnisse zur Erreichbarkeit der Knoten.Wird hingegen nur eine geringe Anzahl an Durchläufen durchgeführt, erhält man eine vollkommen andere Rangliste. Exemplarisch zeigt eine einzelne Durchführung folgende Rangliste:
+
+
+\begin{verbatim}
+    Rank     Name                   
+    0           Dresden Julius-Vahlteich-Str
+    1           Dresden Hellerhofstraße
+    2           Dresden Flughafenstraße         
+    3           Dresden Lohrmannstraße     
+    4           Dresden Universitätsklinikum        
+\end{verbatim}
+
+Es handelt sich um eine zufällige Rangfolge. Da der Random Hopper bei einem zufälligen Knoten im Netzwerk beginnt und nur wenige Schritte geht, besucht er nur einen Teil der Knoten und wertet diesen folglich eine überproportionale Erreichbarkeit zu. Bei einer nächsten Simulation mit der selben Anzahl an Durchläufen sieht diese komplett anders aus. 
+Es braucht eine sehr hohe Anzahl an Durchläufen um stabile Ergebnisse zu erzeugen. Die hier präsentierten Ergebnisse wurden zwar bereits mit einer hohen Anzahl an Durchläufen erzeugt, jedoch gibt es hier auf noch minimale Unterschiede zwischen den Durchläufen, vor allem bei den niedrig platzierten Knoten. Diese werden kaum durch den Random Hopper besucht, da sie bspw. am Rand des Netzwerks liegen und so zufällig besucht oder nicht besucht werden. Aufgrund der Rechenleistung konnten keine genaueren Ergebnisse ermittelt werden. In Zukunft könnte man ermitteln wie viele Durchläufe es braucht, um stabile Ergebnisse zu erhalten. 
+\newline
+\newpage
+
+    
+   \subsection{Heatmap Dresden}
+    Mithilfe von Python lässt sich eine Heatmap erstellen,
+    auf der man einen besseren Überblick über die Zusammenhänge der Knoten erhält. 
+    \\
+    Die Knoten werden anhand ihrer Koordinaten auf eine OpenStreetMap-Karte \cite{OpenStreetMap} projiziert 
+    und entsprechend ihres Pagerank-Wertes eingefärbt.
+    Die Verbindungen zwischen den Knoten (Kanten) werden danach zwischen den Knoten als Linie gebildet und dargestellt.
+    Mit den Paketen NetworkX (Framework/Grundlage für graphenbasierte Netzwerke in Python) 
+    und OSMnx (enthält Verfahren zur besseren Visualisierung und Analyse von Netzwerken) lassen sich 
+    die Kanten mithilfe KI-basierter Verfahren an reale Straßen anpassen.
+     Nach einigen Iterationen stellen sie nicht mehr die Luftlinie dar,
+      sondern verlaufen nahezu der tatsächlichen Straßen oder Bahnverbindungen entlang.
+    \\
+    \\
+    Die Heatmap dient als grafische Veranschaulichung, insbesondere für die Betrachtung verschiedener Szenarien im selben Bezugsrahmen sowie zur Fehlersuche 
+    (z.B. falsche Knotenbezeichnungen, inkorrekte Koordinaten oder Fehler bei der Berechnung des Pageranks),
+    als geeignetes Mittel.
+    Ausschnitte aus der Heatmap sind in den Abbildungen 5 und 6 zu sehen. \\
+    Der Python-Code befindet sich in \hyperref[sec:Heatmap-Code]{Anhang C}.
+
+
+    \begin{figure}[h!]
+        \centering
+        \includegraphics[width=0.8\textwidth]{Bilder/heatmap_dd.png}
+        \caption{Ausschnitt der Dresden Heatmap (blau niedriger, rot hoher Pagerank).}
+        \label{fig:heatmap_dresden}
+    \end{figure}
+
+    \begin{figure}[h!]
+        \centering
+        \includegraphics[width=0.8\textwidth]{Bilder/heatmap_dd_random_walker.png}
+        \caption{Ausschnitt der Dresden Heatmap mit Randomwalk (blau niedriger, rot hoher Pagerank).}
+        \label{fig:heatmap_dresden_rw}
+    \end{figure}
+
+   
+   \clearpage
+ 
+
+    \subsection{Erweiterte Betrachtung}
+
+    Um das ursprüngliche Ziel zu erreichen, 
+    den gewichteten Pagerank für den gesamten Datensatz (Deutschlandweit) zu berechnen und zumindest abstrakt auszuwerten, 
+    können die bis jetzt beschriebenen Methoden verwendet werden.
+    \\
+    Es ist zu erwähnen das die größere Betrachtung einige Probleme mit sich bringt, 
+    für die wir noch keine konkreten Lösungsstrategien umgesetzt haben.
+    \\
+    \\
+    In der Gesamtbetrachtung würden beispielsweise Fahrzeuge des Typs 
+    ``Zug'' (die üblicherweise zwischen Städten verkehren) 
+    und ``Straßenbahn'' (die üblicherweise innerhalb einer Stadt fährt) 
+    anhand derselben Kriterien, ein Kantengewicht zugewiesen bekommen. 
+    Gerade in diesem Zusammenhang müsste jedoch zwischen Fahrten zwischen Städten 
+    (also zwischen zwei unterscheidbaren Knotenclustern) 
+    und Fahrten innerhalb eines Ortes 
+    (also innerhalb eines Knotenclusters) unterschieden werden. 
+    Dies ist notwendig, da diese beiden Verkehrsarten grundlegend unterschiedliche Aufgaben erfüllen 
+    und unterschiedliche Anforderungen an Kriterien wie Fahrtzeit, Geschwindigkeit und Fahrtfrequenz stellen.
+    \\
+    Es wäre daher sinnvoll, zumindest diese beiden Netzwerktypen gesondert voneinander zu betrachten. 
+    Im Anschluss könnte man Knotenpunkte, an denen beide Netzwerke aufeinandertreffen, 
+    wie zum Beispiel Bahnhöfe, mit einem Multiplikator versehen. 
+    \\
+    Eine konkrete Umsetzung einer mehrschichtigen Betrachtung ist unter anderem in dieser Arbeit beschrieben \cite{shenzen}
+    \\
+    In dem Datensatz gibt es natürlich nicht nur Züge, die sich zwischen den Clustern bewegen, 
+    sondern unter anderem auch Busse, was die Umsetzung einer gesonderten Betrachtung erschwert.
+    Diese wäre jedoch weitaus präziser als unsere derzeitige Methode.
+    \\
+    Die folgende Abbildung zeigt eine beispielhafte Darstellung der beiden verschiedenen ``Netzwerk-Typen''. 
+
+    \begin{figure}[h!]
+        \centering
+        \includegraphics[width=0.8\textwidth]{Bilder/Netzwerkbsp.png}
+        \caption{Beispielhaftes Urbanes Netzwerk: Schwarz: Netzwerkcluster | Rot: Verbindungs-Netzwerk | Knoten die Rot+Schwarz sind wären Knotenpunkte.}
+        \label{fig:heatmap_dresden}
+    \end{figure}
+
+    
+
+    \newpage
+
+    Ausgehend von Abbildung 7 wird ein weiteres Problem deutlich: der Vergleich verschiedener Cluster. 
+    \\
+    Es macht  nur begrenzt Sinn, alle Knoten innerhalb des gesamten Netzwerks miteinander zu vergleichen. 
+    In der Realität würde dies bedeuten, 
+    dass wir eine Großstadt (Beispiel in Abbildung 7: Cluster 1,3 oder 4) wie Dresden oder Berlin mit Kleinstädten (Beispiel in Abbildung 7: Cluster 2) wie Bautzen oder Görlitz vergleichen. 
+    Es ist absehbar, dass Knoten in den Großstädten besser zu erreichen sind (aufgrund ihrer höheren Knotenzahl und meist zentraleren Lage), und das sollte auch aus den berechneten Daten hervorgehen. 
+    Viel interessanter ist jedoch der relative Vergleich von Knoten innerhalb eines Knotenclusters, 
+    wie wir es für die Knoten in Dresden dargestellt haben.
+    \\
+    Ebenfalls sinnvoll wäre ein Vergleich von ähnlich großen Städten (z.B Vergleich des mittleren Pagerank-Wertes von Dortmund und Bremen ausgehend von einer Rangliste aller Knoten) oder 
+    anderen geografisch ähnlichen Bezugseinheiten wie Bundesländern (z.B. Auswertung des Zug-Netzwerkes aller Bundesländer ausgenommen Berlin,Hamburg,Bremen).
+    Um die Sinnhaftigkeit bzw. die Vergleichbarkeit an sich zu gewährleisten.
+    \\
+    \\
+    Außerdem könnte der Vergleich mehrerer Pagerank-Werte optimiert werden. 
+    Aktuell konzentrieren wir uns lediglich auf die Abweichungen der Werte, 
+    ohne zu berücksichtigen, ob ein Knoten in der Rangordnung im Vergleich zu der Bezugsrangliste steigt oder fällt. 
+    Während diese Informationen für die gesamte Rangdifferenz nicht entscheidend ist, 
+    sind sie dennoch wichtig für die Analyse einzelner Indizes.
+
+\section{Mögliche Erweiterungen}
+Tabelle auf nächster Seite
+
+\begin{table}[htbp]
+    \centering
+    \renewcommand{\arraystretch}{1.3}
+    \begin{tabular}{p{5cm}p{10cm}}
+        \toprule
+        \textbf{Thema} & \textbf{Beschreibung} \\
+        \midrule
+        Grafische Veranschaulichungen & besserer Farbcode für die Heatmap: Differenz der Pagerank-Werte auf geeignete Weise normalisieren und diese als Werte für die Farbzuordnung im Python-Programm ersetzen. \\
+        Genaue Auswertung der Fahrt anzahlen & Die Bitmaske (O in Timetable) auswerten und ein noch genaueres Kantengewicht ermitteln. \\
+        Tag- und Nachtrhythmus in Bewertung einbeziehen & Den Pagerank zwischen 23:00 und 6:59 mit Faktor 1/3 multiplizieren und zwischen 7:00 und 22:59 mit Faktor 2/3, anschließend die beiden Werte addieren. Und damit den Pagerank bilden \\
+        Verschiedene Fahrzeugtypen unterscheiden & Unterscheidung in der Kantengewichtung je nach Fahrzeugtyp (Bus, Bahn, Zug, etc.) mit sinnvollen Abschätzungen zur gegenseitigen Gewichtung. Auswertung des Zug-Netzwerkes im Vergleich zur Rail-Accessibility-Arbeit (Seite 16 bis 21) \cite{rail_accessibility}. \\
+        Pagerank in Neo4J anpassen & Den Pagerank über ein Addon so anpassen, dass er dem allgemein bekannten Algorithmus entspricht. \\
+        Knoten zusammenfassen & Haltestellen, die aus unterschiedlichen Fahrplänen stammen und deshalb verschiedene Namen besitzen, aber dieselbe reale Haltestelle bezeichnen, zusammenfassen oder über eine alternative Kantenverbindung (``Fußweg'') interagieren lassen. Idee Hierfür: Ausgehend von Knoten die ``Bahnhof'' enthalten eine Distanzberechnung starten, wenn innerhalb von einer Distanz von 100 (Metern) Knoten gefunden werden, wird eine Kante erstellt mit der Bezeichnung ``Fußweg'', danach könnten alle Fußwege das gleiche Kantengewicht z.B 50 zugewiesen bekommen \\
+        Random Walker mit gewichtetem Pagerank vergleichen & Ranglisten vergleichen, Unterschiede auswerten und eventuelle Erkenntnisse gewinnen. \\
+        Netzwerke Unterscheiden & Wie in 3.5 beschrieben, eine Idee Hierzu: Datenbank anpassen -> den Knoten noch mehr Informationen (Tags) geben wie Knotenpunkt(Ja/Nein), Bundesland, Stadt so könnte man gezielt Pageranks erstellen bzw. Knotenpunkte bewerten. Zudem das Kanten Attribut ``include'' (true/false) (Bei Bedarf Intercity(Ja/Nein)) einführen
+        sodass man gezielt Kanten entfernen kann um Szenarios zu erstellen z.B  nur alle Kanten im Bundesland Sachsen aktivieren dann Pagerank. Das wäre überaus viel Arbeit könnte aber von Interesse sein  \\
+        Neo4J Pagerank Funktion selber erstellen bzw. scaler nutzen & Die Funktionalität so anpassen das werte zwischen 0 und 1 erstellt werden die die Aufenthaltswahrscheinlichkeit abbilden oder die scale Funktion der GDS Libary nutzen \cite{gdsscale} \\
+    \end{tabular}
+    \caption{Mögliche Erweiterungen}
+    \label{tab:Erweiterungen}
+\end{table}
+\newpage    
+
+\section{Neo4j Abfragen und Python-Programme}
+    \subsection{Neo4j-Serverabfragen}   
+        Die Gesammte Abfrage befindet sich im \hyperref[sec:AnhangNeo4j]{Anhang B} hier werden nur kritische Punkte betrachtet
+        \subsubsection{Berechnung der Gewichteten Kanten (für Dresden)}  
+        
+\begin{verbatim}
+
+            MATCH (source:Stop)-[r]->(target:Stop)
+WHERE 
+      (source.name STARTS WITH 'Dresden' OR source.name STARTS WITH 'DD') 
+  AND (target.name STARTS WITH 'Dresden' OR target.name STARTS WITH 'DD')
+  AND source.loc IS NOT NULL 
+  AND target.loc IS NOT NULL  
+  AND source <> target
+...
+(60.0 / 1000.0) *(Distance / Mittlere_Fahrzeit * Fahrten_Fahrten_Pro_stunde)  // Verhindere Division durch 0
+    END AS Kanten_Gewicht,  // Berechne Kanten-Gewicht
+
+dieser Schritt berechnet das Kantengewicht wie in 2.5.1 vorgesehen. 
+
+Die modulo Berechnung findet Bereits in der Berechnung von 
+Mittlerer Fahrtzeit und Fahrten_Pro_stunde statt:
+
+WHEN 
+    COALESCE(entry.a, 0) = COALESCE(entry.d, 0) THEN 0.5 
+     // Wenn a und d gleich sind, setze 0.5
+ELSE 
+    (COALESCE(entry.a, 0) - COALESCE(entry.d, 0)+1440) % 1440  
+    // Andernfalls berechne die Differenz modulo 1440
+END AS travel_time_mod
+...
+    SUM(travel_time_mod) AS Total_Fahrtzeit,  // Gesammtzeit an einem Tag
+    COUNT(travel_time_mod) AS Count_Mod  // Wie oft an einem Tag
+...
+    toFloat(Count_Mod) / 24 AS Fahrten_Pro_stunde  // Zeit pro Stunde
+    Total_Fahrtzeit / Count_Mod AS Mittlere_Fahrtzeit //  Mittlere_Fahrtzeit
+
+
+\end{verbatim}
+
+\newpage
+
+\subsubsection{Erstellung des Pageranks}
+    mithilfe der Gewichteten Kanten kann man in Neo4j einen ungewichteten sowie gewichteten Pagerank ermitteln lassen
+
+\begin{verbatim}
+
+gds Graphen erstellen:
+CALL gds.graph.project(
+'myGraph',                       // Name des Graphen
+'Stop',                           // Knoten-Label
+'CONNECTED_TO',                   // Kanten-Typ (ersetze durch den tatsächlichen Kanten-Typ)
+{
+ relationshipProperties: ['kanten_gewicht']  
+ // Bezieht sich auf die Kanten-Eigenschaft 'kanten_gewicht'
+}
+)
+YIELD graphName, nodeCount, relationshipCount
+RETURN graphName, nodeCount, relationshipCount;
+
+------------------------------------------------------------------------------------------------------------------------
+
+gewichteter Pagerank:
+CALL gds.Pagerank.stream('myGraph', {
+maxIterations: 1000,
+dampingFactor: 0.85,                         // standard wert
+relationshipWeightProperty: 'kanten_gewicht' //falls ungewichtet diese Zeile entfernen
+})
+YIELD nodeId, score
+MATCH (n) WHERE id(n) = nodeId 
+SET n.Pagerank_weight = score               
+// falls ungewichtete Variable anders bennenen z.B Pagerank_straight
+RETURN n.name AS Node_Name, n.Pagerank_weight AS Pagerank_Score
+
+\end{verbatim}
+
+ \newpage
+
+    \subsection{Pythonprogramme}
+    Die Vollständigen Programme sind jeweils in den Anhängen
+
+    \subsubsection{Heatmap}
+    Erstellung der Heatmap, in dieser Version unter der Verwendung von 2 Pagerankwerten. 
+    Folium nutzt OpenStreetMap-Daten welche unter dem Copyright von OpenStreetMap-Mitwirkenden steht und unter der ODPbL Lizenziert ist. \cite{openstreetmapcopy}.
+    \\
+    \\
+    Es wird aus 2 .csv Dateien (Knoten- und Kantendatensatz) eine Html-Datei erstellt, innerhalb dieser Map.html Datei werden,
+    in der rechten oberen Ecke, einige Abfrage Checkboxen erstellt.
+    \\
+    \\
+\begin{verbatim}
+    Die Kanten.csv sollte wie folgt angeordnet sein: 
+    Knoten-Name,Knoten-ID,Knoten-Location,Pagerank1,Pagerank2 
+\end{verbatim}
+    es können weitere Pagerank-Werte hinzugefügt werden dies erfordert allerdings Anpassungen am Code
+    \\
+    \\
+\begin{verbatim}
+    Die Knoten.csv sollte wie folgt angeordnet sein: 
+    Source-Knoten-Name,Target-Knoten-Name
+\end{verbatim}
+    
+    Falls man die Kanten näher betrachten möchte, würde es Sinn machen auch die Kantengewichte in der Kanten.csv mit anzugeben.
+
+    \subsubsection{Einfache Pagerank Tabellen}
+
+    Erstellung einer Konsolen Ausgabe. Die aus einer Knoten.csv Datei mit den Attributen (Knoten-Name,Pagerank1,Pagerank2).
+    Zwei Ranglisten-Tabellen für die jeweiligen Pageranks erstellt und anschließend Zwei Tabellen die, die Differenzen beider Pageranks wiedergeben.
+    (Einmal auf- und absteigend sortiert.) \\ 
+    Bei der derzeitigen Version werden bei den Differenz Tabellen jeweils die größten 30 Werte abgebildet.
+
+
+
+\newpage
+
+\section{Quellen und Referenzen}
+%alt
+%\begin{thebibliography}{9}
+%    \bibitem{wolters2011} Wolters, Benedikt. \textit{Pagerank-Algorithmus}. 2011/2012.
+%    \item \label{neo4j} Neo4J Team. \textit{Pagerank Algorithm in Neo4J}. Verfügbar unter: \url{https://neo4j.com/docs/graph-data-science/current/algorithms/page-rank/}. Abgerufen am 15. Januar 2025.
+%    \item \label{wikipedia} Wikipedia Contributors. \textit{Pagerank}. Verfügbar unter: \url{https://de.wikipedia.org/wiki/Pagerank}. Abgerufen am 15. Januar 2025.
+%    \item \label{shenzen} Shenzen Network Team. \textit{Multi-layer Network Analysis for Vehicles}. Verfügbar unter: \url{https://www.sciencedirect.com/science/article/pii/S0960077922011778}.
+%    \item \label{murcia} Murcia Network Team. \textit{Network Metrics for Urban Transport Systems}. Verfügbar unter: \url{https://www.sciencedirect.com/science/article/pii/S0096300312008570#b0050}.
+%    \item \label{rail_accessibility} TUM Researchers. \textit{Rail Accessibility in Germany}. Verfügbar unter: \url{https://mediatum.ub.tum.de/doc/1577443/document.pdf}. Seiten 7–8.
+%    \item \label{tortosa2021} Tortosa, Leandro; Vicent, Jose F.; Yeghikyan, Gevorg. \textit{An algorithm for ranking the nodes of multiplex networks with data based on the Pagerank concept}. In: Applied Mathematics and Computation. 2021.
+%   \item \label{bowater2023} Bowater, David; Stefanakis, Emmanuel. \textit{Extending the Adapted Pagerank Algorithm centrality model for urban street networks using non-local random walks}. In: Applied Mathematics and Computation. 2023.
+%   \item \label{neo4j_spatial} Neo4J Team. \textit{Spatial functions - Cypher Manual}. Verfügbar unter: \url{https://neo4j.com/docs/cypher-manual/current/functions/spatial/}. Abgerufen am 13. Februar 2025.
+%end{thebibliography}
+
+\bibliographystyle{IEEEtran}
+\bibliography{literatur}
+
+
+\newpage
+
+\appendix  % Beginn des Anhangs
+\section{Timetable-Daten}\label{sec:Timetable-Daten}
+Daten innerhalb der Propertie Spalte innerhalb des Beispiel Datensatzes.
+
+j. \\ 
+ d .. Ankunftszeit\\ 
+ a .. Abfahrtszeit \\
+ t .. type (Bus,Bahn,Zug,etc) \\
+ o .. Bezeichner für die Zugehörigkeit des ``p'' Elements welche Ausdrückt an welchen Tagen des Monats diese Fahrt getätigt wird \\
+ l .. Linien Bezeichnung \\
+ c .. Unternehmen welches diese Fahrt bzw. Linie befährt \\
+ \\
+ \\
+p. \\
+ f .. Ab welchem Zeitpunkt (Tag) ist dieser Eintrag gültig (Bsp.: 240219 steht für 19.02.24) \\
+ t .. Bis zu welchem Zeitpunkt (Tag) ist dieser Eintrag gültig (Bsp.: 240607 steht für 24.06.24) \\
+ v .. Bitmaske für Zugehörigkeit, an welchen  Tagen gilt dieser Eintrag (base64 verschlüsselt)\\
+
+\lstdefinelanguage{json}{
+    basicstyle=\ttfamily\small,
+    stringstyle=\color{black},
+    showstringspaces=false,
+    morestring=[b]"
+}
+
+\begin{lstlisting}[language=json]
+
+    {timetable: ["{\"j\":[
+    {\"d\":305,\"a\":308,\"t\":\"bus\",\"o\":0,\"l\":\"257\",\"c\":\"voe\"},
+    {\"d\":611,\"a\":615,\"t\":\"bus\",\"o\":1,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":491,\"a\":495,\"t\":\"bus\",\"o\":1,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":1354,\"a\":1357,\"t\":\"bus\",\"o\":1,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":1234,\"a\":1237,\"t\":\"bus\",\"o\":1,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":1091,\"a\":1095,\"t\":\"bus\",\"o\":1,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":731,\"a\":735,\"t\":\"bus\",\"o\":1,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":971,\"a\":975,\"t\":\"bus\",\"o\":1,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":851,\"a\":855,\"t\":\"bus\",\"o\":1,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":465,\"a\":470,\"t\":\"bus\",\"o\":2,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":1040,\"a\":1044,\"t\":\"bus\",\"o\":3,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":920,\"a\":924,\"t\":\"bus\",\"o\":3,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":980,\"a\":984,\"t\":\"bus\",\"o\":3,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":860,\"a\":864,\"t\":\"bus\",\"o\":3,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":800,\"a\":804,\"t\":\"bus\",\"o\":3,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":740,\"a\":744,\"t\":\"bus\",\"o\":3,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":680,\"a\":684,\"t\":\"bus\",\"o\":3,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":620,\"a\":624,\"t\":\"bus\",\"o\":3,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":560,\"a\":564,\"t\":\"bus\",\"o\":3,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":435,\"a\":440,\"t\":\"bus\",\"o\":3,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":375,\"a\":380,\"t\":\"bus\",\"o\":3,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":495,\"a\":500,\"t\":\"bus\",\"o\":3,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":1354,\"a\":1357,\"t\":\"bus\",\"o\":3,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":1294,\"a\":1297,\"t\":\"bus\",\"o\":3,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":1235,\"a\":1238,\"t\":\"bus\",\"o\":3,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":1160,\"a\":1163,\"t\":\"bus\",\"o\":3,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":1100,\"a\":1103,\"t\":\"bus\",\"o\":3,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":309,\"a\":312,\"t\":\"bus\",\"o\":3,\"l\":\"62\",\"c\":\"voe\"},
+    {\"d\":173,\"a\":176,\"t\":\"bus\",\"o\":4,\"l\":\"256\",\"c\":\"voe\"},
+    {\"d\":78,\"a\":81,\"t\":\"bus\",\"o\":4,\"l\":\"256\",\"c\":\"voe\"}],
+    
+    \"p\":[
+    {\"f\":240219,\"t\":240607,\"v\":\"n8/n83l4Pp/P5vLxfD4=\"},
+    {\"f\":240224,\"t\":240609,\"v\":\"g8FgMDwMBoPJaHAYDAY=\"},
+    {\"f\":240219,\"t\":240521,\"v\":\"HwAAAEB4AAAAAAIQ\"},
+    {\"f\":240219,\"t\":240607,\"v\":\"n8/n83l4Pp/P5vLxfD4=\"},
+    {\"f\":240223,\"t\":240608,\"v\":\"g8FgMDwMBoPJaHAYDAY=\"}]}"]}
+    \end{lstlisting}
+
+\newpage
+
+\section{die gesamte Neo4J Serverabfrage}\label{sec:AnhangNeo4j}
+
+man kann mithilfe dieser Cypher auch alle Kantengewichte errechnen lassen indem man die ersten 2 Zeilen nach dem WHERE Keyword entfernt   
+        
+\begin{verbatim}
+
+            MATCH (source:Stop)-[r]->(target:Stop)
+WHERE 
+      (source.name STARTS WITH 'Dresden' OR source.name STARTS WITH 'DD') 
+  AND (target.name STARTS WITH 'Dresden' OR target.name STARTS WITH 'DD')
+  AND source.loc IS NOT NULL 
+  AND target.loc IS NOT NULL  
+  AND source <> target
+WITH source, target, r.timetable AS timetableArray, point.distance(source.loc, target.loc) 
+AS Distance
+UNWIND timetableArray AS timetableString  // Entpacke das Array in einzelne JSON-Strings
+WITH source, target, Distance, apoc.convert.fromJsonMap(timetableString) AS timetableMap
+UNWIND timetableMap.j AS entry  // Iteriere über die 'j'-Liste im JSON-Objekt
+WITH 
+    source, 
+    target, 
+    Distance,
+    CASE 
+    WHEN COALESCE(entry.a, 0) = COALESCE(entry.d, 0) THEN 0.5 
+     // Wenn a und d gleich sind, setze 0.5
+    ELSE (COALESCE(entry.a, 0) - COALESCE(entry.d, 0)+1440) % 1440  
+    // Andernfalls berechne die Differenz modulo 1440
+END AS travel_time_mod
+WITH 
+    source, 
+    target, 
+    Distance, 
+    SUM(travel_time_mod) AS Total_Fahrtzeit,  // Summiere alle berechneten travel_time_mod-Werte
+    COUNT(travel_time_mod) AS Count_Mod  // Zähle, wie oft travel_time_mod berechnet wurde
+WITH 
+    source, 
+    target, 
+    Distance, 
+    Count_Mod,
+    Total_Fahrtzeit,
+    CASE 
+        WHEN Count_Mod > 0 THEN Total_Fahrtzeit / Count_Mod  
+        // Nur teilen, wenn Count_Mod > 0
+        ELSE 0  // Andernfalls setze die mittlere Fahrzeit auf 0
+    END AS Mittlere_Fahrzeit,
+    toFloat(Count_Mod) / 24 AS Fahrten_Pro_stunde  // Berechne Fahrten pro Tag
+WITH 
+    source, 
+    target, 
+    Distance,
+    Count_Mod,
+    Fahrten_Pro_stunde,
+    Mittlere_Fahrzeit,
+    CASE 
+        WHEN Mittlere_Fahrzeit > 0 THEN (60.0 / 1000.0) * 
+             (Distance / Mittlere_Fahrzeit * Fahrten_Pro_stunde)  // Verhindere Division durch 0
+        ELSE 0  // Wenn Mittlere_Fahrzeit 0 ist, setze das Kanten-Gewicht auf 0
+    END AS Kanten_Gewicht,  // Berechne Kanten-Gewicht
+    Total_Fahrtzeit
+RETURN 
+    source.name AS Source_Node,
+    target.name AS Target_Node,
+    Distance,
+    Count_Mod AS Anzahl_Fahrten,
+    Mittlere_Fahrzeit,
+    Kanten_Gewicht
+ORDER BY Kanten_Gewicht DESC
+
+\end{verbatim}
+
+\newpage
+
+\section{Heatmap mit KI}\label{sec:Heatmap-Code}
+
+
+Pagerank Straight und Weight können auch durch beliebige andere Namen ersetzt werden.
+\\
+Die Karte wurde mit Folium und OpenStreetMap-Daten erstellt. © OpenStreetMap-Mitwirkende Lizenziert unter der ODbL
+
+
+\begin{verbatim}
+
+#Knoten.csv : Name,ID,Location,Pagerank_Straight,Pagerank_Weight
+#Kanten.csv : Source_Node,Target_Node,Kanten_Gewicht
+
+#Pagerank 1 und 2 hier weight und straight!
+
+import folium
+import pandas as pd
+import matplotlib.pyplot as plt
+import matplotlib.colors  # Import für rgb2hex
+import osmnx as ox
+import networkx as nx
+
+# CSV-Dateien einlesen
+df_nodes = pd.read_csv('Knoten.csv')  # Knoten mit Pagerank und Koordinaten
+df_edges = pd.read_csv('Kanten.csv')  # Kanten mit Quelle, Ziel und Gewicht
+
+# Normalisieren der Werte für eine ordentliche Skalierung der Farben
+min_Pagerank_straight = df_nodes['Pagerank_Straight'].min() 
+max_Pagerank_straight = df_nodes['Pagerank_Straight'].max()
+min_Pagerank_weight = df_nodes['Pagerank_Weight'].min()
+max_Pagerank_weight = df_nodes['Pagerank_Weight'].max()
+
+# Berechnung der Differenz der beiden Pagerank-Werte
+df_nodes['Pagerank_Difference'] = df_nodes['Pagerank_Straight'] - df_nodes['Pagerank_Weight']
+
+# Karte auf Dresden zentrieren
+m = folium.Map(location=[51.05, 13.73], zoom_start=12)
+
+# FeatureGroups für 'straight', 'weight', 'difference' Knoten und 'edges'
+straight_group = folium.FeatureGroup(name='Pagerank Straight')
+weight_group = folium.FeatureGroup(name='Pagerank Weight')
+difference_group = folium.FeatureGroup(name='Pagerank Difference')
+edges_group = folium.FeatureGroup(name='Edges')
+
+# Funktion für Farbzuordnung
+def get_color(value, min_value, max_value, cmap_name='RdYlBu_r'):
+    norm = plt.Normalize(vmin=min_value, vmax=max_value)
+    cmap = plt.get_cmap(cmap_name)  # Farbpalette (umkehrbar)
+    rgba_color = cmap(norm(value))
+    hex_color = matplotlib.colors.rgb2hex(rgba_color[:3])  # Umwandlung in Hex-Farbe
+    return hex_color
+
+# Knoten hinzufügen für 'straight' Pagerank
+for _, row in df_nodes.iterrows():
+    color_straight = get_color(row['Pagerank_Straight'], min_Pagerank_straight, 
+    max_Pagerank_straight)
+    folium.CircleMarker(
+        location=[row['Latitude'], row['Longitude']],
+        radius=6,  # Radius des Markers
+        color=color_straight,
+        fill=True,
+        fill_opacity=0.6,
+        popup=f"{row['Name']}<br>Pagerank Straight: {row['Pagerank_Straight']}",
+    ).add_to(straight_group)
+
+# Knoten hinzufügen für 'weight' Pagerank
+for _, row in df_nodes.iterrows():
+    color_weight = get_color(row['Pagerank_Weight'], min_Pagerank_weight
+    , max_Pagerank_weight)
+    folium.CircleMarker(
+        location=[row['Latitude'], row['Longitude']],
+        radius=6,  # Radius des Markers
+        color=color_weight,
+        fill=True,
+        fill_opacity=0.6,
+        popup=f"{row['Name']}<br>Pagerank Weight: {row['Pagerank_Weight']}",
+    ).add_to(weight_group)
+
+# Knoten hinzufügen für die Differenz (Pagerank_Straight - Pagerank_Weight)
+# Unterschied von blau bis rot (blau für negative Differenz, rot für positive Differenz)
+for _, row in df_nodes.iterrows():
+    color_difference = get_color(row['Pagerank_Difference'], 
+    df_nodes['Pagerank_Difference'].min(), 
+    df_nodes['Pagerank_Difference'].max(), 'coolwarm')
+    folium.CircleMarker(
+        location=[row['Latitude'], row['Longitude']],
+        radius=6,  # Radius des Markers
+        color=color_difference,
+        fill=True,
+        fill_opacity=0.6,
+        popup=f"{row['Name']}<br>Pagerank Difference: {row['Pagerank_Difference']}",
+    ).add_to(difference_group)
+
+# Funktion zum Hinzufügen der Kanten (Linien)
+def add_edge_line(source_lat, source_lon, target_lat, target_lon):
+    folium.PolyLine(
+        locations=[[source_lat, source_lon], [target_lat, target_lon]],  # Koordinaten der Linie
+        color="black",  # Alle Linien schwarz
+        weight=1,  # Dünnere Linie (1 Pixel)
+        opacity=0.7
+    ).add_to(edges_group)
+
+# Karte des Straßennetzwerks von OpenStreetMap extrahieren (Dresden)
+place_name = "Dresden, Germany"
+graph = ox.graph_from_place(place_name, network_type='all')
+
+# Funktion zum Berechnen des besten Straßenpfads
+def get_route_on_road(source_coords, target_coords):
+    source_node = ox.distance.nearest_nodes(graph, X=source_coords[1], Y=source_coords[0])
+    target_node = ox.distance.nearest_nodes(graph, X=target_coords[1], Y=target_coords[0])
+    route = nx.shortest_path(graph, source_node, target_node, weight='length')
+    route_coords = [(graph.nodes[node]['y'], graph.nodes[node]['x']) for node in route]
+    return route_coords
+
+# Kanten hinzufügen, aber diesmal auf Straßen basierend
+for _, row in df_edges.iterrows():
+    source_node = row['Source_Node'].replace('"', '')
+    target_node = row['Target_Node'].replace('"', '')
+    
+    # Holen der Koordinaten für Quell- und Zielknoten
+    source_coords = df_nodes[df_nodes['Name'] == source_node][['Latitude', 'Longitude']]
+    .values[0]
+    target_coords = df_nodes[df_nodes['Name'] == target_node][['Latitude', 'Longitude']]
+    .values[0]
+    
+    # Berechne den besten Straßenpfad
+    route_coords = get_route_on_road(source_coords, target_coords)
+    
+    # Kanten hinzufügen (auf Straße basierend)
+    folium.PolyLine(locations=route_coords, color='black', weight=1, opacity=0.7)
+    .add_to(edges_group)
+
+# FeatureGroups zur Karte hinzufügen
+straight_group.add_to(m)
+weight_group.add_to(m)
+difference_group.add_to(m)
+edges_group.add_to(m)
+
+# LayerControl hinzufügen (ermöglicht das Umschalten)
+folium.LayerControl().add_to(m)
+
+# Karte speichern
+m.save("Dresden_heatmap.html")
+\end{lstlisting}
+
+\end{verbatim}
+
+\section{Einfache Auswertung über Tabellen}
+
+\begin{verbatim}
+
+import pandas as pd
+
+#Lade die CSV
+file_path = "Knoten.csv"
+df = pd.read_csv(file_path)
+
+#Sortiere nach Pagerank_1
+df_1_sorted = df[['Name', 'Pagerank_1']]
+.sort_values(by='Pagerank_1', ascending=False).reset_index(drop=True)
+df_1_sorted['Rank_1'] = df_1_sorted.index + 1  
+# Rang beginnen bei 1
+
+#Sortiere nach Pagerank_2
+df_2_sorted = df[['Name', 'Pagerank_2']]
+.sort_values(by='Pagerank_2', ascending=False).reset_index(drop=True)
+df_2_sorted['Rank_2'] = df_2_sorted.index + 1  
+# Rang beginnen bei 1
+
+#Merge der beiden Ranglisten auf Basis des Knotennamens
+df_merged = pd.merge(df_1_sorted[['Name', 'Rank_1']], 
+                     df_2_sorted[['Name', 'Rank_2']], 
+                     on='Name')
+
+#Berechne die Differenz der Ränge
+df_merged['Rank_Diff'] = df_merged['Rank_1'] - df_merged['Rank_2']
+
+---------------------------
+#Erstelle die Tabellen
+---------------------------
+
+#Rangdifferenzen - Größte positive und größte negative Differenzen
+top_30_diff = df_merged.sort_values(by='Rank_Diff', ascending=False).
+head(30)  # Größte positive Differenzen
+bottom_5_diff = df_merged.sort_values(by='Rank_Diff', ascending=True).
+head(30)  # Größte negative Differenzen
+
+---------------------------
+#Ausgabe der Tabellen
+---------------------------
+
+print("Pagerank 1 (complete):")
+print(df_1_sorted[['Rank_1', 'Name', 'Pagerank_1']])
+
+print("\nPagerank 2 (complete):")
+print(df_2_sorted[['Rank_2', 'Name', 'Pagerank_2']])
+
+print("\nRangdifferenzen - Größte positive Differenzen:")
+print(top_5_diff[['Name', 'Rank_1', 'Rank_2', 'Rank_Diff']])
+
+print("\nRangdifferenzen - Größte negative Differenzen:")
+print(bottom_5_diff[['Name', 'Rank_1', 'Rank_2', 'Rank_Diff']])
+
+\end{verbatim}
+\newpage
+\section{Abbildungen zum Random Walker}
+\label{sec:randomwalkanhang}
+ \begin{figure}[h!]
+        \centering
+        \includegraphics[width=0.99\textwidth, angle=270]{Bilder/randomwalker_alpha85.jpg}
+        \caption{Top 30 Ränke des Randomwalk}
+        \label{fig:randomwalk_alpha85_vergrößert}
+    \end{figure}
+
+\end{document}  % Ende des Dokuments
