@@ -1,0 +1,115 @@
+MATCH (source:Stop)-[r]->(target:Stop)
+WHERE source.name STARTS WITH 'Dresden' 
+  AND target.name STARTS WITH 'Dresden'
+  AND source.loc IS NOT NULL 
+  AND target.loc IS NOT NULL  
+  AND source <> target  // Stelle sicher, dass die Knoten nicht identisch sind
+WITH source, target, r, r.timetable AS timetableArray
+UNWIND timetableArray AS timetableString  // Entpacke das Array in einzelne JSON-Strings
+WITH source, target, r, apoc.convert.fromJsonMap(timetableString) AS timetableMap
+UNWIND timetableMap.j AS entry  // Iteriere über die 'j'-Liste im JSON-Objekt
+WITH 
+    source, 
+    target, 
+    point.distance(source.loc, target.loc) AS Distance,
+    SUM(COALESCE(entry.a, 0)) AS Total_A,  // Summiere 'a' aus jedem Eintrag im 'j'
+    SUM(COALESCE(entry.d, 0)) AS Total_D,  // Summiere 'd' aus jedem Eintrag im 'j'
+    COUNT(COALESCE(entry.a, NULL)) AS Count_A,  // Zähle nicht-null 'a'
+    COUNT(COALESCE(entry.d, NULL)) AS Count_D  // Zähle nicht-null 'd'
+WITH 
+    source, 
+    target, 
+    Distance,
+    Total_A,
+    Total_D,
+    Count_A,
+    Count_D,
+    toFloat((Total_A - Total_D) / toFloat(Count_A)) AS Mittlere_Fahrtdauer,  // Berechne mittlere Fahrtdauer
+    toFloat(Count_A) / 24 AS Fahrten_Am_Tag  // Berechne Fahrten pro Tag
+WITH 
+    source, 
+    target, 
+    Distance,
+    Mittlere_Fahrtdauer,
+    Fahrten_Am_Tag,
+    (60.0 / 1000.0) * (Distance / Mittlere_Fahrtdauer) * Fahrten_Am_Tag AS Kanten_Gewicht  // Berechne Kanten-Gewicht
+RETURN 
+    source.name AS Source_Node,
+    target.name AS Target_Node,
+    Distance,
+    Mittlere_Fahrtdauer,
+    Fahrten_Am_Tag,
+    Kanten_Gewicht
+ORDER BY Kanten_Gewicht DESC
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+v2
+
+MATCH (source:Stop)-[r]->(target:Stop)
+WHERE 
+      (source.name STARTS WITH 'Dresden' OR source.name STARTS WITH 'DD') 
+  AND (target.name STARTS WITH 'Dresden' OR target.name STARTS WITH 'DD')
+  AND source.loc IS NOT NULL 
+  AND target.loc IS NOT NULL  
+  AND source <> target
+WITH source, target, r.timetable AS timetableArray, point.distance(source.loc, target.loc) AS Distance
+UNWIND timetableArray AS timetableString  // Entpacke das Array in einzelne JSON-Strings
+WITH source, target, Distance, apoc.convert.fromJsonMap(timetableString) AS timetableMap
+UNWIND timetableMap.j AS entry  // Iteriere über die 'j'-Liste im JSON-Objekt
+WITH 
+    source, 
+    target, 
+    Distance,
+    CASE 
+    WHEN COALESCE(entry.a, 0) = COALESCE(entry.d, 0) THEN 0.5  // Wenn a und d gleich sind, setze 0.5
+    ELSE (COALESCE(entry.a, 0) - COALESCE(entry.d, 0)+1440) % 1440  // Andernfalls berechne die Differenz modulo 1440
+END AS travel_time_mod
+WITH 
+    source, 
+    target, 
+    Distance, 
+    SUM(travel_time_mod) AS Total_Fahrtzeit,  // Summiere alle berechneten travel_time_mod-Werte
+    COUNT(travel_time_mod) AS Count_Mod  // Zähle, wie oft travel_time_mod berechnet wurde
+WITH 
+    source, 
+    target, 
+    Distance, 
+    Count_Mod,
+    Total_Fahrtzeit,
+    CASE 
+        WHEN Count_Mod > 0 THEN Total_Fahrtzeit / Count_Mod  // Nur teilen, wenn Count_Mod > 0
+        ELSE 0  // Andernfalls setze die mittlere Fahrzeit auf 0
+    END AS Mittlere_Fahrzeit,
+    toFloat(Count_Mod) / 24 AS Fahrten_Am_Tag  // Berechne Fahrten pro Tag
+WITH 
+    source, 
+    target, 
+    Distance,
+    Count_Mod,
+    Fahrten_Am_Tag,
+    Mittlere_Fahrzeit,
+    CASE 
+        WHEN Mittlere_Fahrzeit > 0 THEN (60.0 / 1000.0) * (Distance / Mittlere_Fahrzeit * Fahrten_Am_Tag)  // Verhindere Division durch 0
+        ELSE 0  // Wenn Mittlere_Fahrzeit 0 ist, setze das Kanten-Gewicht auf 0
+    END AS Kanten_Gewicht,  // Berechne Kanten-Gewicht
+    Total_Fahrtzeit
+RETURN 
+    source.name AS Source_Node,
+    target.name AS Target_Node,
+    Distance,
+    Count_Mod AS Anzahl_Fahrten,
+    Mittlere_Fahrzeit,
+    Kanten_Gewicht
+ORDER BY Kanten_Gewicht DESC
+
+
+
+--
+
+MATCH (n:Stop)
+WHERE n.name STARTS WITH 'Dresden'
+RETURN id(n) AS NodeID,n.name AS LocationName, n.loc AS Location;
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------

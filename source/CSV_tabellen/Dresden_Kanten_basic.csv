@@ -1,0 +1,1611 @@
+﻿Source_Node,Target_Node,Distance,Anzahl_Fahrten,Mittlere_Fahrzeit,Kanten_Gewicht
+"""Dresden Hauptbahnhof""","""Dresden Reichenbachstraße""",588.2146590583172,980,1,1441.1259146928771
+"""Dresden Mosenstraße""","""Dresden Fetscherplatz""",528.6772971999602,982,1,1297.9027646259021
+"""Dresden Reichenbachstraße""","""Dresden Hauptbahnhof""",588.2146590583172,874,1,1285.249030042423
+"""Dresden Straßburger Platz""","""DD Deutsches Hygiene-Museum""",410.82588407074684,1161,1,1192.4221285153426
+"""Dresden-Neustadt""","""Dresden Industriegelände""",2853.2313873033972,310,2,1105.6271625800662
+"""Dresden Bergmannstraße""","""Dresden Spenerstraße""",360.27664577853517,1223,1,1101.5458444678713
+"""Dresden Industriegelände""","""Dresden-Neustadt""",2853.2313873033972,308,2,1098.4940841118078
+"""Dresden Pirnaischer Platz""","""Dresden Walpurgisstraße""",760.890419715261,569,1,1082.3666220449588
+"""Dresden Postplatz""","""Dresden Altmarkt""",469.8256735877356,921,1,1081.7736134357613
+"""Dresden Mitte""","""Dresden-Neustadt""",1587.831163841553,533,2,1057.8925129094348
+"""Dresden Gottleubaer Straße""","""Dresden Pohlandplatz""",534.0549646164369,786,1,1049.4180054712986
+"""Dresden Altleuben""","""Dresden Berthold-Haupt-Straße""",447.9386511386391,929,1,1040.3375172694894
+"""Dresden Cottaer Straße""","""Dresden Koreanischer Platz""",624.2699298206572,664,1,1036.2880835022909
+"""Dresden Berthold-Haupt-Straße""","""Dresden Altleuben""",447.9386511386391,922,1,1032.4985908745632
+"""Dresden Dorfhainer Straße""","""Dresden Cunnersdorfer Straße""",835.9722106672479,490,1,1024.0659580673787
+"""Dresden Lennéplatz""","""Dresden Gret-Palucca-Straße""",575.7255925322745,709,1,1020.4736127634566
+"""Dresden Gret-Palucca-Straße""","""Dresden Lennéplatz""",575.7255925322745,708,1,1019.0342987821257
+"""Dresden Karcherallee""","""Dresden Lipsiusstraße""",602.5397904798511,668,1,1006.2414501013513
+"""Dresden Lipsiusstraße""","""Dresden Karcherallee""",602.5397904798511,664,1,1000.2160521965529
+"""Dresden Wasaplatz""","""Dresden Mockritzer Straße""",411.846365576054,957,0.9932079414838035,992.0806998065847
+"""Dresden Zwinglistraße""","""Dresden Karcherallee""",506.45310095350226,774,1,979.9867503450268
+"""Dresden Karcherallee""","""Dresden Zwinglistraße""",506.45310095350226,770,1,974.9222193354918
+"""Dresden-Neustadt""","""Dresden Mitte""",1587.831163841553,487,2,966.5922209885454
+"""Dresden Pohlandplatz""","""Dresden Bergmannstraße""",490.0669340739179,786,1,962.9815254552486
+"""Dresden Merianplatz""","""Dresden Amalie-Dietrich-Platz""",556.9489838674019,682,1,949.5980174939202
+"""Dresden Fetscherplatz""","""Dresden Krhs. St. Joseph-Stift""",543.1922988097232,699,1,949.2285421699912
+"""Dresden Straßburger Platz""","""Dresden Comeniusplatz""",866.0083983008675,870,2,941.7841331521934
+"""Dresden Bahnhof Mitte""","""Dresden Schweriner Straße""",381.2594193514056,980,1,934.0855774109438
+"""Dresden Elbschlösser""","""Dresden Mordgrundbrücke""",992.0210298537204,374,1,927.5396629132285
+"""Dresden Fetscherplatz""","""Dresden Gabelsbergerstraße""",504.05564152649015,736,1,927.4623804087419
+"""Dresden Hellersiedlung""","""Dresden Moritzburger Weg""",860.5428441848281,429,1,922.9322003882282
+"""Dresden Hauptbahnhof""","""Dresden Budapester Straße""",762.3672386619371,478,1,911.0288502010148
+"""Dresden-Klotzsche""","""Dresden Industriegelände""",3544.648597462958,308,3,909.7931400154926
+"""Dresden Cunnersdorfer Straße""","""Dresden Dorfhainer Straße""",835.9722106672479,434,1,907.0298485739638
+"""Dresden Altmarkt""","""Dresden Pirnaischer Platz""",387.8399111026146,921,1,893.0013953137701
+"""DD Cossebauder Str (Hp Cotta)""","""Dresden Flügelweg""",726.2844657578936,485,1,880.6199147314459
+"""Dresden Pirnaischer Platz""","""Dresden Altmarkt""",387.8399111026146,907,1,879.4269984251786
+"""Dresden Hauptbahnhof Nord""","""Dresden Walpurgisstraße""",289.4098652666162,1211,1,876.1883670946805
+"""Dresden Amalie-Dietrich-Platz""","""Dresden Merianplatz""",556.9489838674019,629,1,875.8022771314894
+"""Dresden Hbf""","""Dresden Mitte""",1823.86763422356,374,2,852.6581189995143
+"""Dresden Gottfried-Keller-Str.""","""Dresden Leutewitz""",596.0904222465628,566,1,843.4679474788861
+"""Dresden Walpurgisstraße""","""Dresden Hauptbahnhof Nord""",289.4098652666162,1164,1,842.182707925853
+"""Dresden-Dobritz""","""Dresden-Reick""",1657.9139684451368,203,1,841.3913389859069
+"""Dresden-Neustadt""","""Dresden Hbf""",2885.281670349973,463,4,834.9283833575234
+"""Dresden Moritzburger Weg""","""Dresden Hellersiedlung""",860.5428441848281,384,1,826.121130417435
+"""Dresden Albert-Wolf-Platz""","""Dresden Jacob-Winter-Platz""",500.223372541769,649,1,811.6124219490202
+"""Dresden Pirnaischer Platz""","""Dresden Prager Straße""",540.3005874616662,599,1,809.100129723845
+"""Dresden Kirschenstraße""","""Dresden Merianplatz""",474.47271294436695,682,1,808.9759755701457
+"""Dresden-Niedersedlitz""","""Dresden-Zschachwitz""",1606.682778451761,201,1,807.3580961720098
+"""Dresden S-Bf. Freiberger Straße""","""Dresden Budapester Straße""",614.8915121994554,521,1,800.8961946397906
+"""Dresden Altenberger Straße""","""Dresden Gottleubaer Straße""",406.6829624542118,786,1,799.1320212225262
+"""Dresden Schlehenstraße""","""Dresden Kirschenstraße""",460.8410947196286,682,1,785.7340664969668
+"""Dresden Liebstädter Straße""","""Dresden Zwinglistraße""",560.6202255947243,560,1,784.8683158326139
+"""Dresden Comeniusplatz""","""Dresden Lipsiusstraße""",472.137259470641,664,1,783.7478507212642
+"""Dresden-Zschachwitz""","""Dresden-Niedersedlitz""",1606.682778451761,195,1,783.2578544952335
+"""Dresden Sachsenallee""","""Dresden Rosa-Luxemburg-Platz""",598.4002570954457,522,1,780.9123355095566
+"""Dresden Zwinglistraße""","""Dresden Liebstädter Straße""",560.6202255947243,556,1,779.2621135766667
+"""Dresden Koreanischer Platz""","""Dresden Bahnhof Mitte""",330.6856931511298,936,1,773.8045219736437
+"""Dresden Bahnhof Mitte""","""Dresden Koreanischer Platz""",330.6856931511298,933,1,771.3243792750102
+"""Dresden Nürnberger Platz""","""Dresden Reichenbachstraße""",515.0019688846344,593,1,763.4904188714704
+"""Dresden Spenerstraße""","""Dresden Mosenstraße""",310.2778417164286,982,1,761.7321014138322
+"""Dresden Reichenbachstraße""","""Dresden Nürnberger Platz""",515.0019688846344,586,1,754.4778844159894
+"""Dresden Flügelweg""","""Dresden Werftstraße""",885.7023603829081,339,1,750.6327504245146
+"""Dresden Gustav-Freytag-Straße""","""Dresden Ludwig-Hartmann-Straße""",556.0334275791641,539,1,749.2550436629235
+"""Dresden Merianplatz""","""Dresden Kirschenstraße""",474.47271294436695,629,1,746.108341105017
+"""DD Blasewitzer/Fetscherstraße""","""Dresden Augsburger Straße""",398.6074071291385,747,1,744.3993328136661
+"""Dresden Hamburger Straße""","""Dresden Bremer Straße""",605.0622227940579,491,1,742.713878479706
+"""Dresden Koblenzer Straße""","""Dresden Malterstraße""",539.969221588186,544,1,734.3581413599329
+"""Dresden Bremer Straße""","""Dresden Hamburger Straße""",605.0622227940579,485,1,733.6379451377952
+"""Dresden Anton-/Leipziger Str.""","""Dresden Alter Schlachthof""",702.7870194207417,417,1,732.6554677461232
+"""Dresden S-Bf. Strehlen""","""Dresden Wasaplatz""",425.05953773565705,1372,2,728.9771072166518
+"""Dresden Comeniusplatz""","""Dresden Straßburger Platz""",866.0083983008675,667,2,722.0345020833482
+"""Dresden Tiergartenstraße""","""Dresden S-Bf. Strehlen""",753.9479810334374,763,2,719.0778869106408
+"""Dresden Theaterplatz""","""Dresden Neustädter Markt""",474.9236619598447,598,1,710.0108746299679
+"""Dresden Querallee""","""Dresden Zoo""",438.519115349155,647,1,709.3046690772583
+"""Dresden Burgkstraße""","""Dresden Semmelweisstraße""",733.1006196818495,387,1,709.2748495421894
+"""Dresden Prellerstraße""","""Dresden Schillerplatz""",513.0319569549085,551,1,706.7015207053864
+"""Dresden Neustädter Markt""","""Dresden Theaterplatz""",474.9236619598447,595,1,706.448947165269
+"""Dresden-Trachau""","""Dresden-Pieschen""",1762.3599459855245,159,1,700.538078529246
+"""Dresden Semmelweisstraße""","""Dresden Burgkstraße""",733.1006196818495,381,1,698.2783402469616
+"""Dresden Bünaustraße""","""Dresden Tharandter Straße""",358.30421776687143,778,1,696.9017035565648
+"""Dresden Gabelsbergerstraße""","""DD Blasewitzer/Fetscherstraße""",376.8088852409692,736,1,693.3283488433833
+"""Dresden Industriegelände""","""Dresden-Klotzsche""",3544.648597462958,312,4,691.2064765052768
+"""Dresden Bühlau Ullersdorfer Pl""","""Dresden Grundstraße""",424.2942480277313,651,1,690.5388886651326
+"""Dresden Schlehenstraße""","""Dresden Betriebshof Gorbitz""",437.35583641086293,629,1,687.742052756082
+"""Dresden Zoo""","""Dresden Querallee""",438.519115349155,627,1,687.3787133098004
+"""Dresden S-Bf. Strehlen""","""Dresden Querallee""",448.44158631272444,613,1,687.2367310242502
+"""Dresden Plattleite""","""Dresden Am Weißen Adler""",734.7817260984979,374,1,687.0209139020955
+"""Dresden Jacob-Winter-Platz""","""Dresden Georg-Palitzsch-Straße""",421.19723274318835,649,1,683.3925101258232
+"""Dresden Querallee""","""Dresden S-Bf. Strehlen""",448.44158631272444,609,1,682.7523151611229
+"""Dresden Malterstraße""","""Dresden Koblenzer Straße""",539.969221588186,501,1,676.3114500392029
+"""Dresden Wasaplatz""","""Dresden S-Bf. Strehlen""",425.05953773565705,1262,2,670.5314207779991
+"""Dresden Tharandter Straße""","""Dresden Bünaustraße""",358.30421776687143,746,1,668.2373661352151
+"""Dresden Georg-Palitzsch-Straße""","""Dresden Jacob-Winter-Platz""",421.19723274318835,633,1,666.5446208160955
+"""Dresden Trachenberger Platz""","""Dresden Hubertusplatz""",602.940536908275,441,1,664.7419419413733
+"""Dresden Lennéplatz""","""Dresden Georg-Arnhold-Bad""",594.6521692353324,443,1,658.5772774281305
+"""Dresden Stauffenbergallee""","""Dresden Heeresbäckerei""",610.7489382253622,429,1,655.0282362467009
+"""Dresden Waltherstraße""","""Dresden Hamburger Straße""",533.1480899481184,491,1,654.4392804113153
+"""Dresden Prager Straße""","""Dresden Postplatz""",436.6528736155108,1197,2,653.3418621472081
+"""Dresden-Pieschen""","""Dresden-Trachau""",1762.3599459855245,148,1,652.0731800146441
+"""Dresden Südhöhe""","""Dresden Mommsenstraße""",867.783487931098,299,1,648.6681572284958
+"""Dresden Mockritzer Straße""","""Dresden Wasaplatz""",411.846365576054,630,1,648.6580257822851
+"""Dresden Hamburger Straße""","""Dresden Waltherstraße""",533.1480899481184,485,1,646.4420590620934
+"""Dresden Rennplatzstraße""","""Dresden Rauensteinstraße""",461.48272347975654,560,1,646.0758128716591
+"""Dresden Hbf""","""Dresden-Neustadt""",2885.281670349973,447,5,644.860453323219
+"""DD Kongresszentrum/H d Presse""","""Dresden Anton-/Leipziger Str.""",762.2486953400235,676,2,644.1001475623198
+"""Dresden Wächterstraße""","""Dresden ElbePark""",472.37022827882055,545,1,643.604436029893
+"""Dresden Anton-/Leipziger Str.""","""DD Kongresszentrum/H d Presse""",762.2486953400235,675,2,643.1473366931448
+"""Dresden Heeresbäckerei""","""Dresden S-Bf. Industriegelände""",598.9889083278723,429,1,642.4156041816431
+"""Dresden Rauensteinstraße""","""Dresden Rennplatzstraße""",461.48272347975654,556,1,641.4609856368616
+"""Dresden Postplatz""","""Dresden Prager Straße""",436.6528736155108,1173,2,640.2422759387428
+"""Dresden Lene-Glatzer-Straße""","""Dresden Prellerstraße""",463.88221100117346,551,1,638.9977456541164
+"""Dresden Zoo""","""Dresden Lennéplatz""",395.0443362835919,647,1,638.9842139387099
+"""Dresden Kotteweg""","""Dresden Cämmerswalder Straße""",458.2593028562178,557,1,638.1260792272832
+"""Dresden Tolkewitz Schulcampus""","""Dresden Wasserwerk Tolkewitz""",467.4152596676842,546,1,638.0218294463889
+"""Dresden Wasserwerk Tolkewitz""","""Dresden Tolkewitz Schulcampus""",467.4152596676842,545,1,636.8532912972196
+"""Dresden Hubertusplatz""","""Dresden Trachenberger Platz""",602.940536908275,422,1,636.10226643823
+"""Dresden Rauensteinstraße""","""Dresden Liebstädter Straße""",454.05697732071445,560,1,635.6797682490002
+"""Dresden ElbePark""","""Dresden Wächterstraße""",472.37022827882055,537,1,634.1570314643166
+"""Dresden Liebstädter Straße""","""Dresden Rauensteinstraße""",454.05697732071445,556,1,631.139198475793
+"""Dresden Gustavheim""","""Dresden An der Obstplantage""",775.6532968053974,325,1,630.2183036543854
+"""Dresden Trachenberger Platz""","""Dresden Btf Trachenberge""",408.535804733468,616,1,629.1451392895407
+"""Dresden S-Bf. Freiberger Straße""","""Dresden Rosenstraße""",539.8140812357025,466,1,628.8834046395934
+"""Dresden Lohrmannstraße""","""Dresden Hülßestraße""",309.42643086003966,808,1,625.04139033728
+"""Dresden Cämmerswalder Straße""","""Dresden Kotteweg""",458.2593028562178,545,1,624.3783001415967
+"""Dresden Pirnaischer Platz""","""Dresden Synagoge""",460.45430826389384,542,1,623.9155876975761
+"""Dresden Lassallestraße""","""Dresden Prof.-Ricker-Straße""",445.61605703407724,560,1,623.8624798477082
+"""Dresden Spenerstraße""","""Dresden Bergmannstraße""",360.27664577853517,692,1,623.2785971968658
+"""Dresden Prof.-Ricker-Straße""","""Dresden Lassallestraße""",445.61605703407724,556,1,619.4063192773674
+"""Dresden Lennéplatz""","""Dresden Zoo""",395.0443362835919,627,1,619.2319971245304
+"""Dresden Hülßestraße""","""Dresden Lohrmannstraße""",309.42643086003966,800,1,618.8528617200793
+"""Dresden An der Obstplantage""","""Dresden Gustavheim""",775.6532968053974,319,1,618.5835042023044
+"""Dresden Leubener Straße""","""Dresden Hermann-Seidel-Straße""",397.74394428956987,620,1,616.5031136488333
+"""Dresden Saarstraße""","""Dresden Kotteweg""",442.3925421309278,557,1,616.0316149173169
+"""Dresden Am Weißen Adler""","""Dresden Plattleite""",734.7817260984979,334,1,613.5427412922458
+"""Dresden Körnerplatz""","""Dresden Schillerplatz""",684.1471675325272,717,2,613.1668989010275
+"""Dresden Steglichstraße""","""Dresden Rißweg""",615.6423562686882,398,1,612.5641444873447
+"""Dresden Wilhelminenstraße""","""Dresden Elbschlösser""",654.3065216373698,374,1,611.7765977309408
+"""Dresden S-Bf. Strehlen""","""Dresden Tiergartenstraße""",753.9479810334374,649,2,611.640299613376
+"""Dresden Hermann-Seidel-Straße""","""Dresden Leubener Straße""",397.74394428956987,615,1,611.5313143452137
+"""Dresden Postplatz""","""Dresden Schweriner Straße""",490.402044487763,984,2,603.1945147199485
+"""Dresden Kotteweg""","""Dresden Saarstraße""",442.3925421309278,545,1,602.759838653389
+"""Dresden Prof.-Ricker-Straße""","""Dresden Marienberger Straße""",429.575990932067,560,1,601.4063873048938
+"""Dresden Tharandter Straße""","""Dresden Oederaner Straße""",480.1246126595278,501,1,601.3560773560586
+"""Dresden Schweriner Straße""","""Dresden Postplatz""",490.402044487763,980,2,600.7425044975097
+"""Dresden Werftstraße""","""Dresden Overbeckstraße""",491.6992426779309,488,1,599.8730760670757
+"""Dresden Altwachwitz""","""Dresden Moosleite""",738.1209089134725,325,1,599.7232384921964
+"""Dresden S-Bf. Industriegelände""","""Dresden Hellersiedlung""",558.4267048759029,429,1,598.9126409794059
+"""Dresden Hbf""","""Dresden-Strehlen""",2359.9482418750695,203,2,598.836866375799
+"""Dresden Marienberger Straße""","""Dresden Prof.-Ricker-Straße""",429.575990932067,556,1,597.1106273955731
+"""Dresden Schillerplatz""","""Dresden Jüngststraße""",441.8398728853236,539,1,595.3792287129735
+"""DD Deutsches Hygiene-Museum""","""Dresden Straßburger Platz""",410.82588407074684,1159,2,595.1839995474944
+"""Dresden Waldschlößchen""","""Dresden Angelikastraße""",473.94389368181646,502,1,594.7995865706797
+"""Dresden Moosleite""","""Dresden Altwachwitz""",738.1209089134725,319,1,588.6514248584944
+"""Dresden Heinrich-Schütz-Straße""","""Dresden Gustav-Freytag-Straße""",433.65600286670997,539,1,584.3514638628917
+"""Dresden Fetscherplatz""","""Dresden Mosenstraße""",528.6772971999602,441,1,582.8667201629561
+"""Dresden Otto-Dix-Ring""","""Dresden Eugen-Bracht-Straße""",560.010821408453,416,1,582.4112542647911
+"""Dresden Bahnhof Neustadt""","""Dresden Albertplatz""",476.88124389164847,973,2,580.0068128832174
+"""Dresden Eugen-Bracht-Straße""","""Dresden Otto-Dix-Ring""",560.010821408453,414,1,579.6112001577488
+"""Dresden S-Bf. Industriegelände""","""Dresden Heeresbäckerei""",598.9889083278723,384,1,575.0293519947573
+"""Dresden Mickten""","""Dresden Altpieschen""",336.2243548059691,684,1,574.9436467182071
+"""Dresden Plattleite""","""Dresden Mordgrundbrücke""",688.0232604030336,334,1,574.499422436533
+"""Dresden Altpieschen""","""Dresden Mickten""",336.2243548059691,683,1,574.1030858311922
+"""Dresden Heckenweg""","""Dresden Meußlitzer Straße""",618.1383965165716,371,1,573.3233627691201
+"""Dresden Trachauer Straße""","""Dresden Mickten""",413.0537700366323,555,1,573.1121059258272
+"""Dresden Mickten""","""Dresden Trachauer Straße""",413.0537700366323,554,1,572.0794715007356
+"""Dresden Meußlitzer Straße""","""Dresden Heckenweg""",618.1383965165716,370,1,571.7780167778286
+"""Dresden Walpurgisstraße""","""Dresden Pirnaischer Platz""",760.890419715261,597,2,567.8144757125136
+"""Dresden Jüngststraße""","""Dresden Heinrich-Schütz-Straße""",419.74335033134673,539,1,565.6041645714897
+"""Dresden Höckendorfer Weg""","""Dresden Dorfhainer Straße""",460.6873239213241,490,1,564.341971803622
+"""Dresden Reichenbachstraße""","""Dresden Technische Universität""",572.5328024119951,394,1,563.9448103758152
+"""Dresden Bamberger Straße""","""Dresden Plauen Rathaus""",661.2648950817801,339,1,560.4219985818086
+"""Dresden Carolaplatz""","""Dresden Albertplatz""",627.8994174034515,714,2,560.4002300325805
+"""Dresden Clara-Viebig-Straße""","""Dresden Tharandter Straße""",696.9221088071117,321,1,559.2799923177071
+"""DD Deutsches Hygiene-Museum""","""Dresden Pirnaischer Platz""",384.09187052355804,1161,2,557.4133270973136
+"""Dresden Albertplatz""","""Dresden Bahnhof Neustadt""",476.88124389164847,935,2,557.3549537983641
+"""Dresden Pirnaischer Platz""","""DD Deutsches Hygiene-Museum""",384.09187052355804,1159,2,556.4530974210046
+"""Dresden Abzweig nach Reick""","""Dresden Lassallestraße""",397.26201556879005,560,1,556.166821796306
+"""Dresden Trattendorfer Straße""","""Dresden Altreick""",534.4893391347297,416,1,555.8689127001188
+"""Dresden Plauen Rathaus""","""Dresden Bamberger Straße""",661.2648950817801,336,1,555.4625118686953
+"""Dresden Wasserwerk Tolkewitz""","""Dresden Alttolkewitz""",812.8700082305885,546,2,554.7837806173766
+"""Dresden Alttolkewitz""","""Dresden Wasserwerk Tolkewitz""",812.8700082305885,545,2,553.7676931070883
+"""Dresden Altreick""","""Dresden Trattendorfer Straße""",534.4893391347297,414,1,553.1964660044453
+"""Dresden Altpieschen""","""Dresden Oschatzer Straße""",526.6526458705504,418,1,550.3520149347252
+"""Dresden Friedhof Leuben""","""Dresden Großglocknerstraße""",713.4664715614144,308,1,549.3691831022892
+"""Dresden Großglocknerstraße""","""Dresden Friedhof Leuben""",713.4664715614144,308,1,549.3691831022892
+"""Dresden Oschatzer Straße""","""Dresden Altpieschen""",526.6526458705504,417,1,549.0353833200487
+"""Dresden Peschelstraße""","""Dresden Rankestraße""",368.6255319436089,595,1,548.3304787661183
+"""Dresden Berthold-Haupt-Straße""","""Dresden Heckenweg""",589.6990248182811,371,1,546.9458455189558
+"""Dresden Elbschlösser""","""Dresden Wilhelminenstraße""",654.3065216373698,334,1,546.3459455672037
+"""Dresden Btf Trachenberge""","""Dresden Trachenberger Platz""",408.535804733468,533,1,544.3739598073461
+"""Dresden Trachauer Straße""","""Dresden Brockwitzer Straße""",372.0033284027606,554,0.9485559566787004,543.1673336825006
+"""Dresden Angelikastraße""","""Dresden Waldschlößchen""",473.94389368181646,455,1,539.1111790630662
+"""Dresden Krhs. St. Joseph-Stift""","""Dresden Fetscherplatz""",543.1922988097232,789,2,535.7234047010895
+"""Dresden Altmarkt""","""Dresden Postplatz""",469.8256735877356,907,2,532.6648574300951
+"""Dresden Rottwerndorfer Straße""","""Dresden Abzweig nach Reick""",521.7775125679318,408,1,532.2130628192905
+"""Dresden Albertplatz""","""DD Bautzner/Rothenburger Str.""",320.4878721358576,663,1,531.208648065184
+"""Dresden Wägnerstraße""","""Dresden Jacobistraße""",341.3740174685084,621,1,529.9831621198592
+"""Dresden Albertplatz""","""Dresden Carolaplatz""",627.8994174034515,674,2,529.0052591624078
+"""Dresden Krhs. St. Joseph-Stift""","""Dresden Straßburger Platz""",604.6612842533415,699,2,528.322797116357
+"""Dresden Abzweig nach Reick""","""Dresden Rottwerndorfer Straße""",521.7775125679318,405,1,528.299731475031
+"""Dresden Schillerplatz""","""Dresden Körnerplatz""",684.1471675325272,617,2,527.6485029594616
+"""Dresden Pohlandplatz""","""Dresden Schlüterstraße""",664.0922922857319,317,1,526.2931416364426
+"""Dresden Flughafenstraße""","""Dresden Rähnitzer Allee""",1633.3352361325726,257,2,524.7089446075889
+"""Dresden Altnossener Straße""","""Dresden Betriebshof Gorbitz""",923.2596313543962,227,1,523.9498407936198
+"""Dresden Strehlener Platz""","""Dresden Zellescher Weg""",646.7519331223257,324,1,523.8690658290838
+"""Dresden Albertplatz""","""Dresden Louisenstraße""",514.4504194967635,406,1,522.167175789215
+"""Dresden Lauterbacher Straße""","""DD Sankt-Pauli-Friedhof""",602.4763791072019,345,1,519.6358769799616
+"""Dresden Königsheimplatz""","""Dresden Lene-Glatzer-Straße""",375.90437871848457,551,1,517.8082816847125
+"""Dresden Tornaer Straße""","""Dresden Marie-Wittich-Straße""",576.173218825846,359,1,517.1154638961968
+"""Dresden Moosleite""","""Dresden Staffelsteinstraße""",635.9627373274047,325,1,516.7197240785164
+"""Dresden Brockwitzer Straße""","""Dresden Trachauer Straße""",372.0033284027606,555,1,516.1546181588303
+"""Dresden Koreanischer Platz""","""Dresden Cottaer Straße""",624.2699298206572,661,2,515.803029514318
+"""Dresden Käthe-Kollwitz-Platz""","""Dresden Zur Neuen Brücke""",516.7932881856195,398,1,514.2093217446915
+"""Dresden Künstlerhaus""","""Dresden Calberlastraße""",643.1331032035748,319,1,512.898649804851
+"""Dresden Nürnberger Platz""","""Dresden Bernhardstraße""",536.6192722633921,380,1,509.78830865022246
+"""Dresden Flügelweg""","""Dresden Altcotta""",589.8293353832022,344,1,507.25322842955393
+"""Dresden Ludwig-Hartmann-Straße""","""Dresden Altenberger Straße""",257.897163198368,786,1,506.7679256847931
+"""DD Wilschdorfer Landstraße""","""DD Wilschdorf Industriegebiet""",649.3286256991778,310,1,503.2296849168627
+"""Dresden Georg-Palitzsch-Straße""","""Dresden Prohlis Gleisschleife""",308.87439974248474,649,1,501.14871358218153
+"""Dresden Karl-Marx-Straße""","""Dresden Zur Neuen Brücke""",813.0340876514422,246,1,500.01596390563697
+"""Dresden Altcotta""","""Dresden Flügelweg""",589.8293353832022,339,1,499.8803617372638
+"""Dresden Dorfhainer Straße""","""Dresden Höckendorfer Weg""",460.6873239213241,434,1,499.8457464546366
+"""Dresden-Dobritz""","""Dresden-Niedersedlitz""",1928.9451020825372,207,2,499.11454516385646
+"""Dresden Oschatzer Straße""","""Dresden Alexander-Puschkin-Pl""",477.4093505985341,418,1,498.89277137546816
+"""Dresden Strehlener Platz""","""Dresden Uhlandstraße""",674.9324479943843,295,1,497.7626803958584
+"""Dresden Alexander-Puschkin-Pl""","""Dresden Oschatzer Straße""",477.4093505985341,417,1,497.6992479989718
+"""Dresden Budapester Straße""","""Dresden Hauptbahnhof""",762.3672386619371,521,2,496.49166417858646
+"""Dresden Künstlerhaus""","""Dresden Josef-Herrmann-Straße""",607.3178618772015,325,1,493.44576277522617
+"""Dresden L.-da-Vinci-Straße""","""Dresden Bodemerweg""",469.9434537019435,420,1,493.44062638704065
+"""Dresden Washingtonstraße""","""Dresden Riegelplatz""",285.69012446961506,690,1,492.81546471008596
+"""Dresden Riegelplatz""","""Dresden Washingtonstraße""",285.69012446961506,689,1,492.1012393989119
+"""Dresden Moritzburger Weg""","""Dresden Infineon Süd""",458.7299752283585,429,1,491.9878984324145
+"""Dresden Meußlitzer Straße""","""Dresden Freystraße""",430.6270371029732,455,1,489.83825470463194
+"""Dresden-Niedersedlitz""","""Dresden-Dobritz""",1928.9451020825372,203,2,489.4698196534439
+"""Dresden ElbePark""","""Dresden Washingtonstraße""",283.64431373352954,690,1,489.28644119033845
+"""Dresden Prohlis Gleisschleife""","""Dresden Georg-Palitzsch-Straße""",308.87439974248474,633,1,488.7937375924821
+"""Dresden Bodemerweg""","""Dresden L.-da-Vinci-Straße""",469.9434537019435,416,1,488.74119185002115
+"""Dresden Washingtonstraße""","""Dresden ElbePark""",283.64431373352954,689,1,488.5773304060046
+"""Dresden Freystraße""","""Dresden Meußlitzer Straße""",430.6270371029732,453,1,487.6851195191171
+"""Dresden Hülßestraße""","""Dresden Altreick""",316.9597865880887,613,1,485.740872946246
+"""Dresden Josef-Herrmann-Straße""","""Dresden Künstlerhaus""",607.3178618772015,319,1,484.33599484706815
+"""Dresden Altreick""","""Dresden Hülßestraße""",316.9597865880887,607,1,480.98647614742464
+"""Dresden Weißeritzstraße""","""DD Krankenhaus Friedrichstadt""",457.1867260741225,420,1,480.0460623778286
+"""DD Wilschdorf Industriegebiet""","""DD Wilschdorfer Landstraße""",649.3286256991778,293,1,475.6332183246477
+"""DD Kongresszentrum/H d Presse""","""Dresden Bahnhof Mitte""",409.96352500099493,462,1,473.5078713761491
+"""DD Bautzner/Rothenburger Str.""","""Dresden Rosa-Luxemburg-Platz""",361.9650477392427,521,1,471.4594746803636
+"""DD Krankenhaus Friedrichstadt""","""Dresden Weißeritzstraße""",457.1867260741225,412,1,470.9023278563462
+"""Dresden Schweriner Straße""","""Dresden Bahnhof Mitte""",381.2594193514056,984,2,468.94908580222886
+"""Dresden Bahnhof Mitte""","""DD Kongresszentrum/H d Presse""",409.96352500099493,457,1,468.38332731363676
+"""Dresden Altcotta""","""Dresden Ockerwitzer Straße""",460.34043646459173,406,1,467.24554301156064
+"""Dresden Hbf""","""Dresden Freiberger Straße""",1187.5496629013805,157,1,466.11324268879184
+"""Dresden Bunsenstraße""","""Dresden Wächterstraße""",340.7480060274734,545,1,464.2691582124325
+"""Dresden Zellescher Weg""","""Dresden SLUB""",549.2196498199534,338,1,464.0906040978606
+"""Dresden Zwinglistraße""","""Dresden Grunaer Weg""",348.2256512009733,533,1,464.0106802252968
+"""Dresden Plauen Nöthnitzer Str.""","""Dresden Münchner Platz""",492.45452340853166,376,1,462.9072520040197
+"""Dresden Leiblstraße""","""DD C-D-Friedrich-Straße""",575.2935712600801,320,1,460.23485700806407
+"""Dresden Altwachwitz""","""Dresden Josef-Herrmann-Straße""",575.7107918139205,319,1,459.1293564716016
+"""Dresden Wächterstraße""","""Dresden Bunsenstraße""",340.7480060274734,537,1,457.45419809188303
+"""Dresden Taubenberg""","""Dresden Rossendorfer Straße""",668.7714844956112,273,1,456.4365381682546
+"""Dresden Alexander-Puschkin-Pl""","""Dresden Alter Schlachthof""",436.0819250653055,418,1,455.70561169324424
+"""Dresden Brunnenweg""","""Dresden Hellerau Kiefernweg""",408.0358086749217,446,1,454.9599266725377
+"""Dresden Käthe-Kollwitz-Ufer""","""Dresden Waldschlößchen""",842.3099930421362,216,1,454.8473962427535
+"""Dresden Alter Schlachthof""","""Dresden Alexander-Puschkin-Pl""",436.0819250653055,417,1,454.61540688058096
+"""Dresden Mitte""","""Dresden Hbf""",1823.86763422356,299,3,454.44701886070374
+"""Dresden ElbePark""","""Dresden Gewerbegebiet Kaditz""",527.8619121672319,344,1,453.96124446381947
+"""Dresden Ockerwitzer Straße""","""Dresden Altcotta""",460.34043646459173,393,1,452.2844788264614
+"""Dresden Rathaus Pillnitz""","""Dresden Pillnitzer Platz""",429.5301163671772,420,1,451.00662218553606
+"""Dresden Babisnauer Straße""","""Dresden Campingplatz Mockritz""",407.9199456564094,442,1,450.75153995033247
+"""Dresden Flughafenstraße""","""Dresden Flughafen""",536.4772669798091,336,1,450.64090426303966
+"""Dresden An der Flutrinne""","""Dresden Brockwitzer Straße""",304.1148175423451,555,0.9378378378378378,449.9277938207534
+"""Dresden Jacobistraße""","""Dresden Wägnerstraße""",341.3740174685084,527,1,449.76026801475973
+"""Dresden Rißweg""","""Dresden Steglichstraße""",615.6423562686882,292,1,449.41892007614234
+"""DD C-D-Friedrich-Straße""","""Dresden Weberplatz""",633.9868318826688,283,1,448.5456835569881
+"""Dresden Am Olter""","""Dresden Elsterweg""",597.9498641321499,266,0.8890977443609023,447.23615842002533
+"""Dresden Coschütz""","""Dresden Achtbeeteweg""",372.67630850552166,240,0.5,447.211570206626
+"""Dresden Pillnitzer Platz""","""Dresden Rathaus Pillnitz""",429.5301163671772,416,1,446.71132102186425
+"""Dresden Cäcilienstraße""","""Dresden Hugo-Bürkner-Straße""",428.80520357159656,416,1,445.95741171446036
+"""Dresden Flügelweg""","""DD Cossebauder Str (Hp Cotta)""",726.2844657578936,491,2,445.7570908589072
+"""Dresden Hellerau Kiefernweg""","""Dresden Brunnenweg""",408.0358086749217,435,1,443.73894193397734
+"""Dresden Mitte""","""Dresden Freiberger Straße""",957.2919680810897,185,1,442.747535237504
+"""Dresden Erich-Kästner-Straße""","""DD Prohlis Kaufpark Nickern""",335.5873313692352,527,1,442.1363090789673
+"""Dresden Infineon Süd""","""Dresden Moritzburger Weg""",458.7299752283585,384,1,440.3807762192242
+"""Dresden Hugo-Bürkner-Straße""","""Dresden Mockritzer Straße""",278.1657620773619,630,0.9952380952380953,440.2073005123801
+"""Dresden Nordstraße""","""Dresden Waldschlößchen""",468.0600042746393,374,1,437.63610399678777
+"""Dresden Plauen Rathaus""","""Dresden S-Bf. Plauen""",234.68925014287555,743,1,435.9352821403913
+"""Dresden Maxim-Gorki-Straße""","""DD Sankt-Pauli-Friedhof""",413.7796037976399,421,1,435.50303299701596
+"""DD Sankt-Pauli-Friedhof""","""Dresden Maxim-Gorki-Straße""",413.7796037976399,421,1,435.50303299701596
+"""Dresden Straßburger Platz""","""Dresden Georg-Arnhold-Bad""",397.72395291921697,437,1,434.5134185642445
+"""Dresden S-Bf. Plauen""","""Dresden Plauen Rathaus""",234.68925014287555,740,1,434.17511276431975
+"""Dresden Münzmeisterstraße""","""Dresden Altmockritz""",475.22312972049673,365,1,433.64110586995326
+"""Dresden Marienberger Straße""","""Dresden Rennplatzstraße""",308.735197676324,560,1,432.22927674685354
+"""Dresden Elsterweg""","""Dresden Am Olter""",597.9498641321499,289,1,432.01877683547826
+"""Dresden Altplauen""","""Dresden Würzburger Straße""",313.3728924383726,549,1,430.1042948716664
+"""Dresden An der Obstplantage""","""Dresden Van-Gogh-Straße""",528.6389922879098,325,1,429.51918123392664
+"""Dresden Neuländer Straße""","""Dresden Heidefriedhof""",753.256265753096,228,1,429.35607147926476
+"""Dresden Rennplatzstraße""","""Dresden Marienberger Straße""",308.735197676324,556,1,429.1419247700904
+"""Dresden-Reick""","""Dresden-Dobritz""",1657.9139684451368,207,2,428.98523933517913
+"""DD C-D-Friedrich-Straße""","""Dresden Wasaplatz""",266.7324654760931,643,1,428.7724382528197
+"""Dresden Hebbelplatz""","""Dresden Chamissostraße""",443.1196562318371,387,1,428.71826740430237
+"""Dresden Technische Universität""","""Dresden Reichenbachstraße""",572.5328024119951,299,1,427.9682698029664
+"""Dresden Mommsenstraße""","""Dresden Südhöhe""",867.783487931098,394,2,427.3833678060658
+"""Dresden Marie-Wittich-Straße""","""Dresden Spitzwegstraße""",472.88383484865443,359,1,424.41324177666735
+"""Dresden Gamigstraße""","""Dresden Tornaer Straße""",581.7356395478868,291,1,423.2126777710876
+"""Dresden Overbeckstraße""","""Dresden Werftstraße""",491.6992426779309,344,1,422.8613487030206
+"""Dresden Chamissostraße""","""Dresden Hebbelplatz""",443.1196562318371,381,1,422.0714725608248
+"""Dresden Augsburger Straße""","""Dresden Königsheimplatz""",306.1769885437234,551,1,421.75880171897893
+"""Dresden Van-Gogh-Straße""","""Dresden An der Obstplantage""",528.6389922879098,319,1,421.58959634960803
+"""Dresden Guerickestraße""","""Dresden Berthold-Haupt-Straße""",551.0119435919548,306,1,421.52413684784545
+"""Dresden Brockwitzer Straße""","""Dresden An der Flutrinne""",304.1148175423451,554,1,421.1990222961479
+"""Dresden Schwimmhalle Bühlau""","""Dresden Am Weißen Adler""",504.2564266550341,334,1,421.0541162569534
+"""Dresden Berthold-Haupt-Straße""","""Dresden Guerickestraße""",551.0119435919548,304,1,418.76907712988566
+"""Dresden Neustädter Markt""","""Dresden Palaisplatz""",393.1121923602548,426,1,418.66448486367136
+"""Dresden Palaisplatz""","""Dresden Neustädter Markt""",393.1121923602548,425,1,417.6817043827707
+"""Dresden Oederaner Straße""","""Dresden Rosenstraße""",332.78352398569285,501,1,416.81136379208033
+"""Dresden Heidefriedhof""","""Dresden Neuländer Straße""",753.256265753096,221,1,416.1740868285856
+"""Dresden Campingplatz Mockritz""","""Dresden Babisnauer Straße""",407.9199456564094,407,1,415.05854470539657
+"""Dresden Ludwig-Hartmann-Straße""","""Dresden Johannisfriedhof""",289.15069015319864,574,1,414.93124036984005
+"""Dresden Louisenstraße""","""Dresden Bischofsweg""",406.2836220610809,408,1,414.4092945023025
+"""Dresden Mordgrundbrücke""","""Dresden Elbschlösser""",992.0210298537204,334,2,414.1687799639282
+"""Dresden Großenhainer Platz""","""Dresden Liststraße""",392.34378810855355,422,1,413.92269645452393
+"""Dresden Leutewitz""","""Dresden Gottfried-Keller-Str.""",596.0904222465628,555,2,413.5377304335529
+"""Dresden-Neustadt""","""Dresden-Klotzsche""",6397.353081941481,129,5,412.62927378522545
+"""Dresden Johannisfriedhof""","""Dresden Ludwig-Hartmann-Straße""",289.15069015319864,570,1,412.03973346830804
+"""Dresden Klosterteichplatz""","""Dresden Altleubnitz""",408.67496689242756,403,1,411.7400291441208
+"""Dresden Postplatz""","""Dresden Theaterplatz""",550.0257474613334,598,2,411.1442462273467
+"""Dresden Synagoge""","""Dresden Carolaplatz""",606.5966474969837,542,2,410.9692286792064
+"""Dresden Flughafen""","""Dresden Flughafen West""",298.3618297779566,550,1,410.24751594469035
+"""Dresden Stauffenbergallee""","""Dresden Tannenstraße""",427.2440945976403,384,1,410.15433081373465
+"""Dresden Gewerbegebiet Kaditz""","""Dresden Overbeckstraße""",476.0314834998926,344,1,409.3870758099076
+"""Dresden Cottaer Straße""","""Dresden Wernerstraße""",584.5858675743408,280,1,409.2101073020385
+"""Dresden Theaterplatz""","""Dresden Postplatz""",550.0257474613334,595,2,409.0816496743667
+"""Dresden Enno-Heidebroek-Str.""","""Dresden Lohrmannstraße""",414.6298567296355,394,1,408.410408878691
+"""Dresden Zwinglistraße""","""Dresden Schneebergstraße""",372.7615871301598,435,1,405.3782260040487
+"""Dresden Wernerstraße""","""Dresden Cottaer Straße""",584.5858675743408,277,1,404.82571329523097
+"""DD Sankt-Pauli-Friedhof""","""Dresden Lauterbacher Straße""",602.4763791072019,268,1,403.65917400182525
+"""Dresden Overbeckstraße""","""Dresden Gewerbegebiet Kaditz""",476.0314834998926,339,1,403.436682266159
+"""Dresden Fabrikstraße""","""Dresden Tharandter Straße""",476.18161899107855,338,1,402.37346804746136
+"""Dresden Schillerplatz""","""Dresden Wägnerstraße""",258.6066975741866,621,1,401.48689798392473
+"""Dresden Prager Straße""","""Dresden Pirnaischer Platz""",540.3005874616662,594,2,401.1731861902871
+"""Dresden Am Olter""","""Dresden Hellerberge""",1109.821630859819,289,2,400.9230641481095
+"""Dresden Bernhardstraße""","""Dresden Chemnitzer Straße""",420.63437273431214,380,1,399.60265409759654
+"""Dresden Lohrmannstraße""","""Dresden Enno-Heidebroek-Str.""",414.6298567296355,384,1,398.04466246045007
+"""DD Bautzner/Rothenburger Str.""","""Dresden Pulsnitzer Straße""",423.946683391239,374,1,396.39014897080847
+"""Dresden Staffelsteinstraße""","""Dresden Gustavheim""",487.8262474868927,325,1,396.3588260831003
+"""Dresden Jacob-Winter-Platz""","""Dresden Albert-Wolf-Platz""",500.223372541769,633,2,395.8017435236747
+"""Dresden Zschertnitzer Straße""","""Dresden Wilhelm-Busch-Straße""",388.5045845201457,407,1,395.30341474924825
+"""Dresden Käthe-Kollwitz-Platz""","""Dresden Arkonastraße""",580.5080961548016,272,1,394.74550538526506
+"""Dresden Lipsiusstraße""","""Dresden Comeniusplatz""",472.137259470641,668,2,394.2346116579852
+"""Dresden Südhöhe""","""Dresden Höckendorfer Weg""",321.7827706205995,490,1,394.1838940102343
+"""Dresden Agentur für Arbeit""","""Dresden Chemnitzer Straße""",464.91219252540446,339,1,394.01308316528025
+"""Dresden Johannisfriedhof""","""Dresden Tolkewitz Schulcampus""",274.3810941022221,574,1,393.7368700366887
+"""Dresden Eugen-Bracht-Straße""","""Dresden Cäcilienstraße""",378.0064146553221,416,1,393.12667124153495
+"""Dresden Cäcilienstraße""","""Dresden Eugen-Bracht-Straße""",378.0064146553221,414,1,391.23663916825836
+"""Dresden Fritz-Meinhardt-Straße""","""Dresden Gamigstraße""",537.6462106040859,291,1,391.1376182144725
+"""Dresden Tolkewitz Schulcampus""","""Dresden Johannisfriedhof""",274.3810941022221,570,1,390.99305909566647
+"""Dresden Altmockritz""","""Dresden Münzmeisterstraße""",475.22312972049673,329,1,390.8710241951086
+"""Dresden Waldschlößchen""","""Dresden Nordstraße""",468.0600042746393,334,1,390.8301035693238
+"""Dresden Chemnitzer Straße""","""Dresden Agentur für Arbeit""",464.91219252540446,336,1,390.5262417213397
+"""Dresden Pulsnitzer Straße""","""Dresden Diakonissenkrankenhaus""",417.64213782436457,374,1,390.4953988657808
+"""Dresden-Strehlen""","""Dresden-Reick""",2260.6749294739616,207,3,389.96642533425836
+"""Dresden Rosa-Luxemburg-Platz""","""Dresden Sachsenallee""",598.4002570954457,521,2,389.70816743340896
+"""Dresden Hauptbahnhof""","""Dresden Hauptbahnhof Nord""",219.80490211671147,708,1,389.05467674657933
+"""Dresden Gustavheim""","""Dresden Staffelsteinstraße""",487.8262474868927,319,1,389.04143237079694
+"""Dresden Karcherallee""","""Dresden Tiergartenstraße""",1020.7793109229084,304,2,387.89613815070516
+"""Dresden Rosenstraße""","""Dresden Oederaner Straße""",332.78352398569285,466,1,387.6928054433322
+"""Dresden Westendstraße""","""Dresden Plauenscher Ring""",351.06792488554413,321,0.7274143302180686,387.3061032990508
+"""Dresden Körnerplatz""","""Dresden Calberlastraße""",475.27833238643933,325,1,386.16364506398196
+"""Dresden SLUB""","""Dresden Technische Universität""",456.4565087183937,338,1,385.7057498670427
+"""Dresden Anton-/Leipziger Str.""","""Dresden Bahnhof Neustadt""",428.1778684086677,720,2,385.3600815678009
+"""Dresden Bergmannstraße""","""Dresden Wittenberger Straße""",492.1717142650486,313,1,385.1243664124005
+"""Dresden S-Bf. Plauen""","""Dresden Altplauen""",212.36138333422733,725,1,384.905007293287
+"""Dresden Jacobistraße""","""Dresden Niederwaldstraße""",485.3002595011003,317,1,384.60045565462195
+"""DD Prohlis Kaufpark Nickern""","""Dresden Erich-Kästner-Straße""",335.5873313692352,458,1,384.24749441777425
+"""Dresden Alttolkewitz""","""Dresden Hermann-Seidel-Straße""",281.34713554095407,546,1,384.0388400134023
+"""Dresden Münzmeisterstraße""","""Dresden Räcknitzhöhe""",466.70230788421935,329,1,383.8626482347704
+"""Dresden Altplauen""","""Dresden S-Bf. Plauen""",212.36138333422733,723,1,383.8432003766159
+"""Dresden Hermann-Seidel-Straße""","""Dresden Alttolkewitz""",281.34713554095407,545,1,383.33547217454986
+"""Dresden Altleuben""","""Dresden Rottwerndorfer Straße""",394.1281207212344,389,1,383.2895974014004
+"""Dresden-Reick""","""Dresden-Strehlen""",2260.6749294739616,203,3,382.43084223601187
+"""Dresden Carolaplatz""","""Dresden Synagoge""",606.5966474969837,504,2,382.15588792309967
+"""Dresden Werftstraße""","""Dresden Flügelweg""",885.7023603829081,344,2,380.8520149646505
+"""Dresden Wilder Mann""","""Dresden Dorothea-Erxleben-Str""",375.6473003985908,405,1,380.34289165357313
+"""Dresden Marie-Wittich-Straße""","""Dresden Tornaer Straße""",576.173218825846,264,1,380.27432442505835
+"""Dresden Räcknitzhöhe""","""Dresden Münzmeisterstraße""",466.70230788421935,325,1,379.1956251559282
+"""Dresden Straßburger Platz""","""Dresden Krhs. St. Joseph-Stift""",604.6612842533415,500,2,377.9133026583384
+"""Dresden Freiberger Straße""","""Dresden Mitte""",957.2919680810897,157,1,375.7370974718277
+"""Dresden Bernhardstraße""","""Dresden Nürnberger Platz""",536.6192722633921,279,1,374.29194240371595
+"""Dresden Fritz-Meinhardt-Straße""","""DD Prohlis Kaufpark Nickern""",628.8968230118592,238,1,374.19360969205616
+"""Dresden Wittenberger Straße""","""Dresden Bergmannstraße""",492.1717142650486,304,1,374.0505028414369
+"""Dresden Quohrener Straße""","""Dresden Cunewalder Straße""",521.0965113340944,287,1,373.8867468822128
+"""Dresden Mickten""","""Dresden Alttrachau""",592.104876354692,252,1,373.026072103456
+"""Dresden Betriebshof Gorbitz""","""Dresden Schlehenstraße""",437.35583641086293,682,2,372.8458505402607
+"""Dresden Gutenbergstraße""","""Dresden Neubertstraße""",426.5736105445749,349,1,372.1854752001416
+"""Dresden Hellerberge""","""Dresden Lauterbacher Straße""",766.5880144667027,193,1,369.87871698018404
+"""Dresden Bischofsweg""","""Dresden Louisenstraße""",406.2836220610809,364,1,369.71809607558356
+"""Dresden Neuostra""","""Dresden Klosterteichplatz""",366.8420230081413,403,1,369.5933381807024
+"""Dresden Angelikastraße""","""Dresden Wilhelminenstraße""",394.7827982930599,374,1,369.121916404011
+"""Dresden Hellerberge""","""Dresden Am Olter""",1109.821630859819,266,2,369.01569226088975
+"""Dresden Koblenzer Straße""","""Dresden Julius-Vahlteich-Str.""",293.4514394228335,501,1,367.5479278770989
+"""Dresden Budapester Straße""","""Dresden S-Bf. Freiberger Straße""",614.8915121994554,478,2,367.3976785391746
+"""Dresden Alter Schlachthof""","""Dresden Anton-/Leipziger Str.""",702.7870194207417,418,2,367.2062176473375
+"""Dresden Bahnhof Neustadt""","""Dresden Anton-/Leipziger Str.""",428.1778684086677,686,2,367.16252216043256
+"""Dresden Hauptbahnhof Nord""","""Dresden Hauptbahnhof""",219.80490211671147,668,1,367.0741865349081
+"""Dresden Elisabethstraße""","""Dresden Tännichtstraße""",459.4293590085371,317,1,364.0977670142657
+"""DD Kongresszentrum/H d Presse""","""Dresden Am Zwingerteich""",681.1274495197566,213,1,362.7003668692704
+"""Dresden Kirschenstraße""","""Dresden Schlehenstraße""",460.8410947196286,629,2,362.3363107233079
+"""DD Wilschdorfer Landstraße""","""Dresden An der Bartlake""",401.64393787365856,263,0.7300380228136882,361.73580128623814
+"""Dresden Neubertstraße""","""Dresden Gutenbergstraße""",426.5736105445749,339,1,361.5211349365272
+"""Dresden Coventrystraße""","""Dresden Hebbelplatz""",372.64059582175133,387,1,360.5297764575444
+"""Dresden Strehlener Platz""","""Dresden Lennéplatz""",437.148550047958,329,1,359.5546824144455
+"""Dresden Tharandter Straße""","""Dresden Clara-Viebig-Straße""",696.9221088071117,206,1,358.91488603566256
+"""Dresden Rähnitzer Allee""","""Dresden Flughafenstraße""",1633.3352361325726,263,3,357.97263925238883
+"""Dresden Flensburger Straße""","""Dresden Podemusstraße""",652.6912352938015,219,1,357.3484513233563
+"""Dresden-Pieschen""","""Dresden Bischofsplatz""",1795.7507895151625,159,2,356.90546941613854
+"""Dresden Schlüterstraße""","""Dresden Pohlandplatz""",664.0922922857319,214,1,355.2893763728665
+"""Dresden Hebbelplatz""","""Dresden Coventrystraße""",372.64059582175133,381,1,354.94016752021815
+"""Dresden ElbePark""","""Dresden Sörnewitzer Straße""",288.8774574816563,491,1,354.5970790587331
+"""Dresden Sachsenallee""","""Dresden Permoserstraße""",490.36186251940507,289,1,354.28644567027015
+"""Dresden Lennéplatz""","""Dresden Strehlener Platz""",437.148550047958,324,1,354.090325538846
+"""Dresden Walpurgisstraße""","""Dresden Prager Straße""",413.967291144876,683,2,353.42457481493784
+"""Dresden Sörnewitzer Straße""","""Dresden ElbePark""",288.8774574816563,489,1,353.15269177132484
+"""Dresden Infineon Süd""","""Dresden Infineon Nord""",572.6186952548543,246,1,352.1604975817354
+"""Dresden Südhöhe""","""Dresden Ludwig-Renn-Allee""",391.02488011139104,360,1,351.9223921002519
+"""Dresden Am Steinacker""","""Dresden Am Festspielhaus""",576.5362383471274,243,1,350.2457647958799
+"""Dresden Liststraße""","""Dresden Bürgerstraße""",526.5799996998599,266,1,350.17569980040685
+"""Dresden Bürgerstraße""","""Dresden Liststraße""",526.5799996998599,266,1,350.17569980040685
+"""Dresden Ludwig-Renn-Allee""","""Dresden Münzmeisterstraße""",388.90961776798446,360,1,350.018655991186
+"""Dresden Wieckestraße""","""Dresden Otto-Dix-Ring""",336.0026635373818,416,1,349.44277007887706
+"""Dresden Podemusstraße""","""Dresden Flensburger Straße""",652.6912352938015,214,1,349.18981088218374
+"""Dresden Höckendorfer Weg""","""Dresden Südhöhe""",321.7827706205995,434,1,349.13430612335037
+"""Dresden Diakonissenkrankenhaus""","""Dresden Pulsnitzer Straße""",417.64213782436457,334,1,348.7311850833444
+"""Dresden Otto-Dix-Ring""","""Dresden Wieckestraße""",336.0026635373818,414,1,347.7627567611902
+"""Dresden Pfotenhauerstraße""","""Dresden Johannstadt""",412.6826745345041,337,1,347.68515329531965
+"""Dresden Chemnitzer Straße""","""Dresden Bamberger Straße""",409.68388340200516,339,1,347.20709118319934
+"""Dresden Bremer Straße""","""Dresden Flügelweg""",282.77199381570966,491,1,347.10262240878353
+"""DD C-D-Friedrich-Straße""","""Dresden Zellescher Weg""",820.3332949642805,338,2,346.59081712240857
+"""Dresden Lohrmannstraße""","""Dresden Wieckestraße""",319.9803975891112,416,0.9603365384615384,346.5239529735996
+"""Dresden Podemusstraße""","""Dresden Am Urnenfeld""",632.5468164154092,219,1,346.31938198743654
+"""Dresden Rossendorfer Straße""","""Dresden Bühlau Ullersdorfer Pl""",494.6681517856377,280,1,346.2677062499464
+"""Dresden Am Festspielhaus""","""Dresden Am Steinacker""",576.5362383471274,240,1,345.92174300827645
+"""Dresden Flügelweg""","""Dresden Bremer Straße""",282.77199381570966,485,0.9927835051546392,345.35328268587904
+"""Dresden Leiblstraße""","""Dresden Zschertnitzer Straße""",419.53573634804917,329,1,345.0681431462704
+"""Dresden Prager Straße""","""Dresden Walpurgisstraße""",413.967291144876,666,2,344.6277698781093
+"""Dresden Mohorner Straße""","""Dresden Altplauen""",295.4045651573813,466,1,344.1463184083492
+"""Dresden Bamberger Straße""","""Dresden Chemnitzer Straße""",409.68388340200516,336,1,344.13446205768435
+"""Dresden Körnerplatz""","""Dresden Rißweg""",471.07189800444354,292,1,343.8824855432437
+"""Dresden Niederwaldplatz""","""Dresden Altenberger Straße""",487.1806418761483,281,1,342.2444009179942
+"""Dresden Mosenstraße""","""Dresden Spenerstraße""",310.2778417164286,441,1,342.0813204923625
+"""Dresden Arkonastraße""","""Dresden Käthe-Kollwitz-Platz""",580.5080961548016,235,1,341.0485064909459
+"""Dresden Josephinenstraße""","""Dresden Budapester Straße""",402.1703620214676,339,1,340.8393818131938
+"""Dresden Gottfried-Keller-Str.""","""Dresden Schunckstraße""",381.55541937509435,357,1,340.5382117922717
+"""Dresden Arkonastraße""","""DD Industriepark Klotzsche""",500.5663253946658,272,1,340.38510126837275
+"""Dresden Altenberger Straße""","""Dresden Niederwaldplatz""",487.1806418761483,279,1,339.80849770861346
+"""Dresden Schunckstraße""","""Dresden Gottfried-Keller-Str.""",381.55541937509435,355,1,338.63043469539616
+"""Dresden Am Urnenfeld""","""Dresden Podemusstraße""",632.5468164154092,214,1,338.4125467822439
+"""Dresden Johannstadt""","""Dresden Pfotenhauerstraße""",412.6826745345041,328,1,338.39979311829336
+"""Dresden Rosenstraße""","""Dresden S-Bf. Freiberger Straße""",539.8140812357025,501,2,338.0585683738587
+"""Dresden Budapester Straße""","""Dresden Josephinenstraße""",402.1703620214676,336,1,337.8231040980328
+"""Dresden Gerichtsstraße""","""Dresden St.-Benno-Gymnasium""",385.4588371678277,349,1,336.31283542892965
+"""Dresden Zschertnitzer Straße""","""Dresden Leiblstraße""",419.53573634804917,320,1,335.62858907843935
+"""Dresden Laibacher Straße""","""Dresden Leubener Straße""",434.9661985120745,308,1,334.9239728542974
+"""Dresden Leubener Straße""","""Dresden Laibacher Straße""",434.9661985120745,308,1,334.9239728542974
+"""Dresden Uhlandstraße""","""Dresden Strehlener Platz""",674.9324479943843,198,1,334.09156175722023
+"""Dresden Pohlandplatz""","""Dresden Gottleubaer Straße""",534.0549646164369,249,1,332.44921547373195
+"""Dresden Bischofsplatz""","""Dresden-Pieschen""",1795.7507895151625,148,2,332.2138960603051
+"""Dresden Großenhainer Platz""","""Dresden Lößnitzstraße""",472.8162639995493,281,1,332.1534254596834
+"""DD Cossebauder Str (Hp Cotta)""","""Dresden Gottfried-Keller-Str.""",168.97783614594837,785,1,331.61900343642367
+"""Dresden Altplauen""","""Dresden Felsenkeller""",1078.319291487099,123,1,331.58318213228296
+"""Dresden Wieckestraße""","""Dresden Lohrmannstraße""",319.9803975891112,414,1,331.17971150473005
+"""Dresden Grunaer Weg""","""Dresden Tiergartenstraße""",637.3131554618948,415,2,330.60619939585797
+"""Dresden Hirtenstraße""","""Dresden Am Altfrankener Park""",585.0938310383214,226,1,330.57801453665155
+"""Dresden Striesener Straße""","""Dresden Gerokstraße""",378.60336058643196,349,1,330.33143211166185
+"""Dresden S-Bahnhof Niedersedlitz""","""Dresden Schönaer Straße""",634.7574493553242,208,1,330.07387366476854
+"""Dresden Lößnitzstraße""","""Dresden Großenhainer Platz""",472.8162639995493,279,1,329.7893441396856
+"""Dresden Wilhelminenstraße""","""Dresden Angelikastraße""",394.7827982930599,334,1,329.643636574705
+"""Dresden Rähnitzer Allee""","""Dresden An der Bartlake""",406.94449179539436,162,0.5,329.6250383542694
+"""Dresden Pennricher Straße""","""Dresden Birkenhainer Straße""",447.70157010826034,294,1,329.06065402957137
+"""Dresden Schwimmhalle Bühlau""","""Dresden Hegereiterstraße""",350.9818302870366,374,1,328.16801131837923
+"""Dresden Hans-Dankner-Straße""","""Dresden Lennéplatz""",616.1049724257184,213,1,328.07589781669503
+"""Dresden Bahnhof Mitte""","""Dresden Weißeritzstraße""",312.3879357699332,420,1,328.0073325584299
+"""Dresden Am Altfrankener Park""","""Dresden Hirtenstraße""",585.0938310383214,224,1,327.65254538145996
+"""Dresden Technische Universität""","""Dresden Nürnberger Platz""",387.1262717780714,338,1,327.12169965247034
+"""Dresden St.-Benno-Gymnasium""","""Dresden Gerichtsstraße""",385.4588371678277,339,1,326.676364499734
+"""Dresden Lauterbacher Straße""","""Dresden Hellerberge""",766.5880144667027,170,1,325.79990614834867
+"""Dresden Rankestraße""","""Dresden S-Bf. Trachau West""",518.4699409088432,251,1,325.33988792029913
+"""Dresden Gottfried-Keller-Str.""","""DD Cossebauder Str (Hp Cotta)""",168.97783614594837,769,1,324.8598899905857
+"""Dresden Seidnitzer Weg""","""Dresden S-Bahnhof Dobritz""",652.9247716297554,199,1,324.83007388580324
+"""Dresden Georg-Arnhold-Bad""","""Dresden Lennéplatz""",594.6521692353324,437,2,324.8287474448003
+"""Dresden Bischofsplatz""","""Dresden-Neustadt""",814.5824152237007,159,1,323.796510051421
+"""Dresden Achtbeeteweg""","""Dresden Coschütz""",372.67630850552166,401,1.1546134663341645,323.57841838011007
+"""Dresden Postplatz""","""Dresden Schwimmhalle Freiberger Platz""",493.6249438964712,262,1,323.3243382521886
+"""Dresden Mordgrundbrücke""","""Dresden Plattleite""",688.0232604030336,374,2,321.6508742384182
+"""Dresden Merbitzer Straße""","""Dresden Zschonergrundstraße""",587.1680469133723,219,1,321.47450568507134
+"""Dresden Am Festspielhaus""","""Dresden Brunnenweg""",528.8841145657941,243,1,321.2970995987199
+"""Dresden Gerokstraße""","""Dresden Striesener Straße""",378.60336058643196,339,1,320.8663480970011
+"""Dresden SLUB""","""Dresden Zellescher Weg""",549.2196498199534,233,1,319.9204460201228
+"""Dresden Sörnewitzer Straße""","""Dresden An der Flutrinne""",296.45717900046355,430,1,318.69146742549833
+"""Dresden An der Flutrinne""","""Dresden Sörnewitzer Straße""",296.45717900046355,429,1,317.9503244779971
+"""Dresden Hubertusplatz""","""Dresden Dorothea-Erxleben-Str""",479.39011846302077,265,1,317.5959534817512
+"""Dresden Brunnenweg""","""Dresden Am Festspielhaus""",528.8841145657941,240,1,317.3304687394765
+"""Dresden Birkenhainer Straße""","""Dresden Pennricher Straße""",447.70157010826034,283,1,316.74886085159415
+"""Dresden Ludwig-Renn-Allee""","""Dresden Südhöhe""",391.02488011139104,324,1,316.73015289022675
+"""Dresden Trachenberger Platz""","""Dresden S-Bf. Pieschen""",373.16637500192013,339,1,316.2585028141273
+"""Dresden Großglocknerstraße""","""Dresden Laibacher Straße""",410.5257882613893,308,1,316.1048569612698
+"""Dresden Laibacher Straße""","""Dresden Großglocknerstraße""",410.5257882613893,308,1,316.1048569612698
+"""Dresden Münzmeisterstraße""","""Dresden Ludwig-Renn-Allee""",388.90961776798446,324,1,315.01679039206743
+"""Dresden Rankestraße""","""Dresden Peschelstraße""",368.6255319436089,341,1,314.2532659819266
+"""Dresden Zschonergrundstraße""","""Dresden Merbitzer Straße""",587.1680469133723,214,1,314.1349050986542
+"""Dresden Cunewalder Straße""","""Dresden Quohrener Straße""",521.0965113340944,241,1,313.96064807879185
+"""Dresden Kapellenweg""","""Dresden Wölfnitzer Ring""",548.0399541460692,224,0.9821428571428571,312.48241749128607
+"""Dresden Spitzwegstraße""","""Dresden Marie-Wittich-Straße""",472.88383484865443,264,1,312.1033310001119
+"""Dresden Grundstraße""","""Dresden Bühlau Ullersdorfer Pl""",424.2942480277313,588,2,311.8562723003825
+"""Dresden S-Bahnhof Dobritz""","""Dresden Seidnitzer Weg""",652.9247716297554,191,1,311.7715784532082
+"""Dresden Wilhelm-Busch-Straße""","""Dresden Zschertnitzer Straße""",388.5045845201457,320,1,310.80366761611657
+"""Dresden Münchner Platz""","""Dresden Nürnberger Platz""",330.28095484009384,376,1,310.4640975496882
+"""Dresden Trinitatisplatz""","""Dresden Permoserstraße""",427.4518716812967,290,1,309.9026069689401
+"""Dresden Weißdornstraße""","""Dresden Bahnhofstraße""",487.78716540776,254,1,309.74485003392766
+"""Dresden Wölfnitzer Ring""","""Dresden Kapellenweg""",548.0399541460692,226,1,309.6425740925291
+"""Dresden Rossendorfer Straße""","""Dresden Taubenberg""",668.7714844956112,185,1,309.30681157922015
+"""Dresden Ahlbecker Straße""","""Dresden Karlshagener Weg""",464.54588663820897,266,1,308.92301461440894
+"""Dresden Permoserstraße""","""Dresden Trinitatisplatz""",427.4518716812967,289,1,308.8339772897369
+"""Dresden Vorwerkstraße""","""DD Krankenhaus Friedrichstadt""",261.82061158561316,412,0.875,308.2002627807789
+"""Dresden Bischofsweg""","""Dresden Tannenstraße""",286.6398457548849,429,1,307.42123457211403
+"""Dresden Palaisplatz""","""Dresden Anton-/Leipziger Str.""",288.51359938562115,426,1,307.2669833456865
+"""Dresden Nürnberger Platz""","""Dresden Münchner Platz""",330.28095484009384,372,1,307.16128800128723
+"""Dresden Coventrystraße""","""Dresden Dahlienweg""",220.52652895061476,557,1,307.083191563731
+"""Dresden Karlshagener Weg""","""Dresden Ahlbecker Straße""",464.54588663820897,264,1,306.6002851812179
+"""Dresden Anton-/Leipziger Str.""","""Dresden Palaisplatz""",288.51359938562115,425,1,306.54569934722247
+"""Dresden Straßburger Platz""","""Dresden St.-Benno-Gymnasium""",527.4997104050562,232,1,305.9498320349326
+"""Dresden Bergmannstraße""","""Dresden Pohlandplatz""",490.0669340739179,249,1,305.0666664610139
+"""Dresden Tharandter Straße""","""Dresden Wernerstraße""",440.0336306850702,277,1,304.7232892494111
+"""Dresden Tännichtstraße""","""Dresden Steglichstraße""",300.3671563237185,398,0.9824120603015075,304.2158505773805
+"""Dresden Hegereiterstraße""","""Dresden Grundstraße""",323.9548665983454,374,1,302.89780026945294
+"""Dresden Weberplatz""","""DD C-D-Friedrich-Straße""",633.9868318826688,191,1,302.7287122239743
+"""Dresden Altcotta""","""Dresden Birkenhainer Straße""",426.86000415176125,283,1,302.00345293737104
+"""Dresden Würzburger Straße""","""Dresden Clara-Viebig-Straße""",375.9804418341052,321,1,301.7243045718694
+"""Dresden-Neustadt""","""Dresden Bischofsplatz""",814.5824152237007,148,1,301.3954936327693
+"""Dresden Campingplatz Mockritz""","""Dresden Münzteichweg""",254.4259396330208,442,0.9343891402714932,300.8817752449484
+"""Dresden Bunsenstraße""","""Dresden Mickten""",606.6245651855738,198,1,300.27915976685904
+"""Dresden Bahnhofstraße""","""Dresden Weißdornstraße""",487.78716540776,246,1,299.98910672577244
+"""Dresden Heinrich-Tessenow-Weg""","""Dresden Festspielhaus Hellerau""",590.8151019598498,203,1,299.83866424462377
+"""Dresden Breitscheidstraße""","""Dresden S-Bahnhof Dobritz""",367.297755957363,326,1,299.3476711052508
+"""Dresden Grundstraße""","""Dresden Elisabethstraße""",754.4034207058852,317,2,298.932355454707
+"""Dresden Schönaer Straße""","""Dresden Försterlingstraße""",566.2553823717165,211,1,298.6997142010804
+"""Dresden Schlüterstraße""","""Dresden Schneebergstraße""",295.6623839535895,403,1,297.87985183324145
+"""Dresden Infineon Nord""","""Dresden Infineon Süd""",572.6186952548543,208,1,297.7617215325242
+"""Dresden Plauenscher Ring""","""Dresden Westendstraße""",351.06792488554413,313,0.9249201277955271,297.0101341374082
+"""Dresden Spitzwegstraße""","""Dresden Corinthstraße""",838.8790932499134,283,2,296.7534792371568
+"""Dresden Cämmerswalder Straße""","""Dresden Westendstraße""",369.3094952385919,321,1,296.37086992897
+"""Dresden Dorothea-Erxleben-Str""","""Dresden Hubertusplatz""",479.39011846302077,247,1,296.02339815091534
+"""Dresden Rankestraße""","""Dresden Bunsenstraße""",343.81644227371737,344,1,295.68214035539694
+"""DD Industriepark Klotzsche""","""Dresden Arkonastraße""",500.5663253946658,235,1,294.0827161693661
+"""Dresden S-Bf. Pieschen""","""Dresden Trachenberger Platz""",373.16637500192013,315,1,293.8685203140121
+"""Dresden Chemnitzer Straße""","""Dresden Bernhardstraße""",420.63437273431214,279,1,293.3924749821827
+"""Dresden Heeresbäckerei""","""Dresden Stauffenbergallee""",610.7489382253622,384,2,293.15949034817385
+"""Dresden Hegereiterstraße""","""Dresden Schwimmhalle Bühlau""",350.9818302870366,334,1,293.0698282896755
+"""Dresden S-Bf. Bischofsplatz""","""Dresden Friedensstraße""",458.7656145215698,254,0.9960629921259843,292.4676125145612
+"""Dresden Friedensstraße""","""Dresden S-Bf. Bischofsplatz""",458.7656145215698,255,1,292.46307925750074
+"""Dresden Zeithainer Straße""","""Dresden Liststraße""",685.388895312879,341,2,292.1470166271146
+"""Dresden-Strehlen""","""Dresden Hbf""",2359.9482418750695,198,4,292.04359493203987
+"""Dresden Gitterseebrücke""","""Dresden Heidenschanze""",860.2423880491668,126,0.9285714285714286,291.8206870228327
+"""Dresden Bunsenstraße""","""Dresden Rankestraße""",343.81644227371737,339,1,291.38443482697545
+"""Dresden Synagoge""","""Dresden Pirnaischer Platz""",460.45430826389384,504,2,290.0862142062531
+"""Dresden Niederwaldstraße""","""Dresden Dornblüthstraße""",366.0273114577155,317,1,290.0766443302395
+"""Dresden Westendstraße""","""Dresden Cämmerswalder Straße""",369.3094952385919,313,1,288.98468002419816
+"""Dresden Mansfelder Straße""","""Dresden Spenerstraße""",369.04451135283676,313,1,288.7773301335948
+"""Dresden Gerokstraße""","""Dresden Bönischplatz""",330.2485107799988,349,1,288.1418256555489
+"""Dresden Festspielhaus Hellerau""","""Dresden Heinrich-Tessenow-Weg""",590.8151019598498,195,1,288.02236220542676
+"""Dresden Mockritzer Straße""","""Dresden Hugo-Bürkner-Straße""",278.1657620773619,414,1,287.90156375006956
+"""Dresden Zur Neuen Brücke""","""Dresden Bahnhof Klotzsche""",252.5206610943799,456,1,287.87355364759304
+"""Dresden Liststraße""","""Dresden Zeithainer Straße""",685.388895312879,336,2,287.8633360314092
+"""Dresden Bonhoefferplatz""","""Dresden Mohorner Straße""",498.37948792925187,230,1,286.56820555931984
+"""Dresden Tornaer Straße""","""Dresden Gamigstraße""",581.7356395478868,197,1,286.50480247733424
+"""Dresden Karcherallee""","""Dresden Mansfelder Straße""",364.6080508156437,313,1,285.30579976324117
+"""Dresden Dölzschener Straße""","""Dresden Kasseler Straße""",417.9993208826881,273,1,285.2845365024346
+"""Dresden Tonbergstraße""","""Dresden Grillparzerstraße""",491.38257957767235,232,1,285.0018961550499
+"""Dresden S-Bahnhof Reick""","""Dresden Enno-Heidebroek-Str.""",271.6798962756213,394,0.9416243654822335,284.19474648411284
+"""Dresden Kasseler Straße""","""Dresden Dölzschener Straße""",417.9993208826881,271,1,283.19453989802116
+"""Dresden Corinthstraße""","""DD C-D-Friedrich-Straße""",799.6082141644714,283,2,282.8614057606817
+"""Dresden Budapester Straße""","""Dresden Schweizer Straße""",311.1087325035368,339,0.9321533923303835,282.8554323420803
+"""Dresden Grillparzerstraße""","""Dresden Tonbergstraße""",491.38257957767235,230,1,282.5449832571616
+"""Dresden Zschonergrundstraße""","""Dresden Flensburger Straße""",515.5082364515677,219,1,282.24075945723325
+"""Dresden Altenberger Straße""","""Dresden Altenberger Platz""",401.1413764449057,281,1,281.8018169525463
+"""Dresden Spenerstraße""","""Dresden Mansfelder Straße""",369.04451135283676,304,1,280.4738286281559
+"""Dresden Bönischplatz""","""Dresden Gerokstraße""",330.2485107799988,339,1,279.885612886049
+"""Dresden Malterstraße""","""Dresden Bünaustraße""",433.05946353781115,517,2,279.86467831131046
+"""Dresden Altenberger Platz""","""Dresden Altenberger Straße""",401.1413764449057,279,1,279.79611007032173
+"""Dresden Oederaner Straße""","""Dresden Tharandter Straße""",480.1246126595278,466,2,279.672586874175
+"""Dresden Pennricher Straße""","""Dresden Burgkstraße""",288.67849410092805,387,1,279.29644304264787
+"""Dresden Bahnhof Mitte""","""Dresden S-Bf. Freiberger Straße""",803.2823355722743,278,2,279.14061161136533
+"""Dresden Münzteichweg""","""Dresden Campingplatz Mockritz""",254.4259396330208,407,0.9312039312039312,278.0039741046851
+"""Dresden Straße des 17. Juni""","""Dresden Guerickestraße""",363.00999065017174,306,1,277.70264284738136
+"""Dresden Tharandter Straße""","""Dresden Fabrikstraße""",476.18161899107855,233,1,277.3757930623033
+"""Dresden Mansfelder Straße""","""Dresden Karcherallee""",364.6080508156437,304,1,277.1021186198892
+"""Dresden Lassallestraße""","""Dresden Abzweig nach Reick""",397.26201556879005,556,2,276.0971008203091
+"""Dresden Guerickestraße""","""Dresden Straße des 17. Juni""",363.00999065017174,304,1,275.8875928941305
+"""Dresden Flensburger Straße""","""Dresden Zschonergrundstraße""",515.5082364515677,214,1,275.7969065015887
+"""Dresden Liststraße""","""Dresden Großenhainer Platz""",392.34378810855355,281,1,275.62151114625885
+"""Dresden Comeniusplatz""","""Dresden Fetscherplatz""",534.7677395675312,206,1,275.4053858772786
+"""Dresden-Kemnitz""","""Dresden-Stetzsch""",1449.1870211200944,76,1,275.34553401281795
+"""Dresden Tannenstraße""","""Dresden Bischofsweg""",286.6398457548849,384,1,275.1742519246895
+"""Dresden Enno-Heidebroek-Str.""","""Dresden S-Bahnhof Reick""",271.6798962756213,384,0.9479166666666666,275.14306857979403
+"""Dresden Burgkstraße""","""Dresden Pennricher Straße""",288.67849410092805,381,1,274.966265631134
+"""DD Krankenhaus Friedrichstadt""","""Dresden Vorwerkstraße""",261.82061158561316,420,1,274.9116421648938
+"""Dresden Freiberger Straße""","""Dresden Hbf""",1187.5496629013805,185,2,274.62085954594426
+"""Dresden Seewiesenweg""","""Dresden Spitzhausstraße""",547.7693590300013,200,1,273.88467951500064
+"""Dresden Heckenweg""","""Dresden Berthold-Haupt-Straße""",589.6990248182811,370,2,272.735798978455
+"""Dresden Fabrikstraße""","""Dresden Zwickauer Straße""",466.52758233950664,233,1,271.7523167127626
+"""Dresden Grundstraße""","""Dresden Hegereiterstraße""",323.9548665983454,334,1,270.50231360961834
+"""Dresden Koreanischer Platz""","""Dresden Manitiusstraße""",397.2757969702492,272,1,270.1475419397695
+"""Dresden Manitiusstraße""","""Dresden Koreanischer Platz""",397.2757969702492,272,1,270.1475419397695
+"""Dresden Wurzener Straße""","""Dresden Mickten""",534.2917320685239,202,1,269.8173246946045
+"""Dresden Spitzhausstraße""","""Dresden Seewiesenweg""",547.7693590300013,197,1,269.77640932227564
+"""Dresden Rathaus Klotzsche""","""Dresden Grüner Weg""",318.9952506892484,243,0.720164609053498,269.0907222564204
+"""Dresden Schwimmhalle Freiberger Platz""","""Dresden S-Bf. Freiberger Straße""",410.26534322805475,262,1,268.72379981437587
+"""Dresden Breitscheidstraße""","""Dresden Abzweig nach Reick""",424.3946716462434,253,1,268.42962981624896
+"""Dresden Hellersiedlung""","""Dresden S-Bf. Industriegelände""",558.4267048759029,384,2,268.0448183404334
+"""Dresden Mockritzer Straße""","""Dresden Leiblstraße""",324.42084262004596,329,1,266.83614305498776
+"""Dresden Berthold-Haupt-Straße""","""Dresden Kastanienstraße""",420.13985507232405,254,1,266.78880797092575
+"""Dresden Oberauer Straße""","""DD Sankt-Pauli-Friedhof""",543.7710795982937,196,1,266.44782900316386
+"""Dresden Abzweig nach Reick""","""Dresden Breitscheidstraße""",424.3946716462434,251,1,266.3076564580178
+"""Dresden Tiergartenstraße""","""Dresden Karcherallee""",1020.7793109229084,313,3,266.2532702657253
+"""Dresden Conertplatz""","""Dresden Pennricher Straße""",362.2422901848965,294,1,266.24808328589893
+"""Dresden Zellescher Weg""","""Dresden Strehlener Platz""",646.7519331223257,329,2,265.97673249655645
+"""Dresden Technische Universität""","""Dresden SLUB""",456.4565087183937,233,1,265.88591632846436
+"""DD Prohlis Kaufpark Nickern""","""Dresden Fritz-Meinhardt-Straße""",628.8968230118592,338,2,265.7089077225105
+"""Dresden Försterlingstraße""","""Dresden Straße des 17. Juni""",347.05003202997096,306,1,265.49327450292776
+"""Dresden Gamigstraße""","""Dresden Fritz-Meinhardt-Straße""",537.6462106040859,197,1,264.79075872251235
+"""Dresden Zwickauer Straße""","""Dresden Fabrikstraße""",466.52758233950664,227,1,264.75440297767
+"""Dresden S-Bf. Freiberger Straße""","""Dresden Schwimmhalle Freiberger Platz""",410.26534322805475,258,1,264.6211463820953
+"""Dresden Heidenschanze""","""Dresden Gitterseebrücke""",860.2423880491668,123,1,264.5245343251188
+"""Dresden Mickten""","""Dresden Wurzener Straße""",534.2917320685239,198,1,264.4744073739193
+"""Dresden Semmelweisstraße""","""Dresden Cottaer Straße""",546.0773853660874,387,2,264.1649351708448
+"""Dresden Krebser Straße""","""Dresden Veilchenstraße""",866.1018885488779,122,1,264.16107600740776
+"""Dresden Straße des 17. Juni""","""Dresden Försterlingstraße""",347.05003202997096,304,1,263.7580243427779
+"""DD Sankt-Pauli-Friedhof""","""Dresden Oberauer Straße""",543.7710795982937,193,1,262.36954590617665
+"""Dresden Waldteichstraße""","""Dresden Elsterweg""",362.82101503706707,289,1,262.1381833642809
+"""Dresden Schweizer Straße""","""Dresden Budapester Straße""",311.1087325035368,336,1,261.3313353029709
+"""Dresden Calberlastraße""","""Dresden Künstlerhaus""",643.1331032035748,325,2,261.2728231764523
+"""Dresden Ahlbecker Straße""","""Dresden Am Steinacker""",429.51411015928585,243,1,260.9298219217661
+"""Dresden Am Urnenfeld""","""Dresden Gohlis""",476.2434339187531,219,1,260.7432800705173
+"""Dresden Neunimptscher Straße""","""Dresden Saalhausener Straße""",634.4292586619047,164,1,260.1159960513809
+"""Dresden Cottaer Straße""","""Dresden Semmelweisstraße""",546.0773853660874,381,2,260.06935478059904
+"""Dresden Trattendorfer Straße""","""Dresden Albert-Wolf-Platz""",254.74613629525413,408,1,259.84105902115925
+"""Dresden Niederwaldstraße""","""Dresden Jacobistraße""",485.3002595011003,214,1,259.63563883308865
+"""Dresden Bünaustraße""","""Dresden Malterstraße""",433.05946353781115,479,2,259.2943537932644
+"""Dresden Kastanienstraße""","""Dresden Berthold-Haupt-Straße""",420.13985507232405,246,1,258.38601086947926
+"""Dresden An der Bartlake""","""DD Wilschdorfer Landstraße""",401.64393787365856,257,1,258.0562300838256
+"""Dresden Am Steinacker""","""Dresden Ahlbecker Straße""",429.51411015928585,240,1,257.7084660955715
+"""Dresden Albert-Wolf-Platz""","""Dresden Trattendorfer Straße""",254.74613629525413,403,1,256.65673231746854
+"""Dresden Tiergartenstraße""","""Dresden Grunaer Weg""",637.3131554618948,322,2,256.51854507341267
+"""Dresden Pennricher Straße""","""Dresden Conertplatz""",362.2422901848965,283,1,256.28642030581426
+"""Dresden Gret-Palucca-Straße""","""Dresden Hauptbahnhof""",398.55987682136447,514,2,256.0747208577267
+"""Dresden Gohlis""","""Dresden Am Urnenfeld""",476.2434339187531,214,1,254.79023714653286
+"""Dresden Staffelsteinstraße""","""Dresden Moosleite""",635.9627373274047,319,2,253.59014150930264
+"""Dresden Gottleubaer Straße""","""Dresden Altenberger Straße""",406.6829624542118,249,1,253.16014412774686
+"""Dresden Gret-Palucca-Straße""","""Dresden Hauptbahnhof Nord""",401.65584961390516,503,2,252.54111544474284
+"""Dresden Bühlau Ullersdorfer Pl""","""Dresden Cunewalder Straße""",414.9305168659126,241,1,249.99563641171233
+"""DD Bautzner/Rothenburger Str.""","""Dresden Albertplatz""",320.4878721358576,624,2,249.9805402659689
+"""Dresden Alberthafen""","""Dresden Messering (Halle 1)""",496.3653927158803,201,1,249.42360983972983
+"""Dresden Manitiusstraße""","""Dresden Waltherstraße""",366.6839748309564,272,1,249.34510288505038
+"""Dresden Waltherstraße""","""Dresden Manitiusstraße""",366.6839748309564,272,1,249.34510288505038
+"""Dresden Kronstädter Platz""","""Dresden Leubener Straße""",300.09884591986497,312,0.9391025641025641,249.25616089781
+"""Dresden Hauptbahnhof Nord""","""Dresden Gret-Palucca-Straße""",401.65584961390516,496,2,249.02662676062124
+"""Dresden Prager Straße""","""Dresden Reitbahnstraße""",333.9831087791941,298,1,248.81741604049955
+"""Dresden Reitbahnstraße""","""Dresden Prager Straße""",333.9831087791941,298,1,248.81741604049955
+"""Dresden Festspielhaus Hellerau""","""Dresden Brunnenweg""",489.393499249131,203,1,248.36720086893402
+"""Dresden Schneebergstraße""","""Dresden Zwinglistraße""",372.7615871301598,533,2,248.35240742546893
+"""DD Landesdirektion Sachsen""","""Dresden Marienallee""",395.33219632833783,251,1,248.07095319603198
+"""Dresden Flughafenstraße""","""Dresden Ahlbecker Straße""",291.0142716147591,269,0.7899628252788105,247.74216127430094
+"""Dresden Kapellenweg""","""Dresden Hirtenstraße""",438.2446180942008,226,1,247.60820922322344
+"""Dresden Messering (Halle 1)""","""Dresden Alberthafen""",496.3653927158803,199,1,246.94178287615043
+"""Dresden Am Altfrankener Park""","""Dresden Altnossener Straße""",451.0727805733698,218,0.9977064220183486,246.39980257435434
+"""Dresden Tännichtstraße""","""Dresden Elisabethstraße""",459.4293590085371,214,1,245.79470706956732
+"""Dresden Hirtenstraße""","""Dresden Kapellenweg""",438.2446180942008,224,1,245.41698613275244
+"""Dresden Räcknitzhöhe""","""Dresden Zellescher Weg""",595.5298332875369,329,2,244.91164393949956
+"""Dresden Wittenberger Straße""","""Dresden Hüblerplatz""",311.8032935184419,313,1,243.98607717818075
+"""DD Betriebshof Waltherstraße""","""Dresden Waltherstraße""",334.2070916190812,219,0.7511415525114156,243.60040001736706
+"""Dresden Altnossener Straße""","""Dresden Am Altfrankener Park""",451.0727805733698,216,1,243.5793015096197
+"""Dresden Lößnitzstraße""","""Dresden Bf Neustadt (Hansastr)""",345.3650458334968,281,1,242.61894469803153
+"""Dresden Bodemerweg""","""Dresden Rathaus Pillnitz""",231.0219484217265,420,1,242.57304584281283
+"""Dresden Pirnaischer Platz""","""Dresden Gerichtsstraße""",555.9876332607022,349,2,242.5496050099813
+"""Dresden Dörnichtweg""","""Dresden Grüner Weg""",399.1954943679108,243,1,242.51126282850578
+"""Dresden Grüner Weg""","""Dresden Dörnichtweg""",399.1954943679108,243,1,242.51126282850578
+"""Dresden Elsterweg""","""Dresden Waldteichstraße""",362.82101503706707,266,1,241.2759749996496
+"""Dresden Zellescher Weg""","""Dresden Räcknitzhöhe""",595.5298332875369,324,2,241.18958248145245
+"""Dresden Bf Neustadt (Hansastr)""","""Dresden Lößnitzstraße""",345.3650458334968,279,1,240.89211946886402
+"""Dresden Rathaus Pillnitz""","""Dresden Bodemerweg""",231.0219484217265,416,1,240.26282635859553
+"""Dresden Anton-/Leipziger Str.""","""Dresden Eisenbahnstraße""",278.5509825355769,344,1,239.55384498059615
+"""Dresden Dorothea-Erxleben-Str""","""Dresden Wilder Mann""",375.6473003985908,255,1,239.47515400410163
+"""Dresden Zellescher Weg""","""DD C-D-Friedrich-Straße""",820.3332949642805,233,2,238.9220721583467
+"""Dresden Bühlau Ullersdorfer Pl""","""Dresden Rossendorfer Straße""",494.6681517856377,193,1,238.67738323657017
+"""Dresden Brunnenweg""","""Dresden Festspielhaus Hellerau""",489.393499249131,195,1,238.57933088395137
+"""Dresden S-Bf. Pieschen""","""Dresden Wurzener Straße""",336.14202885600434,283,1,237.82048541562304
+"""Dresden Hüblerplatz""","""Dresden Wittenberger Straße""",311.8032935184419,304,1,236.9705030740158
+"""Dresden Ockerwitzer Straße""","""DD Cossebauder Str (Hp Cotta)""",321.7677717898496,294,1,236.49931226553943
+"""Dresden Rosa-Luxemburg-Platz""","""DD Bautzner/Rothenburger Str.""",361.9650477392427,522,2,236.18219364985586
+"""Dresden Am Weißen Adler""","""Dresden Schwimmhalle Bühlau""",504.2564266550341,374,2,235.73987946122844
+"""Dresden Flughafen""","""Dresden Grenzstraße""",914.8938882588279,103,1,235.5851762266482
+"""Dresden Hüblerplatz""","""Dresden Jacobistraße""",278.21401586513554,313,0.9249201277955271,235.37434300769826
+"""Dresden Infineon Nord""","""Dresden Rathaus Klotzsche""",385.9571844465284,243,1,234.468989551266
+"""Dresden Rathaus Klotzsche""","""Dresden Infineon Nord""",385.9571844465284,243,1,234.468989551266
+"""Dresden Rißweg""","""Dresden Körnerplatz""",471.07189800444354,398,2,234.35826925721062
+"""Dresden Louisenstraße""","""Dresden Albertplatz""",514.4504194967635,364,2,234.0749408710274
+"""Dresden Josef-Herrmann-Straße""","""Dresden Altwachwitz""",575.7107918139205,325,2,233.8825091744052
+"""Dresden Görlitzer Straße""","""DD Bautzner/Rothenburger Str.""",402.247603322258,232,1,233.30360992690962
+"""DD Bautzner/Rothenburger Str.""","""Dresden Görlitzer Straße""",402.247603322258,232,1,233.30360992690962
+"""Dresden Altenberger Platz""","""Dresden Hepkestraße""",331.93395449382535,281,1,233.18360303191233
+"""Dresden Diakonissenkrankenhaus""","""Dresden Nordstraße""",498.23088492733837,374,2,232.9229387035307
+"""Dresden Technische Universität""","""Dresden Mommsenstraße""",235.9034536987566,394,1,232.36490189327526
+"""Dresden S-Bahnhof Dobritz""","""Dresden Breitscheidstraße""",367.297755957363,253,1,232.31583064303206
+"""Dresden An der Galopprennbahn""","""Dresden S-Bahnhof Reick""",347.8294254678527,267,1,232.17614149979167
+"""Dresden Wilder Mann""","""Dresden Neuländer Straße""",405.02580821782504,228,0.9956140350877193,231.88173584135922
+"""Dresden Leubener Straße""","""Dresden Kronstädter Platz""",300.09884591986497,307,0.993485342019544,231.83619777951927
+"""Dresden Hepkestraße""","""Dresden Altenberger Platz""",331.93395449382535,279,1,231.52393325944317
+"""Dresden Van-Gogh-Straße""","""Dresden L.-da-Vinci-Straße""",284.6852790399672,325,1,231.30678921997333
+"""Dresden Betriebshof Gorbitz""","""Dresden Altnossener Straße""",923.2596313543962,199,2,229.66083329940602
+"""Dresden Tannenstraße""","""Dresden Stauffenbergallee""",427.2440945976403,429,2,229.1096457279846
+"""Dresden Münchner Platz""","""Dresden Plauen Nöthnitzer Str.""",492.45452340853166,372,2,228.99135338496723
+"""DD Cossebauder Str (Hp Cotta)""","""Dresden Ockerwitzer Straße""",321.7677717898496,284,1,228.4551179707932
+"""Dresden Thomas-Mann-Straße""","""Dresden Karl-Laux-Straße""",426.4674835526614,214,1,228.16010370067383
+"""Dresden Karl-Laux-Straße""","""Dresden Thomas-Mann-Straße""",426.4674835526614,214,1,228.16010370067383
+"""Dresden Trachenberger Platz""","""Dresden Zeithainer Straße""",267.4096691496305,341,1,227.96674295005997
+"""Dresden Stralsunder Straße""","""Dresden Zur Neuen Brücke""",342.0576385508062,266,1,227.46832963628611
+"""Dresden Kleinnaundorfer Straße""","""Dresden Achtbeeteweg""",783.7755837296627,116,1,227.29491928160215
+"""Dresden L.-da-Vinci-Straße""","""Dresden Van-Gogh-Straße""",284.6852790399672,319,1,227.03651003437383
+"""Dresden Zur Neuen Brücke""","""Dresden Stralsunder Straße""",342.0576385508062,264,1,225.75804144353208
+"""Dresden Steglichstraße""","""Dresden Tännichtstraße""",300.3671563237185,292,0.9726027397260274,225.444588175929
+"""Dresden Altmockritz""","""Dresden Babisnauer Straße""",248.4158653156972,363,1,225.4373977739952
+"""Dresden Wasaplatz""","""DD C-D-Friedrich-Straße""",266.7324654760931,338,1,225.3889333272987
+"""Dresden Karlshagener Weg""","""Dresden Zinnowitzer Straße""",338.82892854951825,266,1,225.32123748542963
+"""Dresden Chamissostraße""","""Dresden Pennricher Straße""",232.67112739475184,387,1,225.1093157544224
+"""Dresden Flughafen West""","""Dresden Flughafenstraße""",268.67092498440195,335,1,225.01189967443665
+"""Dresden Zeithainer Straße""","""Dresden Trachenberger Platz""",267.4096691496305,336,1,224.6241220856896
+"""Dresden S-Bahnhof Reick""","""Dresden An der Galopprennbahn""",347.8294254678527,258,1,224.34997942676497
+"""Dresden Spitzhausstraße""","""Dresden Kaditz Am Vorwerksfeld""",448.4832819903596,200,1,224.24164099517984
+"""Dresden Infineon Süd""","""Dresden Am Hellerrand""",953.3609794290874,188,2,224.0398301658355
+"""Dresden Neuländer Straße""","""Dresden Wilder Mann""",405.02580821782504,221,1,223.77675904034837
+"""Dresden Gewerbegebiet Kaditz""","""Dresden ElbePark""",527.8619121672319,339,2,223.68148528086454
+"""Dresden Zinnowitzer Straße""","""Dresden Karlshagener Weg""",338.82892854951825,264,1,223.62709284268203
+"""Dresden Alttrachau""","""Dresden Rankestraße""",354.11641876060736,252,1,223.09334381918262
+"""Dresden Infineon Nord""","""Dresden Karl-Marx-Straße""",362.1373756483031,246,1,222.71448602370637
+"""Dresden Krankenhaus Neustadt""","""Dresden S-Bf. Trachau""",258.6820438774664,344,1,222.46655773462112
+"""DD Landesdirektion Sachsen""","""Dresden Waldschlößchenstraße""",375.4296877258351,237,1,222.4420899775573
+"""Dresden Pfeifferhannsstraße""","""Dresden Gutenbergstraße""",254.89090261319924,349,1,222.3923125300163
+"""Dresden Rankestraße""","""Dresden Alttrachau""",354.11641876060736,251,1,222.20805277228115
+"""Dresden Hugo-Bürkner-Straße""","""Dresden Cäcilienstraße""",428.80520357159656,414,2,221.9066928483012
+"""Dresden Pennricher Straße""","""Dresden Chamissostraße""",232.67112739475184,381,1,221.6192488435011
+"""Dresden Kaditz Am Vorwerksfeld""","""Dresden Spitzhausstraße""",448.4832819903596,197,1,220.87801638025212
+"""Dresden S-Bf. Trachau""","""Dresden Krankenhaus Neustadt""",258.6820438774664,341,1,220.52644240554014
+"""Dresden St.-Benno-Gymnasium""","""Dresden Striesener Straße""",252.4905324283926,349,1,220.29798954377253
+"""Dresden Georg-Arnhold-Bad""","""Dresden Straßburger Platz""",397.72395291921697,443,2,220.23963892901637
+"""Dresden Theilestraße""","""Dresden Erich-Kästner-Straße""",579.3463986804765,152,1,220.15163149858103
+"""Dresden Krankenhaus Neustadt""","""Dresden Wilder-Mann-Straße""",495.28388395198004,175,1,216.68669922899127
+"""Dresden Gutenbergstraße""","""Dresden Pfeifferhannsstraße""",254.89090261319924,339,1,216.02003996468636
+"""Dresden Wurzener Straße""","""Dresden S-Bf. Pieschen""",336.14202885600434,257,1,215.97125353998277
+"""Dresden Julius-Vahlteich-Str.""","""Dresden Koblenzer Straße""",293.4514394228335,294,1,215.6868079757826
+"""Dresden Altleubnitz""","""Dresden Dohnaer Straße""",397.34626004061795,214,0.985981308411215,215.602717118722
+"""Dresden Plauenscher Ring""","""Dresden Coschützer Straße""",267.8845786277277,321,1,214.97737434875148
+"""Dresden Waldschlößchen""","""Dresden Käthe-Kollwitz-Ufer""",842.3099930421362,204,2,214.78904822574472
+"""Dresden Am Hellerrand""","""Dresden Infineon Süd""",953.3609794290874,180,2,214.50622037154463
+"""Dresden Hellerau Kiefernweg""","""Dresden Beckerstraße""",350.01561213185545,245,1,214.38456243076146
+"""Dresden Striesener Straße""","""Dresden St.-Benno-Gymnasium""",252.4905324283926,339,1,213.98572623306273
+"""Dresden Dohnaer Straße""","""Dresden Hugo-Bürkner-Straße""",399.58907325019766,214,1,213.78015418885573
+"""Dresden Dahlienweg""","""Dresden Coventrystraße""",220.52652895061476,387,1,213.35941675971975
+"""Dresden Altlockwitz""","""Dresden Krebser Straße""",1311.6323413428893,65,1,213.14025546821952
+"""Dresden Rennplatzstraße""","""Dresden Winterbergstraße""",436.18043885669533,195,1,212.63796394263898
+"""Dresden Dohnaer Straße""","""Dresden Altleubnitz""",397.34626004061795,214,1,212.5802491217306
+"""Dresden Beckerstraße""","""Dresden Hellerau Kiefernweg""",350.01561213185545,242,1,211.75944533977255
+"""Dresden Jacobistraße""","""Dresden Hüblerplatz""",278.21401586513554,304,1,211.442652057503
+"""Dresden Zur Neuen Brücke""","""Dresden Karl-Marx-Straße""",813.0340876514422,208,2,211.38886278937494
+"""Dresden Flughafen West""","""Dresden Flugzeugwerke""",785.1789973711417,215,2,211.01685554349433
+"""Dresden Altleubnitz""","""Dresden Neuostra""",208.3836616869843,403,1,209.9465391496367
+"""Dresden Erich-Kästner-Straße""","""Dresden Urnenstraße""",534.7302125405913,157,1,209.88160842218207
+"""Dresden Coschützer Straße""","""Dresden Plauenscher Ring""",267.8845786277277,313,1,209.61968277619692
+"""Dresden An der Galopprennbahn""","""Dresden Winterbergstraße""",305.258550222886,258,0.9418604651162791,209.04557754152452
+"""DD Sankt-Pauli-Friedhof""","""Dresden Eschebachstraße""",712.5603541219382,117,1,208.42390358066692
+"""Dresden Marienallee""","""Dresden Hans-Oster-Straße""",425.1159242701156,196,1,208.30680289235661
+"""Dresden Winterbergstraße""","""Dresden Rennplatzstraße""",436.18043885669533,191,1,208.27615955407202
+"""Dresden Nordstraße""","""Dresden Diakonissenkrankenhaus""",498.23088492733837,334,2,208.01139445716376
+"""Dresden Ockerwitzer Straße""","""Dresden Grillparzerstraße""",735.3809363711032,112,1,205.90666218390888
+"""Dresden Oehmestraße""","""Dresden Niederwaldplatz""",421.86999926145324,195,1,205.66162463995843
+"""Dresden Hans-Oster-Straße""","""Dresden Marienallee""",425.1159242701156,193,1,205.11843346033075
+"""Dresden Bönischplatz""","""Dresden Pfeifferhannsstraße""",234.40286709305676,349,1,204.516501538692
+"""Dresden Babisnauer Straße""","""Dresden Altmockritz""",248.4158653156972,329,1,204.32204922216096
+"""Dresden Hauptbahnhof""","""Dresden Gret-Palucca-Straße""",398.55987682136447,409,2,203.7637370249226
+"""Dresden Winterbergstraße""","""Dresden An der Galopprennbahn""",305.258550222886,267,1,203.7600822737764
+"""Dresden S-Bf. Trachau West""","""Dresden Kleestraße""",324.06577025060795,251,1,203.3512708322565
+"""Dresden Kleestraße""","""Dresden S-Bf. Trachau West""",324.06577025060795,251,1,203.3512708322565
+"""Dresden Augsburger Straße""","""DD Blasewitzer/Fetscherstraße""",398.6074071291385,203,1,202.29325911803778
+"""Dresden Liststraße""","""Dresden Friedensstraße""",634.576540051443,255,2,202.27127214139742
+"""Dresden Alberthafen""","""Dresden Vorwerkstraße""",203.02867418428428,199,0.5,202.01353081336285
+"""Dresden Elisabethstraße""","""Dresden Grundstraße""",754.4034207058852,214,2,201.80291503882427
+"""Dresden Friedensstraße""","""Dresden Liststraße""",634.576540051443,254,2,201.47805146633314
+"""Dresden Niederwaldplatz""","""Dresden Oehmestraße""",421.86999926145324,191,1,201.44292464734392
+"""Dresden Stralsunder Straße""","""Dresden Zinnowitzer Straße""",239.4587008115262,264,0.7878787878787878,200.59271167980927
+"""Dresden Grillparzerstraße""","""Dresden Ockerwitzer Straße""",735.3809363711032,109,1,200.39130516112564
+"""Dresden Corinthstraße""","""Dresden Spitzwegstraße""",838.8790932499134,191,2,200.2823835134168
+"""Dresden Rathaus Pieschen""","""Dresden Altpieschen""",301.1125768176651,266,1,200.2398635837473
+"""Dresden Altpieschen""","""Dresden Rathaus Pieschen""",301.1125768176651,266,1,200.2398635837473
+"""Dresden Niederseidewitzer Weg""","""Dresden Mockethaler Straße""",402.4416403994054,199,1,200.21471609870414
+"""Dresden Kasseler Straße""","""Dresden Altnaußlitz""",292.96804990801894,273,1,199.95069406222294
+"""Dresden Bonhoefferplatz""","""Dresden Schillingstraße""",361.4874583601645,221,1,199.7218207439909
+"""Dresden S-Bf. Bischofsplatz""","""Dresden Bischofsweg""",311.75600660320845,255,1,198.74445420954538
+"""Dresden Pfeifferhannsstraße""","""Dresden Bönischplatz""",234.40286709305676,339,1,198.65642986136558
+"""Dresden Altnaußlitz""","""Dresden Kasseler Straße""",292.96804990801894,271,1,198.48585381268282
+"""Dresden Bischofsweg""","""Dresden S-Bf. Bischofsplatz""",311.75600660320845,254,1,197.96506419303736
+"""Dresden Riegelplatz""","""Dresden Fürstenhainer Straße""",392.2129290822314,200,1,196.1064645411157
+"""Dresden Dornblüthstraße""","""Dresden Niederwaldstraße""",366.0273114577155,214,1,195.82461162987778
+"""Dresden Altleubnitz""","""Dresden Karl-Laux-Straße""",245.53886271902388,214,0.6728971962616822,195.22044717153503
+"""Dresden Keulenbergstraße""","""Dresden Saßnitzer Straße""",405.3001469880596,192,1,194.54407055426861
+"""Dresden Wilhelm-Busch-Straße""","""Dresden Münzteichweg""",191.18532374485014,407,1,194.531066910385
+"""Dresden Fürstenhainer Straße""","""Dresden Riegelplatz""",392.2129290822314,198,1,194.14539989570457
+"""Dresden Hans-Oster-Straße""","""Dresden Stauffenbergallee""",395.72186887108904,196,1,193.9037157468336
+"""Dresden Grüner Weg""","""Dresden Rathaus Klotzsche""",318.9952506892484,243,1,193.78961479371839
+"""Dresden Clara-Viebig-Straße""","""Dresden Würzburger Straße""",375.9804418341052,206,1,193.6299275445642
+"""Dresden Flugzeugwerke""","""Dresden S-Bahnhof Grenzstraße""",359.1965895586834,215,1,193.06816688779233
+"""Dresden Fetscherplatz""","""Dresden Comeniusplatz""",534.7677395675312,288,2,192.5163862443112
+"""Dresden Hepkestraße""","""Dresden Seidnitz Center""",394.35255643137344,195,1,192.24687126029457
+"""Dresden Mockethaler Straße""","""Dresden Niederseidewitzer Weg""",402.4416403994054,191,1,192.16588329071607
+"""Dresden Ahlbecker Straße""","""Dresden Flughafenstraße""",291.0142716147591,264,1,192.06941926574098
+"""Dresden Corinthstraße""","""Dresden Dohnaer Straße""",358.2180750269971,214,1,191.64667013944342
+"""Dresden Lise-Meitner-Straße""","""Dresden Gorbitzer Straße""",452.7940695322846,169,1,191.30549437739023
+"""Dresden Stauffenbergallee""","""Dresden Hans-Oster-Straße""",395.72186887108904,193,1,190.93580173030043
+"""DD C-D-Friedrich-Straße""","""Dresden Corinthstraße""",799.6082141644714,191,2,190.90646113176754
+"""Dresden Reichenhaller Straße""","""Dresden Lassallestraße""",1017.7635722979574,75,1,190.830669805867
+"""Dresden Marienallee""","""DD Landesdirektion Sachsen""",395.33219632833783,193,1,190.74778472842297
+"""Dresden Bärwalder Straße""","""Dresden Oberauer Straße""",388.5488687042275,196,1,190.38894566507145
+"""Dresden Gorbitzer Straße""","""Dresden Lise-Meitner-Straße""",452.7940695322846,168,1,190.17350920355952
+"""Dresden Rottwerndorfer Straße""","""Dresden Altleuben""",394.1281207212344,386,2,190.1668182479956
+"""Dresden Heidenschanze""","""Dresden Begerburg""",603.173189806894,126,1,189.9995547891716
+"""Dresden Augsburger Straße""","""Dresden Universitätsklinikum""",386.9416044958444,196,1,189.60138620296374
+"""Dresden Calberlastraße""","""Dresden Körnerplatz""",475.27833238643933,319,2,189.51723503909267
+"""Dresden Grunaer Weg""","""Dresden Zwinglistraße""",348.2256512009733,435,2,189.3476978405292
+"""Dresden S-Bahnhof Grenzstraße""","""Dresden Flugzeugwerke""",359.1965895586834,210,1,188.5782095183088
+"""Dresden Urnenstraße""","""Dresden Erich-Kästner-Straße""",534.7302125405913,141,1,188.49239992055843
+"""Dresden Karl-Marx-Straße""","""Dresden Infineon Nord""",362.1373756483031,208,1,188.3114353371176
+"""Dresden Seidnitz Center""","""Dresden Hepkestraße""",394.35255643137344,191,1,188.3033456959808
+"""Dresden Oberauer Straße""","""Dresden Bärwalder Straße""",388.5488687042275,193,1,187.47482914978974
+"""Dresden Grillparzerstraße""","""Dresden Weidentalstraße""",425.31982899768946,176,1,187.14072475898334
+"""Dresden Reitbahnstraße""","""Dresden Josephinenstraße""",220.3364661603103,339,1,186.73515507086296
+"""Dresden Universitätsklinikum""","""Dresden Augsburger Straße""",386.9416044958444,193,1,186.6993241692449
+"""Dresden Agentur für Arbeit""","""Dresden Schweizer Straße""",209.56400105920665,336,0.9434523809523809,186.58468031214665
+"""Dresden Am Zwingerteich""","""DD Kongresszentrum/H d Presse""",681.1274495197566,219,2,186.45863930603338
+"""Dresden Alttrachau""","""Dresden Mickten""",592.104876354692,251,2,185.7729049562846
+"""Dresden Begerburg""","""Dresden Heidenschanze""",603.173189806894,123,1,185.4757558656199
+"""Dresden Bürgerstraße""","""Dresden Rathaus Pieschen""",278.79871918995144,266,1,185.4011482613177
+"""Dresden Rathaus Pieschen""","""Dresden Bürgerstraße""",278.79871918995144,266,1,185.4011482613177
+"""Dresden Josephinenstraße""","""Dresden Reitbahnstraße""",220.3364661603103,336,1,185.08263157466064
+"""Dresden Strehlener Platz""","""Dresden Weberplatz""",386.3436645728074,191,0.9973821989528796,184.96329694593945
+"""Dresden Amalie-Dietrich-Platz""","""Dresden Dahlienweg""",190.47718482318965,387,1,184.28667631643597
+"""Dresden Sachsenallee""","""Dresden Dürerstraße""",317.03063534313105,232,1,183.877768499016
+"""Dresden Babisnauer Straße""","""Dresden Bannewitzer Straße""",942.8202149799608,78,1,183.84994192109238
+"""Dresden Am Hellerrand""","""Dresden Heinrich-Tessenow-Weg""",362.1152543140988,203,1,183.77349156440516
+"""Dresden Heinrich-Tessenow-Weg""","""Dresden Am Hellerrand""",362.1152543140988,195,0.9615384615384616,183.59243393724807
+"""Dresden Försterlingstraße""","""Dresden S-Bahnhof Niedersedlitz""",90.52235826319621,794,0.9792191435768262,183.50017187786614
+"""Dresden S-Bf. Freiberger Straße""","""Dresden Bahnhof Mitte""",803.2823355722743,274,3,183.41613328900263
+"""Dresden Pillnitzer Platz""","""Dresden Pillnitz Schloss""",225.55936059799913,325,1,183.26698048587426
+"""Dresden Maxim-Gorki-Straße""","""Dresden Btf Trachenberge""",167.76582632713283,421,0.9667458432304038,182.6473146440255
+"""Dresden Betriebshof Gruna""","""Dresden Tiergartenstraße""",407.5183176624072,179,1,182.3644471539272
+"""Dresden Dahlienweg""","""Dresden Amalie-Dietrich-Platz""",190.47718482318965,381,1,181.42951854408813
+"""Dresden Weberplatz""","""Dresden Strehlener Platz""",386.3436645728074,283,1.5070671378091873,181.37091296583566
+"""Dresden Hbf""","""Dresden-Plauen""",2358.674581192635,123,4,181.32310842918378
+"""DD Blasewitzer/Fetscherstraße""","""Dresden Gabelsbergerstraße""",376.8088852409692,192,1,180.8682649156652
+"""Dresden Weidentalstraße""","""Dresden Grillparzerstraße""",425.31982899768946,170,1,180.76092732401798
+"""Dresden Mockritzer Straße""","""Dresden Corinthstraße""",337.3156657974273,214,1,180.4638812016236
+"""Dresden Pillnitz Schloss""","""Dresden Pillnitzer Platz""",225.55936059799913,319,1,179.8835900769043
+"""Dresden-Cotta""","""Dresden-Friedrichstadt""",1867.6929442061178,77,2,179.76544587983884
+"""Dresden-Friedrichstadt""","""Dresden-Cotta""",1867.6929442061178,77,2,179.76544587983884
+"""Dresden Uhlandstraße""","""Dresden Gret-Palucca-Straße""",232.84967498332986,308,1,179.294249737164
+"""Dresden Schunckstraße""","""Dresden Merbitzer Straße""",327.2483184189495,219,1,179.16845433437484
+"""Dresden Btf Trachenberge""","""Dresden Maxim-Gorki-Straße""",167.76582632713283,421,0.9893111638954869,178.48128946006813
+"""Dresden Rethelstraße""","""Dresden An der Flutrinne""",285.17625471125126,125,0.5,178.23515919453203
+"""Dresden Julius-Vahlteich-Str.""","""Dresden Wölfnitzer Ring""",506.2680135768853,226,1.6061946902654867,178.0863984948553
+"""Dresden Waltherstraße""","""DD Betriebshof Waltherstraße""",334.2070916190812,213,1,177.96527628716075
+"""Dresden Lennéplatz""","""Dresden Hans-Dankner-Straße""",616.1049724257184,231,2,177.90031078792617
+"""Dresden Permoserstraße""","""Dresden Sachsenallee""",490.36186251940507,290,2,177.75617516328433
+"""Dresden Schweizer Straße""","""Dresden Agentur für Arbeit""",209.56400105920665,339,1,177.6054908976776
+"""Dresden Pulsnitzer Straße""","""DD Bautzner/Rothenburger Str.""",423.946683391239,334,2,176.99774031584226
+"""Dresden Mommsenstraße""","""Dresden Technische Universität""",235.9034536987566,299,1,176.33783163982056
+"""Dresden-Klotzsche""","""Dresden-Neustadt""",6397.353081941481,55,5,175.9272097533907
+"""Dresden Auf der Höhe""","""Dresden Kotzschweg""",857.9105900550809,82,1,175.87167096129158
+"""Dresden Veilchenstraße""","""Dresden Krebser Straße Nord""",549.5931352751901,128,1,175.8698032880608
+"""Dresden Merbitzer Straße""","""Dresden Schunckstraße""",327.2483184189495,214,1,175.07785035413798
+"""Dresden Waldteichstraße""","""Dresden Beckerstraße""",411.94574019174837,170,1,175.07693958149304
+"""Dresden Berggartenstraße""","""Dresden Oehmestraße""",341.9931560994245,195,0.9564102564102565,174.3202380788286
+"""Dresden Postplatz""","""Dresden Am Zwingerteich""",318.3387001246266,219,1,174.29043831823304
+"""Dresden Saßnitzer Straße""","""Dresden Keulenbergstraße""",405.3001469880596,172,1,174.27906320486562
+"""Dresden Beckerstraße""","""Dresden Waldteichstraße""",411.94574019174837,169,1,174.04707523101368
+"""Dresden Koloniestraße""","""Dresden Kauschaer Straße""",296.980108183268,214,0.9158878504672897,173.47577849950179
+"""Dresden Hans-Dankner-Straße""","""Dresden Prager Straße""",636.2603986210598,218,2,173.38095862423881
+"""Dresden Dahlienweg""","""Dresden Julius-Vahlteich-Str.""",376.5843280372957,184,1,173.22879089715602
+"""Dresden Wölfnitzer Ring""","""Dresden Julius-Vahlteich-Str.""",506.2680135768853,224,1.6383928571428572,173.04157935445366
+"""Dresden Altcotta""","""Dresden Tonbergstraße""",296.53881107442606,232,1,171.99251042316712
+"""Dresden Alter Postweg""","""Dresden Helena-Rott-Straße""",458.3271583733025,150,1,171.87268438998845
+"""Dresden Am Zwingerteich""","""Dresden Postplatz""",318.3387001246266,215,1,171.1070513169868
+"""Dresden Liststraße""","""Dresden Dammweg""",1263.9108130676457,162,3,170.62795976413216
+"""Dresden Tonbergstraße""","""Dresden Altcotta""",296.53881107442606,230,1,170.509816367795
+"""Dresden Wägnerstraße""","""Dresden Schillerplatz""",258.6066975741866,527,2,170.3571620269954
+"""Dresden An der Bartlake""","""Dresden Rähnitzer Allee""",406.94449179539436,167,1,169.89932532457712
+"""Dresden Felsenkeller""","""Dresden Altplauen""",1078.319291487099,126,2,169.8352884092181
+"""DD Blasewitzer/Fetscherstraße""","""Dresden Trinitatisplatz""",467.8363772022037,290,2,169.59068673579887
+"""Dresden Prager Straße""","""Dresden Hans-Dankner-Straße""",636.2603986210598,213,2,169.40433113285718
+"""Dresden Hubertusplatz""","""Dresden Boxdorfer Straße""",384.6288637617787,176,1,169.2367000551826
+"""Dresden Kelterei""","""Dresden Sobrigauer Weg""",367.7344517607164,92,0.5,169.15784780992954
+"""Dresden Trinitatisplatz""","""DD Blasewitzer/Fetscherstraße""",467.8363772022037,289,2,169.00589126429608
+"""Dresden Nürnberger Platz""","""Dresden Südvorstadt""",392.8827364302233,172,1,168.93957666499603
+"""Dresden Hornweg""","""Dresden Quohrener Straße""",235.34216361434073,287,1,168.8580023932895
+"""Dresden-Plauen""","""Dresden Hbf""",2358.674581192635,114,4,168.05556390997523
+"""Dresden Südvorstadt""","""Dresden Nürnberger Platz""",392.8827364302233,171,1,167.95736982392046
+"""Dresden Fürstenhainer Straße""","""Dresden Seewiesenweg""",335.2209618977143,200,1,167.61048094885714
+"""Dresden Hüfnerweg""","""Dresden Tronitzer Straße""",532.0035651234317,126,1,167.58112301388098
+"""Dresden Julius-Vahlteich-Str.""","""Dresden Dahlienweg""",376.5843280372957,178,1,167.58002597659657
+"""Dresden Am Querfeld""","""Dresden Freiheit""",683.2461430158592,98,1,167.39530503888548
+"""Dresden Kastanienstraße""","""Dresden Weißdornstraße""",224.87704229345962,254,0.8543307086614174,167.14478410835068
+"""Dresden Altlockwitz""","""Dresden Lockwitz""",406.50788248763394,164,1,166.6682318199299
+"""Dresden Bahnhof Klotzsche""","""Dresden Zur Neuen Brücke""",252.5206610943799,264,1,166.66363632229073
+"""Dresden Seewiesenweg""","""Dresden Fürstenhainer Straße""",335.2209618977143,198,1,165.93437613936857
+"""Dresden Keulenbergstraße""","""Dresden Lößnitzweg""",870.5381901328677,76,1,165.40225612524486
+"""Dresden Nätherstraße""","""Dresden S-Bahnhof Reick""",519.7757385192845,127,1,165.0287969798728
+"""Dresden Bahnhofstraße""","""Dresden Schönaer Straße""",312.2954022689238,211,1,164.7358246968573
+"""Dresden Dornblüthstraße""","""Dresden Pohlandplatz""",414.4016684120032,317,2,164.20666110825624
+"""Dresden S-Bahnhof Reick""","""Dresden Nätherstraße""",519.7757385192845,126,1,163.7293576335746
+"""Dresden Oehmestraße""","""Dresden Berggartenstraße""",341.9931560994245,191,1,163.30173203747518
+"""Dresden Altplauen""","""Dresden Dölzschener Straße""",370.2188378828241,176,1,162.8962886684426
+"""Dresden Cämmerswalder Straße""","""Dresden Plauen Nöthnitzer Str.""",551.6293675575214,236,2,162.73066342946882
+"""Dresden Schönaer Straße""","""Dresden Bahnhofstraße""",312.2954022689238,208,1,162.39360917984035
+"""Dresden Tronitzer Straße""","""Dresden Hüfnerweg""",532.0035651234317,122,1,162.26108736264666
+"""Dresden Würzburger Straße""","""Dresden Altplauen""",313.3728924383726,206,1,161.3870396057619
+"""Dresden Dölzschener Straße""","""Dresden Altplauen""",370.2188378828241,174,1,161.0451944790285
+"""Dresden Weißeritzstraße""","""Dresden Bahnhof Mitte""",312.3879357699332,412,2,160.87978692151563
+"""Dresden Altenberger Straße""","""Dresden Ludwig-Hartmann-Straße""",257.897163198368,249,1,160.54098409098407
+"""Dresden S-Bf. Trachau""","""Dresden Peschelstraße""",177.35688371395403,361,1,160.06458755184352
+"""Dresden Plauen Nöthnitzer Str.""","""Dresden Cämmerswalder Straße""",551.6293675575214,232,2,159.97251659168117
+"""Dresden Hellerhofstraße""","""Dresden Lauterbacher Straße""",664.1422541711378,96,1,159.39414100107305
+"""Dresden Schneebergstraße""","""Dresden Hepkeplatz""",479.34458976903437,133,1,159.38207609820392
+"""Dresden Zinnowitzer Straße""","""Dresden Stralsunder Straße""",239.4587008115262,266,1,159.24003603966491
+"""Dresden Schwimmhalle Freiberger Platz""","""Dresden Postplatz""",493.6249438964712,258,2,159.19404440661197
+"""Dresden Zur Neuen Brücke""","""Dresden Käthe-Kollwitz-Platz""",516.7932881856195,246,2,158.91393611707798
+"""Dresden Kauschaer Straße""","""Dresden Koloniestraße""",296.980108183268,214,1,158.88435787804835
+"""Dresden Peschelstraße""","""Dresden S-Bf. Trachau""",177.35688371395403,358,1,158.73441092398886
+"""Dresden Schneebergstraße""","""Dresden Schlüterstraße""",295.6623839535895,214,1,158.17937541517037
+"""Dresden Tharandter Straße""","""Dresden Bonhoefferplatz""",548.9472452043815,230,2,157.8223329962597
+"""Dresden Altnaußlitz""","""Dresden Kölner Straße""",230.19568093489636,273,1,157.10855223806675
+"""Dresden Gerichtsstraße""","""Dresden Pirnaischer Platz""",555.9876332607022,339,3,157.06650639614838
+"""Dresden Mohorner Straße""","""Dresden Bonhoefferplatz""",498.37948792925187,126,1,156.98953869771432
+"""Dresden Birkenhainer Straße""","""Dresden Altcotta""",426.86000415176125,294,2,156.87105152577226
+"""Dresden Lößnitzweg""","""Dresden Keulenbergstraße""",870.5381901328677,72,1,156.69687422391618
+"""Dresden Kölner Straße""","""Dresden Altnaußlitz""",230.19568093489636,271,1,155.95757383339225
+"""Dresden Hepkeplatz""","""Dresden Schneebergstraße""",479.34458976903437,130,1,155.7869916749362
+"""Dresden Am Brüchigt""","""Dresden Johannes-Brahms-Straße""",245.10797119161583,126,0.5,154.41802185071796
+"""Dresden Wernerstraße""","""Dresden Tharandter Straße""",440.0336306850702,280,2,154.01177073977456
+"""Dresden St.-Benno-Gymnasium""","""Dresden Straßburger Platz""",527.4997104050562,232,2,152.9749160174663
+"""Dresden Münzteichweg""","""Dresden Wilhelm-Busch-Straße""",191.18532374485014,320,1,152.9482589958801
+"""Dresden Mickten""","""Dresden Bunsenstraße""",606.6245651855738,201,2,152.41442200287543
+"""Dresden Arthur-Weineck-Straße""","""Dresden Grillparzerstraße""",357.26063686760324,169,1,150.94261907656238
+"""Dresden Schanzenstraße""","""Dresden Buchenstraße""",307.8194982091728,196,1,150.83155412249468
+"""Dresden Grillparzerstraße""","""Dresden Arthur-Weineck-Straße""",357.26063686760324,168,1,150.04946748439335
+"""Dresden-Cotta""","""Dresden-Kemnitz""",1578.5754086551663,76,2,149.96466382224077
+"""Dresden Lockwitz""","""Dresden Altlockwitz""",406.50788248763394,147,1,149.39164681420547
+"""Dresden Messe Dresden""","""Dresden Messe Gleisschleife""",296.95609225049316,201,1,149.2204363558728
+"""Dresden Cunewalder Straße""","""Dresden Bühlau Ullersdorfer Pl""",414.9305168659126,287,2,148.85632292564614
+"""Dresden Hermann-Michel-Str""","""Dresden Rathausstraße""",517.5284629963331,115,1,148.7894331114458
+"""Dresden Buchenstraße""","""Dresden Schanzenstraße""",307.8194982091728,193,1,148.52290788592586
+"""Dresden-Kemnitz""","""Dresden-Cotta""",1578.5754086551663,75,2,147.99144456142184
+"""Dresden Messe Gleisschleife""","""Dresden Messe Dresden""",296.95609225049316,199,1,147.73565589462032
+"""Dresden Berggartenstraße""","""Dresden Schillerplatz""",308.78867736787987,191,1,147.4465934431626
+"""Dresden Grenzstraße""","""Dresden-Klotzsche""",1713.1792113727477,103,3,147.04788230949416
+"""Dresden Mockethaler Straße""","""Dresden Rathaus Leuben""",293.6982975499014,199,1,146.11490303107593
+"""Dresden Rathausstraße""","""Dresden Hermann-Michel-Str""",517.5284629963331,112,1,144.9079696389733
+"""Dresden Seidnitz Center""","""Dresden Rennplatzstraße""",295.000775075424,195,1,143.81287784926917
+"""Dresden S-Bahnhof Dobritz""","""Dresden Niedersedlitzer Straße""",625.0508709081516,92,1,143.76170030887485
+"""Dresden Bünaustraße""","""Dresden Conertplatz""",430.0249292660653,267,2,143.5208201425493
+"""Dresden Karl-Laux-Straße""","""Dresden Altleubnitz""",245.53886271902388,214,0.9158878504672897,143.4272673096992
+"""Dresden Bahnhof Neustadt""","""Dresden Bf Neustadt (Hansastr)""",233.20958645314093,246,1,143.42389566868167
+"""Dresden Waldschlößchenstraße""","""Dresden Waldschlößchen""",241.97884369383414,237,1,143.3724648885967
+"""Dresden Niedersedlitzer Straße""","""Dresden Ernst-Toller-Straße""",620.9782760599687,92,1,142.8250034937928
+"""Dresden Grenzstraße (Bus)""","""Dresden Putbuser Weg""",363.86684090294693,157,1,142.81773505440665
+"""Dresden Saarstraße""","""Dresden Achtbeeteweg""",245.7616185207127,232,1,142.54173874201334
+"""Dresden Altreick""","""Dresden Seidnitzer Weg""",285.2024308556602,199,1,141.88820935069094
+"""Dresden Quohrener Straße""","""Dresden Hornweg""",235.34216361434073,241,1,141.79365357764027
+"""Dresden Altleuben""","""Dresden Friedhof Leuben""",197.25907226225382,287,1,141.53338434816712
+"""Dresden Grenzstraße (Bus)""","""Dresden S-Bahnhof Grenzstraße""",313.4367098746495,152,0.8421052631578947,141.4383153309356
+"""Dresden Rennplatzstraße""","""Dresden Seidnitz Center""",295.000775075424,191,1,140.86287009851495
+"""Dresden Aachener Straße""","""Dresden Kopernikusstraße""",334.90618192130006,168,1,140.660596406946
+"""Dresden Urnenstraße""","""Dresden Altlockwitz""",357.70489538082353,157,1,140.39917143697323
+"""Dresden Conertplatz""","""Dresden Bünaustraße""",430.0249292660653,261,2,140.2956331730538
+"""Dresden Rathaus Leuben""","""Dresden Mockethaler Straße""",293.6982975499014,191,1,140.24093708007788
+"""Dresden Aachener Straße""","""Dresden Stephanstraße""",307.9253546547652,166,0.9126506024096386,140.0196546677675
+"""Dresden Alfred-Thiele-Straße""","""Dresden Dölzschen""",454.21479632073545,123,1,139.67104986862614
+"""Dresden Dölzschen""","""Dresden Alfred-Thiele-Straße""",454.21479632073545,123,1,139.67104986862614
+"""Dresden Waldschlößchen""","""DD Landesdirektion Sachsen""",569.8405259682992,196,2,139.6109288622333
+"""Dresden S-Bahnhof Niedersedlitz""","""Dresden Försterlingstraße""",90.52235826319621,585,0.9487179487179487,139.54510836316362
+"""DD Wilschdorf Industriegebiet""","""Dresden Altwilschdorf""",464.37522263225196,120,1,139.3125667896756
+"""Dresden Bedrich-Smetana-Straße""","""Dresden Altlockwitz""",772.2451391873487,72,1,139.00412505372276
+"""Dresden Bahnhof Klotzsche""","""Dresden Käthe-Kollwitz-Platz""",386.10096708503886,288,2,138.99634815061398
+"""Dresden Kopernikusstraße""","""Dresden Aachener Straße""",334.90618192130006,166,1,138.98606549733952
+"""Dresden Helena-Rott-Straße""","""Dresden Arno-Schellenberg-Str""",529.3470503972825,105,1,138.95360072928665
+"""Dresden Weißdornstraße""","""Dresden Kastanienstraße""",224.87704229345962,246,1,138.29938101047767
+"""Dresden Putbuser Weg""","""Dresden Grenzstraße (Bus)""",363.86684090294693,152,1,138.26939954311982
+"""Dresden Ahlbecker Straße""","""Dresden Dörnichtweg""",226.92095245670666,243,1,137.85447861744927
+"""Dresden Dörnichtweg""","""Dresden Ahlbecker Straße""",226.92095245670666,243,1,137.85447861744927
+"""Dresden Altlockwitz""","""Dresden Bedrich-Smetana-Straße""",772.2451391873487,71,1,137.0735122057544
+"""Dresden Gorbitzer Straße""","""Dresden Arthur-Weineck-Straße""",323.78686113720903,169,1,136.79994883047084
+"""Dresden Liststraße""","""Dresden Eschebachstraße""",562.1660358030042,97,1,136.32526368222852
+"""Dresden Seidnitzer Weg""","""Dresden Altreick""",285.2024308556602,191,1,136.18416073357776
+"""Dresden Arthur-Weineck-Straße""","""Dresden Gorbitzer Straße""",323.78686113720903,168,1,135.99048167762777
+"""Dresden-Stetzsch""","""Dresden-Kemnitz""",1449.1870211200944,75,2,135.86128323000884
+"""Dresden Tiergartenstraße""","""Dresden Betriebshof Gruna""",407.5183176624072,133,1,135.49984062275038
+"""Dresden Dorothea-Erxleben-Str""","""Dresden Stephanstraße""",322.60650223664436,168,1,135.49473093939062
+"""Dresden Flugzeugwerke""","""Dresden Flughafen""",515.0204729841213,210,2,135.19287415833182
+"""Dresden Struppener Straße""","""Dresden Am Wiesenrand""",417.5344274413926,122,0.9467213114754098,134.5147709531967
+"""Dresden Stauffenbergallee""","""Dresden Rudolf-Leonhard-Straße""",273.81115618287663,196,1,134.16746652960956
+"""Dresden Messering (Halle 1)""","""Dresden Messe Dresden""",265.7755526956925,201,1,133.55221522958547
+"""Dresden Krebser Straße Nord""","""Dresden Luga""",415.50290254259386,128,1,132.96092881363003
+"""Dresden Bahnhofstraße""","""Dresden Am Wiesenrand""",420.3536623815126,126,1,132.41140365017648
+"""Dresden S-Bahnhof Dobritz""","""Dresden Niederseidewitzer Weg""",532.2714079402731,199,2,132.4025127251429
+"""Dresden Messe Dresden""","""Dresden Messering (Halle 1)""",265.7755526956925,199,1,132.223337466107
+"""Dresden Rudolf-Leonhard-Straße""","""Dresden Stauffenbergallee""",273.81115618287663,193,1,132.11388285823796
+"""Dresden Saalhausener Straße""","""Dresden Neunimptscher Straße""",634.4292586619047,166,2,131.6440711723452
+"""Dresden Am Wiesenrand""","""Dresden Struppener Straße""",417.5344274413926,126,1,131.52334464403864
+"""Dresden Görlitzer Straße""","""Dresden Alaunplatz""",450.3720821685115,232,2,130.60790382886833
+"""Dresden Alaunplatz""","""Dresden Görlitzer Straße""",450.3720821685115,232,2,130.60790382886833
+"""Dresden Putbuser Weg""","""Dresden Sagarder Weg""",243.573934326824,157,0.732484076433121,130.51856320047577
+"""Dresden Zwickauer Straße""","""Dresden Chemnitzer Straße""",223.5192002616302,233,1,130.19993415239958
+"""Dresden Comeniusplatz""","""Dresden Krhs. St. Joseph-Stift""",540.4456452842452,289,3,130.15732623928906
+"""Dresden Rochwitzer Straße""","""Dresden Rochwitz Bühlauer Str.""",821.352502903133,63,1,129.36301920724344
+"""Dresden Stephanstraße""","""Dresden Aachener Straße""",307.9253546547652,168,1,129.3286489550014
+"""Dresden Am Wiesenrand""","""Dresden Bahnhofstraße""",420.3536623815126,122,1,128.20786702636133
+"""Dresden Fritz-Meinhardt-Straße""","""Dresden Alnpeckstraße""",448.4815517846251,57,0.5,127.81724225861815
+"""Dresden Albert-Wolf-Platz""","""Dresden S-Bahnhof Dobritz""",403.8161714722139,253,2,127.70686422808762
+"""Dresden Kölner Straße""","""Dresden Rüdesheimer Straße""",443.3871795383317,115,1,127.47381411727035
+"""Dresden Rüdesheimer Straße""","""Dresden Kölner Straße""",443.3871795383317,115,1,127.47381411727035
+"""Dresden Niederseidewitzer Weg""","""Dresden S-Bahnhof Dobritz""",532.2714079402731,191,2,127.0797986457402
+"""Dresden Chemnitzer Straße""","""Dresden Zwickauer Straße""",223.5192002616302,227,1,126.84714614847515
+"""Dresden S-Bahnhof Dobritz""","""Dresden Albert-Wolf-Platz""",403.8161714722139,251,2,126.69732379940712
+"""Dresden Buchenstraße""","""Dresden Bärwalder Straße""",258.38896801944287,196,1,126.61059432952698
+"""Dresden Altlockwitz""","""Dresden Urnenstraße""",357.70489538082353,141,1,126.09097562174027
+"""Dresden Neubertstraße""","""Dresden Pfotenhauerstraße""",142.73371677340214,337,0.9540059347181009,126.05074245908635
+"""Dresden Bärwalder Straße""","""Dresden Buchenstraße""",258.38896801944287,193,1,124.67267706938118
+"""Dresden Rathausstraße""","""Dresden Kleinnaundorfer Straße""",428.4077994778369,116,1,124.23826184857269
+"""Dresden Mühlenstraße""","""Dresden Reisstraße""",575.7392676353946,86,1,123.78394254160986
+"""Dresden Pfotenhauerstraße""","""Dresden Neubertstraße""",142.73371677340214,328,0.9466463414634146,123.63819794967546
+"""Dresden Am Lehmberg""","""Dresden Heroldstraße""",257.4607068250612,96,0.5,123.58113927602938
+"""Dresden Bahnhof Neustadt""","""Dresden Großenhainer Platz""",1036.0009619186535,143,3,123.4567812953062
+"""Dresden S-Bahnhof Grenzstraße""","""Dresden Grenzstraße (Bus)""",313.4367098746495,157,1,123.02390862579995
+"""Dresden Markusfriedhof""","""Dresden Hubertusplatz""",280.3636764723753,175,1,122.6591084566642
+"""Dresden Adalbert-Stifter-Weg""","""Dresden Altburgstädtel""",289.46103274909694,169,1,122.29728633649346
+"""Dresden Lockwitz""","""Dresden Hänichenweg""",318.93925381713603,152,1,121.19691645051168
+"""Dresden Martin-Opitz-Straße""","""Dresden Droste-Hülshoff-Straße""",493.86223090229703,98,1,120.99624657106276
+"""Dresden Gabelsbergerstraße""","""Dresden Fetscherplatz""",504.05564152649015,192,2,120.97335396635764
+"""Dresden Hepkeplatz""","""Dresden Bergmannstraße""",363.7258202971172,133,1,120.93883524879146
+"""Dresden Reisstraße""","""Dresden Mühlenstraße""",575.7392676353946,84,1,120.90524620343287
+"""Dresden Coschütz""","""Dresden Kleinnaundorfer Straße""",430.4420601208679,112,1,120.52377683384302
+"""Dresden Kleinnaundorfer Straße""","""Dresden Rathausstraße""",428.4077994778369,112,1,119.95418385379432
+"""Dresden Reineckeweg""","""Dresden Keulenbergstraße""",399.20904841952296,120,1,119.7627145258569
+"""Dresden Vorwerkstraße""","""DD Betriebshof Waltherstraße""",218.2391562938188,219,1,119.48593807086579
+"""Dresden Kölner Straße""","""Dresden Saalhausener Straße""",151.1177478903115,158,0.5,119.38302083334608
+"""Dresden Rochwitz Bühlauer Str.""","""Dresden Rochwitzer Straße""",821.352502903133,58,1,119.09611292095427
+"""Dresden Koloniestraße""","""Dresden Gombsener Straße""",421.08512875846293,113,1,118.95654887426576
+"""Dresden Gombsener Straße""","""Dresden Koloniestraße""",421.08512875846293,113,1,118.95654887426576
+"""Dresden St.-Benno-Gymnasium""","""Dresden Dürerstraße""",204.69219376339962,232,1,118.72147238277176
+"""Dresden Dürerstraße""","""Dresden St.-Benno-Gymnasium""",204.69219376339962,232,1,118.72147238277176
+"""Dresden Rathaus Leuben""","""Dresden Altleuben""",216.67143632320602,219,1,118.6276113869553
+"""Dresden Droste-Hülshoff-Straße""","""Dresden Martin-Opitz-Straße""",493.86223090229703,96,1,118.52693541655128
+"""Dresden Bergmannstraße""","""Dresden Hepkeplatz""",363.7258202971172,130,1,118.21089159656309
+"""Dresden Am Hellerhof""","""Dresden Hellerhofstraße""",481.8399821677306,98,1,118.05079563109399
+"""Dresden Pfotenhauerstraße""","""Dresden Käthe-Kollwitz-Ufer""",218.52999907425922,216,1,118.00619950009997
+"""Dresden Coschützer Straße""","""Dresden Plauen Rathaus""",147.03877874417313,321,1,117.99861994219893
+"""Dresden Ernst-Toller-Straße""","""Dresden Niedersedlitzer Straße""",620.9782760599687,76,1,117.98587245139404
+"""Dresden Saalhausener Straße""","""Dresden Kölner Straße""",151.1177478903115,156,0.5,117.87184335444297
+"""DD Obere Station Schwebebahn""","""Dresden Amselsteg""",514.1076851986959,91,1,116.95949838270332
+"""Dresden Cunnersdorfer Straße""","""Dresden Achtbeeteweg""",276.4532306894657,169,1,116.80148996629927
+"""Dresden Droste-Hülshoff-Straße""","""Dresden Heroldstraße""",237.23794443222292,98,0.5,116.24659277178921
+"""DD Betriebshof Waltherstraße""","""Dresden Vorwerkstraße""",218.2391562938188,213,1,116.21235072645851
+"""Dresden Altnickern""","""Dresden Kauscha""",807.9021805442777,57,1,115.12606072755958
+"""Dresden Plauen Rathaus""","""Dresden Coschützer Straße""",147.03877874417313,313,1,115.05784436731547
+"""Dresden Boxdorfer Straße""","""Dresden Markusfriedhof""",240.80936539845644,175,0.9171428571428571,114.87206877457521
+"""Dresden Gret-Palucca-Straße""","""Dresden Uhlandstraße""",232.84967498332986,197,1,114.67846492928996
+"""Dresden Altleuben""","""Dresden Rathaus Leuben""",216.67143632320602,211,1,114.29418266049116
+"""Dresden Boxdorfer Straße""","""Dresden Wilder-Mann-Straße""",258.65019679167654,176,1,113.80608658833766
+"""DD Fährstelle Kleinzschachwitz""","""Dresden Freystraße""",547.655603348242,83,1,113.63853769476023
+"""Dresden Göppersdorfer Weg""","""Dresden Mühlenstraße""",526.5941240602394,86,1,113.21773667295147
+"""Dresden Wilder-Mann-Straße""","""Dresden Boxdorfer Straße""",258.65019679167654,175,1,113.15946109635848
+"""Dresden Nürnberger Platz""","""Dresden Technische Universität""",387.1262717780714,233,2,112.7505266553633
+"""Dresden Keppgrundstraße""","""Dresden Eichbergstraße""",614.7172441633375,73,1,112.18589705980908
+"""Dresden S-Bahnhof Niedersedlitz""","""Dresden Prof-Billroth-Straße""",349.02168545686726,128,1,111.68693934619752
+"""Dresden Pestalozziplatz""","""Dresden Liststraße""",272.3032287791077,164,1,111.64432379943415
+"""Dresden Käthe-Kollwitz-Ufer""","""Dresden Pfotenhauerstraße""",218.52999907425922,204,1,111.4502995278722
+"""Dresden Freibad Wostra""","""Dresden Borsbergblick""",327.13152121590474,68,0.5,111.2247172134076
+"""Dresden Sobrigauer Weg""","""Dresden Fußweg nach Borthen""",483.53887915726546,92,1,111.21394220617105
+"""Dresden Schanzenstraße""","""Dresden Rudolf-Leonhard-Straße""",134.0062579785101,193,0.582901554404145,110.92442452092271
+"""Dresden Pohlandplatz""","""Dresden Dornblüthstraße""",414.4016684120032,214,2,110.85244630021084
+"""Dresden Mühlenstraße""","""Dresden Göppersdorfer Weg""",526.5941240602394,84,1,110.58476605265027
+"""Dresden Amalie-Dietrich-Platz""","""Dresden Julius-Vahlteich-Str.""",300.264422428496,294,2,110.34717524247228
+"""DD Fraunhofer-Institutszentrum""","""Dresden Gasanstaltstraße""",262.196595210564,131,0.7824427480916031,109.74526269288995
+"""Dresden Wilhelm-Busch-Str. Ost""","""Dresden Mockritz""",359.54599336767666,122,1,109.66152797714136
+"""Dresden Wilder-Mann-Straße""","""Dresden Krankenhaus Neustadt""",495.28388395198004,176,2,108.9624544694356
+"""Dresden Gasanstaltstraße""","""Dresden Nätherstraße""",343.0509239012186,127,1,108.9186683386369
+"""Dresden Kretschmerstraße""","""Dresden Berggartenstraße""",222.72310514435335,195,1,108.57751375787227
+"""Dresden Nätherstraße""","""Dresden Gasanstaltstraße""",343.0509239012186,126,1,108.06104102888385
+"""Dresden Weidentalstraße""","""Dresden Coventrystraße""",245.0990867620754,176,1,107.84359817531316
+"""Dresden Münzteichweg""","""Dresden Wilhelm-Busch-Str. Ost""",352.05801141474893,122,1,107.37769348149841
+"""Dresden Krebser Straße""","""Dresden Altlockwitz""",1311.6323413428893,65,2,106.57012773410976
+"""Dresden Kauschaer Straße""","""Dresden Thomas-Mann-Straße""",199.10583744112174,214,1,106.52162303100012
+"""Dresden Thomas-Mann-Straße""","""Dresden Kauschaer Straße""",199.10583744112174,214,1,106.52162303100012
+"""Dresden Wölfnitz""","""Dresden Koblenzer Straße""",170.36137478539644,250,1,106.47585924087277
+"""Dresden Prof-Billroth-Straße""","""Dresden S-Bahnhof Niedersedlitz""",349.02168545686726,122,1,106.45161406434451
+"""Dresden Scharfenberger Straße""","""Dresden Rethelstraße""",340.046407931636,125,1,106.26450247863625
+"""Dresden Mengsstraße""","""Dresden Werftstraße""",284.6549854259726,149,1,106.03398207117479
+"""Dresden Kopernikusstraße""","""Dresden Krankenhaus Neustadt""",250.8806713346381,168,1,105.369881960548
+"""Dresden Begerburg""","""Dresden Felsenkeller""",332.35041851035027,126,1,104.69038183076033
+"""Dresden Eichbergstraße""","""Dresden Keppgrundstraße""",614.7172441633375,68,1,104.50193150776737
+"""Dresden Helena-Rott-Straße""","""Dresden Nickerner Weg""",278.1538759408735,150,1,104.30770347782754
+"""Dresden Krankenhaus Neustadt""","""Dresden Kopernikusstraße""",250.8806713346381,166,1,104.1154786038748
+"""Dresden Schillerplatz""","""Dresden Kretschmerstraße""",213.184919944907,195,1,103.92764847314216
+"""Dresden Nickerner Weg""","""Dresden Erich-Kästner-Straße""",549.7574108499932,150,2,103.07951453437373
+"""Dresden Dorfplatz Oberpoyritz""","""Dresden Am Schöpsdamm""",624.1935431621815,66,1,102.99193462175994
+"""Dresden Am Schöpsdamm""","""Dresden Dorfplatz Oberpoyritz""",624.1935431621815,66,1,102.99193462175994
+"""Dresden Johannes-Brahms-Straße""","""Dresden Am Brüchigt""",245.10797119161583,122,0.7295081967213115,102.47716413528117
+"""Dresden Felsenkeller""","""Dresden Begerburg""",332.35041851035027,123,1,102.1977536919327
+"""Dresden Vorwerkstraße""","""Dresden Alberthafen""",203.02867418428428,201,1,102.02190877760285
+"""Dresden Cunnersdorfer Straße""","""Dresden Saarstraße""",126.93429504241234,321,1,101.86477177153591
+"""Dresden Freiheit""","""Dresden Martin-Opitz-Straße""",415.41037987346067,98,1,101.77554306899785
+"""Dresden Rethelstraße""","""Dresden Kaditzer Straße""",323.93968780359165,125,1,101.23115243862239
+"""Dresden Altburgstädtel""","""Dresden Altomsewitz""",237.86048251689746,168,1,99.90140265709692
+"""Dresden Martin-Opitz-Straße""","""Dresden Freiheit""",415.41037987346067,96,1,99.69849116963056
+"""Dresden Saarstraße""","""Dresden Cunnersdorfer Straße""",126.93429504241234,313,1,99.32608587068766
+"""Dresden Struppener Straße""","""Dresden Am Brüchigt""",297.63131886198335,126,0.9444444444444444,99.26879870279092
+"""Dresden Dammweg""","""Dresden Bahnhof Neustadt""",489.818227494484,162,2,99.18819106763301
+"""Dresden Alaunplatz""","""Dresden Bischofsweg""",341.7484293706574,232,2,99.10704451749064
+"""Dresden Bischofsweg""","""Dresden Alaunplatz""",341.7484293706574,232,2,99.10704451749064
+"""Dresden Angelikastraße""","""Dresden Böhmertstraße""",356.76340590906267,100,0.9,99.10094608585074
+"""Dresden Hänichenweg""","""Dresden Theilestraße""",260.22117950498364,152,1,98.88404821189377
+"""Dresden Wilder Mann""","""Dresden Trachenberger Platz""",1452.5996727096056,54,2,98.05047790789838
+"""Dresden Hbf""","""Dresden-Friedrichstadt""",2400.210424645934,49,3,98.00859233970897
+"""Dresden Stadtgutstraße""","""Dresden Räcknitzhöhe""",430.2325396320295,91,1,97.87790276628671
+"""Dresden Bahnhofstraße""","""Dresden Putjatinplatz""",464.64500845993683,84,1,97.57545177658673
+"""Dresden Frankenbergstraße""","""Dresden Dölzschener Straße""",400.9852309558056,97,1,97.23891850678285
+"""Dresden S-Bf. Trachau West""","""Dresden Peschelstraße""",154.56990138372745,251,1,96.99261311828899
+"""Dresden Räcknitzhöhe""","""Dresden Stadtgutstraße""",430.2325396320295,90,1,96.80232141720664
+"""Dresden Putjatinplatz""","""Dresden Bahnhofstraße""",464.64500845993683,83,1,96.41383925543688
+"""Dresden Altburgstädtel""","""Dresden Lise-Meitner-Straße""",183.0335351577885,169,0.8047337278106509,96.0959705448823
+"""Dresden-Friedrichstadt""","""Dresden Hbf""",2400.210424645934,48,3,96.00841698583736
+"""Dresden Eichbergstraße""","""Dresden Schiffswerft Laubegast""",525.9647122720869,73,1,95.98855998965585
+"""Dresden Keulenbergstraße""","""Dresden Reineckeweg""",399.20904841952296,96,1,95.81017162068551
+"""Dresden Chemnitzer Straße""","""Dresden Fabrikstraße""",690.0445411933508,111,2,95.74368009057741
+"""Dresden Dölzschener Straße""","""Dresden Frankenbergstraße""",400.9852309558056,95,1,95.23399235200382
+"""Dresden Innsbrucker Straße""","""Dresden Südhöhe""",384.23401242401064,99,1,95.09791807494263
+"""Dresden Neunimptscher Straße""","""Dresden Beerenhut""",347.60438794921146,109,1,94.72219571616012
+"""Dresden Altwilschdorf""","""Dresden Reineckeweg""",315.33879109543625,120,1,94.60163732863086
+"""Dresden Helmholtzstraße""","""Dresden Stadtgutstraße""",826.4222638541604,91,2,94.00553251341074
+"""Dresden Lugaer Platz""","""Dresden Krebser Straße""",574.5820317393719,65,1,93.36958015764793
+"""Dresden Bannewitzer Straße""","""Dresden Babisnauer Straße""",942.8202149799608,79,2,93.10349622927113
+"""Dresden Julius-Vahlteich-Str.""","""Dresden Amalie-Dietrich-Platz""",300.264422428496,248,2,93.08197095283377
+"""Dresden Altplauen""","""Dresden Mohorner Straße""",295.4045651573813,126,1,93.05243802457511
+"""Dresden Stadtgutstraße""","""Dresden Helmholtzstraße""",826.4222638541604,90,2,92.97250468359304
+"""Dresden Regensburger Straße""","""Dresden Plauen Nöthnitzer Str.""",291.47492417083157,91,0.7142857142857143,92.83476334840984
+"""Dresden Ernst-Toller-Straße""","""DD Prohlis Kaufpark Nickern""",403.0194963123836,92,1,92.69448415184823
+"""Dresden Sagarder Weg""","""Dresden Putbuser Weg""",243.573934326824,152,1,92.55809504419311
+"""Dresden Albert-Hensel-Straße""","""Dresden Döbelner Straße""",454.03570213555986,81,1,91.94222968245087
+"""Dresden Dürerstraße""","""Dresden Sachsenallee""",317.03063534313105,232,2,91.938884249508
+"""Dresden Mathias-Oeder-Straße""","""Dresden Jägerpark Heideblick""",188.33917582392107,162,0.8302469135802469,91.87311022905175
+"""Dresden Fußweg nach Borthen""","""Dresden Sobrigauer Weg""",483.53887915726546,76,1,91.87238703988042
+"""Dresden Schiffswerft Laubegast""","""Dresden Kronstädter Platz""",503.13769702289386,73,1,91.82262970667811
+"""Dresden Tronitzer Straße""","""Dresden Borsbergblick""",254.60139353808054,72,0.5,91.656501673709
+"""Dresden St.-Marien-Krankenhaus""","""Dresden Käthe-Kollwitz-Platz""",466.11409333945585,157,2,91.47489081786821
+"""Dresden Trachenberger Platz""","""Dresden Pestalozziplatz""",676.8328134033894,54,1,91.37242980945756
+"""Dresden Beerenhut""","""Dresden Neunimptscher Straße""",347.60438794921146,105,1,91.246151836668
+"""Dresden Julius-Vahlteich-Str.""","""Dresden Wölfnitz""",144.02054161406423,253,1,91.09299257089562
+"""Dresden Am Brüchigt""","""Dresden Struppener Straße""",297.63131886198335,122,1,90.77755225290491
+"""Dresden Schiffswerft Laubegast""","""Dresden Eichbergstraße""",525.9647122720869,68,1,89.41400108625477
+"""Dresden An der Flutrinne""","""Dresden Rethelstraße""",285.17625471125126,125,1,89.11757959726602
+"""Dresden Plauen Nöthnitzer Str.""","""Dresden Kaitzer Straße""",390.78094507835453,91,1,88.90266500532564
+"""Dresden Kaitzer Straße""","""Dresden Plauen Nöthnitzer Str.""",390.78094507835453,91,1,88.90266500532564
+"""Dresden Käthe-Kollwitz-Platz""","""Dresden St.-Marien-Krankenhaus""",466.11409333945585,152,2,88.5616777344966
+"""Dresden Kurzer Schritt""","""Dresden Bärensteiner Straße""",402.1074918055803,88,1,88.46364819722766
+"""Dresden Kurhausstraße""","""Dresden Zschierener Straße""",245.22965302025943,72,0.5,88.2826750872934
+"""Dresden Hellerberge""","""Dresden Hellerhofstraße""",353.71287952813987,96,0.9635416666666666,88.10318642517127
+"""Dresden Riegelplatz""","""Dresden Altkaditz""",1051.4580733836644,67,2,88.05961364588188
+"""Dresden Lassallestraße""","""Dresden Reichenhaller Straße""",1017.7635722979574,69,2,87.78210811069883
+"""Dresden Hänichenweg""","""Dresden Lockwitz""",318.93925381713603,110,1,87.7082947997124
+"""Dresden Hauptbahnhof""","""Dresden Walpurgisstraße""",507.32131937510553,69,1,87.5129275922057
+"""DD Fraunhofer-Institutszentrum""","""Dresden Grunaer Weg""",252.917665898578,126,0.9126984126984127,87.2895839957788
+"""Dresden Regensburger Straße""","""Dresden Helmholtzstraße""",311.8452210780512,91,0.8131868131868132,87.24291472119398
+"""Dresden Am Waldrand""","""Dresden Dorfplatz Oberpoyritz""",526.5420592298153,66,1,86.87943977291953
+"""Dresden Dorfplatz Oberpoyritz""","""Dresden Am Waldrand""",526.5420592298153,66,1,86.87943977291953
+"""Dresden Kurzer Schritt""","""Dresden Junghansstraße""",286.3949177054749,86,0.7093023255813954,86.81052505531525
+"""Dresden Hellerhofstraße""","""Dresden Hellerberge""",353.71287952813987,98,1,86.65965548439425
+"""Dresden Wilischstraße""","""Dresden Knappestraße""",508.87437345802675,68,1,86.50864348786455
+"""Dresden Bärensteiner Straße""","""Dresden Kurzer Schritt""",402.1074918055803,86,1,86.45311073819977
+"""Dresden Eschebachstraße""","""DD Sankt-Pauli-Friedhof""",712.5603541219382,97,2,86.39794293728501
+"""Dresden Am Galgenberg""","""Dresden Kelterei""",374.8689345711434,92,1,86.21985495136299
+"""Dresden-Klotzsche""","""Dresden Grenzstraße""",1713.1792113727477,80,4,85.65896056863738
+"""Dresden Kronstädter Platz""","""Dresden Schiffswerft Laubegast""",503.13769702289386,68,1,85.53340849389195
+"""Dresden Freibad Wostra""","""Dresden Wostra""",474.73266330666877,72,1,85.45187939520038
+"""Dresden Knappestraße""","""Dresden Wilischstraße""",508.87437345802675,67,1,85.23645755421947
+"""Dresden Schneebergstraße""","""Dresden Junghansstraße""",386.5952872433145,88,1,85.05096319352917
+"""Dresden Rüdesheimer Straße""","""Dresden Alfred-Thiele-Straße""",276.13531231066287,123,1,84.91160853552883
+"""Dresden Alfred-Thiele-Straße""","""Dresden Rüdesheimer Straße""",276.13531231066287,123,1,84.91160853552883
+"""Dresden Kotzschweg""","""Dresden Auf der Höhe""",857.9105900550809,79,2,84.71867076793923
+"""Dresden Dahlienweg""","""Dresden Weidentalstraße""",398.20884152268883,170,2,84.61937882357137
+"""Dresden Putjatinplatz""","""Dresden Meußlitzer Straße""",402.055119565425,84,1,84.43157510873924
+"""Dresden Stephanstraße""","""Dresden Platanenstraße""",202.76159970832467,166,1,84.14606387895473
+"""Dresden Böhmertstraße""","""Dresden Angelikastraße""",356.76340590906267,94,1,83.83940038862971
+"""Dresden Achtbeeteweg""","""Dresden Cunnersdorfer Straße""",276.4532306894657,121,1,83.62710228356339
+"""Dresden Kaitzer Straße""","""Dresden Plauen Rathaus""",367.16855269118867,91,1,83.53084573724541
+"""Dresden Plauen Rathaus""","""Dresden Kaitzer Straße""",367.16855269118867,91,1,83.53084573724541
+"""Dresden Meußlitzer Straße""","""Dresden Putjatinplatz""",402.055119565425,83,1,83.42643730982569
+"""Dresden Eschebachstraße""","""Dresden Pestalozziplatz""",302.6205000627587,110,1,83.22063751725864
+"""Dresden Fontane-Center""","""Dresden St.-Marien-Krankenhaus""",210.91503941295878,157,1,82.78415296958632
+"""Dresden Gasanstaltstraße""","""DD Fraunhofer-Institutszentrum""",262.196595210564,126,1,82.59192749132765
+"""Dresden Freiheit""","""Dresden Am Querfeld""",683.2461430158592,96,2,81.9895371619031
+"""Dresden S-Bahnhof Dobritz""","""Dresden Vollmarstraße""",473.2596905699663,69,1,81.63729662331919
+"""Dresden Pillnitzer Platz""","""Dresden Lohmener Straße""",480.33466400927176,66,0.9772727272727273,81.09836420249565
+"""Dresden Kurt-Tucholsky-Str""","""Dresden Göppersdorfer Weg""",187.7262350114924,86,0.5,80.72228105494173
+"""Dresden Wostra""","""Dresden Freibad Wostra""",474.73266330666877,68,1,80.70455276213369
+"""Dresden Bärensteiner Straße""","""Dresden Hepkestraße""",365.9976416005552,88,1,80.51948115212214
+"""Dresden Am Schöpsdamm""","""Dresden Lohmener Straße""",447.1774004197952,66,0.9166666666666666,80.49193207556314
+"""Dresden St.-Marien-Krankenhaus""","""Dresden Fontane-Center""",210.91503941295878,152,1,80.14771497692433
+"""Dresden Malerstraße""","""DD Obere Station Schwebebahn""",351.1662976951774,91,1,79.89033272565285
+"""Dresden Erich-Kästner-Straße""","""Dresden Theilestraße""",579.3463986804765,110,2,79.66012981856551
+"""Dresden Lohmener Straße""","""Dresden Pillnitzer Platz""",480.33466400927176,66,1,79.25521956152984
+"""Dresden Göppersdorfer Weg""","""Dresden Kurt-Tucholsky-Str""",187.7262350114924,84,0.5,78.8450187048268
+"""Dresden Hepkestraße""","""Dresden Bärensteiner Straße""",365.9976416005552,86,1,78.68949294411937
+"""Dresden Prof-Billroth-Straße""","""Dresden Niedersedlitzer Platz""",210.3587027193491,128,0.85546875,78.68760240533824
+"""Dresden Junghansstraße""","""Dresden Kurzer Schritt""",286.3949177054749,88,0.8068181818181818,78.093036715183
+"""Dresden An der Post""","""Dresden S-Bahnhof Niedersedlitz""",362.7038680351199,86,1,77.98133162755079
+"""Dresden Wilder Mann""","""Dresden Duckwitzstraße""",381.55904605224544,81,1,77.2657068255797
+"""Dresden Lise-Meitner-Straße""","""Dresden Altburgstädtel""",183.0335351577885,168,1,76.87408476627117
+"""DD Prohlis Kaufpark Nickern""","""Dresden Ernst-Toller-Straße""",403.0194963123836,76,1,76.57370429935287
+"""Dresden Dora-Stock-Straße""","""Dresden Schurichtstraße""",339.69466133566675,90,1,76.43129880052501
+"""Dresden Schurichtstraße""","""Dresden Dora-Stock-Straße""",339.69466133566675,90,1,76.43129880052501
+"""Dresden S-Bahnhof Niedersedlitz""","""Dresden An der Post""",362.7038680351199,84,1,76.16781228737518
+"""Dresden Grunaer Weg""","""DD Fraunhofer-Institutszentrum""",252.917665898578,131,1.0916030534351144,75.87972140708912
+"""Dresden Reineckeweg""","""Dresden Altwilschdorf""",315.33879109543625,96,1,75.6813098629047
+"""Dresden Neustädter Markt""","""Dresden Carolaplatz""",351.90600911937736,172,2,75.65979196066614
+"""Dresden Universitätsklinikum""","""Dresden Pfotenhauerstraße""",308.1073450369893,196,2,75.48629953406235
+"""Dresden Sobrigauer Weg""","""Dresden Kelterei""",367.7344517607164,76,0.9276315789473685,75.32036146701765
+"""Dresden Am Anger""","""Dresden Tornaer Straße""",441.0243423721228,68,1,74.97413820326088
+"""Dresden Rubensweg""","""Dresden Räcknitzhöhe""",323.89831087327445,91,0.9835164835164835,74.92184112685993
+"""Dresden Carolaplatz""","""Dresden Neustädter Markt""",351.90600911937736,170,2,74.78002693786769
+"""Dresden Pfotenhauerstraße""","""Dresden Universitätsklinikum""",308.1073450369893,193,2,74.33089699017366
+"""Dresden Neustadt station (Dr.-Friedrich-Wolf-Straße)""","""Dresden busparking Ammonstraße (main station replacement)""",2667.4978219023164,111,10,74.02306455778928
+"""Dresden busparking Ammonstraße (main station replacement)""","""Dresden Neustadt station (Hansastraße)""",2686.6620695007978,110,10,73.88320691127193
+"""Dresden Tornaer Straße""","""Dresden Am Anger""",441.0243423721228,67,1,73.87157734733056
+"""Dresden Lohmener Straße""","""Dresden Am Schöpsdamm""",447.1774004197952,66,1,73.78427106926621
+"""Dresden Saßnitzer Straße""","""Dresden Beckerstraße""",382.5248969124659,72,0.9375,73.44478020719345
+"""Dresden Eisenbahnstraße""","""Dresden Anton-/Leipziger Str.""",278.5509825355769,315,3,73.11963291558892
+"""Dresden Döbelner Straße""","""Dresden Btf Trachenberge""",360.83979086361387,81,1,73.0700576498818
+"""DD Sankt-Pauli-Friedhof""","""Dresden Fabricestraße""",512.545460158847,57,1,73.0377280726357
+"""Dresden Nickerner Weg""","""Dresden Helena-Rott-Straße""",278.1538759408735,105,1,73.01539243447928
+"""Dresden Räcknitzhöhe""","""Dresden Rubensweg""",323.89831087327445,90,1,72.87711994648674
+"""Dresden Beckerstraße""","""Dresden Saßnitzer Straße""",382.5248969124659,76,1,72.67973041336852
+"""Dresden Altkaitz""","""Dresden Innsbrucker Straße""",293.08801439895205,99,1,72.53928356374064
+"""Dresden Achtbeeteweg""","""Dresden Saarstraße""",245.7616185207127,236,2,72.49967746361024
+"""Dresden Bf Neustadt (Hansastr)""","""Dresden Bahnhof Neustadt""",233.20958645314093,248,2,72.29497180047369
+"""Dresden Erich-Kästner-Straße""","""Dresden Nickerner Weg""",549.7574108499932,105,2,72.1556601740616
+"""Dresden Ockerwitz""","""Dresden Am Querfeld""",292.5697309098938,98,1,71.67958407292396
+"""Dresden Clausen-Dahl-Straße""","""Dresden Robert-Sterl-Straße""",213.8410021042704,67,0.5,71.63673570493057
+"""Dresden Theilestraße""","""Dresden Hänichenweg""",260.22117950498364,110,1,71.5608243638705
+"""Dresden Leubnitzer Höhe""","""Dresden Koloniestraße""",282.75560627906265,101,1,71.39579058546332
+"""Dresden Koloniestraße""","""Dresden Leubnitzer Höhe""",282.75560627906265,101,1,71.39579058546332
+"""Dresden Sagarder Weg""","""Dresden Fontane-Center""",181.86503283864369,157,1,71.38202538916765
+"""Dresden Friedhof Leuben""","""Dresden Altleuben""",197.25907226225382,289,2,71.25983985473918
+"""Dresden Kelterei""","""Dresden Am Galgenberg""",374.8689345711434,76,1,71.22509756851724
+"""Dresden Helmholtzstraße""","""Dresden Regensburger Straße""",311.8452210780512,91,1,70.94478779525664
+"""Dresden Erich-Kästner-Straße""","""Dresden Kurt-Tucholsky-Str""",328.58142446774286,86,1,70.64500626056473
+"""Dresden Am Querfeld""","""Dresden Ockerwitz""",292.5697309098938,96,1,70.21673541837451
+"""Dresden Spitzhausstraße""","""Dresden Altkaditz""",836.7530904678003,67,2,70.07807132667827
+"""Dresden Johannes-Brahms-Straße""","""Dresden Hüfnerweg""",221.57418171914122,126,1,69.79586724152948
+"""Dresden Reisstraße""","""Dresden An der Post""",324.51596925346047,86,1,69.77093338949399
+"""Dresden Tharandter Straße""","""Dresden Ebertplatz""",293.37098670916725,95,1,69.67560934342723
+"""Dresden Hornweg""","""Dresden Rochwitzer Straße""",441.81532239631906,63,1,69.58591327742026
+"""Dresden Kaditzer Straße""","""Dresden Thäterstraße""",188.8962960944484,147,1,69.41938881470978
+"""Dresden Fontane-Center""","""Dresden Sagarder Weg""",181.86503283864369,152,1,69.1087124786846
+"""Dresden Altkaditz""","""Dresden Spitzhausstraße""",836.7530904678003,66,2,69.03212996359353
+"""Dresden Kurt-Tucholsky-Str""","""Dresden Erich-Kästner-Straße""",328.58142446774286,84,1,69.00209913822599
+"""Dresden Trachenberger Platz""","""Dresden Wilder Mann""",1452.5996727096056,57,3,68.99848445370625
+"""Dresden Luga""","""Dresden Krebser Straße""",225.95442706887104,122,1,68.91610025600565
+"""Dresden An der Post""","""Dresden Reisstraße""",324.51596925346047,84,1,68.1483535432267
+"""Dresden Infineon Nord""","""Dresden Klotzsche Infineon""",114.99059277149034,237,1,68.13192621710802
+"""Dresden Klotzsche Infineon""","""Dresden Infineon Nord""",114.99059277149034,237,1,68.13192621710802
+"""Dresden Hüfnerweg""","""Dresden Johannes-Brahms-Straße""",221.57418171914122,122,1,67.58012542433806
+"""Dresden Tharandter Straße""","""Dresden Chemnitzer Straße""",1165.8239201737997,46,2,67.03487540999348
+"""Dresden Döbelner Straße""","""Dresden Albert-Hensel-Straße""",454.03570213555986,59,1,66.97026606499509
+"""Dresden Liststraße""","""Dresden Trachenberger Platz""",939.4365348013615,57,2,66.93485310459701
+"""Dresden Thäterstraße""","""Dresden Mengsstraße""",181.64904092832933,147,1,66.75602254116102
+"""Dresden Lockwitz""","""Dresden Am Galgenberg""",290.030936564363,92,1,66.70711540980349
+"""Dresden Plauen Nöthnitzer Str.""","""Dresden Regensburger Straße""",291.47492417083157,91,1,66.31054524886417
+"""Dresden Altkaitz""","""Dresden Bannewitzer Straße""",274.9150580563231,96,1,65.97961393351754
+"""Dresden Bannewitzer Straße""","""Dresden Altkaitz""",274.9150580563231,96,1,65.97961393351754
+"""Dresden Rudolf-Leonhard-Straße""","""Dresden Schanzenstraße""",134.0062579785101,196,1,65.66306640946993
+"""Dresden Sosaer Straße""","""Dresden Dorfstraße""",314.5596416495971,72,0.8680555555555556,65.22708729246044
+"""Dresden Lengefelder Straße""","""Dresden Kipsdorfer Straße""",383.4428038938334,68,1,65.18527666195168
+"""Dresden central station (Bayrische Straße)""","""Dresden Neustadt station (Hansastraße)""",3030.3590033002506,86,10,65.15271857095539
+"""Dresden Dorfstraße""","""Dresden Sosaer Straße""",314.5596416495971,71,0.8661971830985915,64.45915258356175
+"""Dresden Kipsdorfer Straße""","""Dresden Lengefelder Straße""",383.4428038938334,67,1,64.22666965221708
+"""Dresden Niedersedlitzer Platz""","""Dresden Prof-Billroth-Straße""",210.3587027193491,122,1,64.15940432940148
+"""Dresden Rochwitzer Straße""","""Dresden Hornweg""",441.81532239631906,58,1,64.06322174746626
+"""Dresden Marienberger Straße""","""Dresden Bergfelderweg""",376.73523280586875,68,1,64.0449895769977
+"""Dresden Gondelweg""","""Dresden Kurhausstraße""",353.89317714113577,72,1,63.700771885404436
+"""Dresden Berggießhübler Straße""","""Dresden Lengefelder Straße""",374.35190875664966,68,1,63.63982448863045
+"""Dresden Niedersedlitzer Platz""","""Dresden Veilchenstraße""",197.70221123072656,128,1,63.2647075938325
+"""Dresden Bergfelderweg""","""Dresden Marienberger Straße""",376.73523280586875,67,1,63.103151494983
+"""Dresden Heroldstraße""","""Dresden Am Lehmberg""",257.4607068250612,98,1,63.077873172139995
+"""Dresden Lengefelder Straße""","""Dresden Berggießhübler Straße""",374.35190875664966,67,1,62.70394471673882
+"""Dresden Overbeckstraße""","""Dresden Scharfenberger Straße""",199.2901633275518,125,1,62.27817603985992
+"""Dresden Troppauer Straße""","""Dresden Burgenlandstraße""",329.1054795810241,75,1,61.70727742144202
+"""Dresden Jägerpark Heideblick""","""Dresden Mathias-Oeder-Straße""",188.33917582392107,131,1,61.68108008233415
+"""Dresden Wostra""","""Dresden Zur Elbinsel""",263.5641450243732,72,0.7708333333333334,61.5457895408266
+"""Dresden Altomsewitz""","""Dresden Omsewitz""",145.3061753355041,168,1,61.028593640911716
+"""Dresden Grenzstraße""","""Dresden Flughafen""",914.8938882588279,80,3,60.992925883921856
+"""Dresden Veilchenstraße""","""Dresden Niedersedlitzer Platz""",197.70221123072656,122,1,60.299174425371596
+"""Dresden Dorfstraße""","""Dresden Bedrich-Smetana-Straße""",334.9922166168801,72,1,60.29859899103842
+"""Dresden Altnickern""","""Dresden Alnpeckstraße""",267.68949457684437,45,0.5,60.23013627978998
+"""Dresden Wasaplatz""","""Dresden Heinrich-Zille-Straße""",267.52153682142745,90,1,60.19234578482117
+"""Dresden Kurhausstraße""","""Dresden Gondelweg""",353.89317714113577,68,1,60.16184011399308
+"""Dresden Robert-Bosch-Ring""","""Dresden Rähnitzer Allee""",497.0730030274044,96,2,59.648760363288524
+"""Dresden Heinrich-Zille-Straße""","""Dresden Schurichtstraße""",264.47056138606104,90,1,59.50587631186373
+"""Dresden Bedrich-Smetana-Straße""","""Dresden Dorfstraße""",334.9922166168801,71,1,59.46111844949622
+"""Dresden Berggießhübler Straße""","""Dresden Schaufußstraße""",349.334632308833,67,0.9850746268656716,59.40011986493755
+"""Dresden Schaufußstraße""","""Dresden Berggießhübler Straße""",349.334632308833,68,1,59.386887492501614
+"""Dresden Niedersedlitzer Straße""","""Dresden S-Bahnhof Dobritz""",625.0508709081516,76,2,59.3798327362744
+"""Dresden Rähnitzer Allee""","""Dresden Robert-Bosch-Ring""",497.0730030274044,95,2,59.02741910950427
+"""Dresden Luga""","""Dresden Lugaer Platz""",362.5116937253531,65,1,58.908150230369884
+"""Dresden Borsbergblick""","""Dresden Freibad Wostra""",327.13152121590474,72,1,58.88367381886285
+"""Dresden Altkaditz""","""Dresden Riegelplatz""",1051.4580733836644,67,3,58.70640909725459
+"""Dresden Bergfelderweg""","""Dresden Winterbergstraße""",344.71227745787917,68,1,58.60108716783946
+"""Dresden Burgenlandstraße""","""Dresden Reichenhaller Straße""",310.8338900902585,75,1,58.28135439192346
+"""Dresden Zum Kraftwerk""","""Dresden S-Bahnhof Grenzstraße""",401.70929444550546,58,1,58.247847694598285
+"""Dresden S-Bahnhof Grenzstraße""","""Dresden Zum Kraftwerk""",401.70929444550546,58,1,58.247847694598285
+"""Dresden Winterbergstraße""","""Dresden Bergfelderweg""",344.71227745787917,67,1,57.739306474194755
+"""Dresden Duckwitzstraße""","""Dresden Albert-Hensel-Straße""",284.9931565286933,81,1,57.71111419706039
+"""Dresden Burgenlandstraße""","""Dresden Troppauer Straße""",329.1054795810241,69,0.9855072463768116,57.60555839284028
+"""Dresden Freystraße""","""DD Fährstelle Kleinzschachwitz""",547.655603348242,84,2,57.50383835156541
+"""Dresden Heroldstraße""","""Dresden Droste-Hülshoff-Straße""",237.23794443222292,96,1,56.937106663733495
+"""Dresden Saßnitzer Straße""","""Dresden Waldteichstraße""",94.65613779038964,120,0.5,56.79368267423378
+"""Dresden Altdobritz""","""Dresden Kadenstraße""",300.04200820355607,75,1,56.25787653816676
+"""Dresden Altwilschdorf""","""DD Wilschdorf Industriegebiet""",464.37522263225196,96,2,55.725026715870236
+"""Dresden Würzburger Straße""","""Dresden Mohorner Straße""",95.56284192208881,230,0.9934782608695653,55.30934723937088
+"""Dresden Am Galgenberg""","""Dresden Lockwitz""",290.030936564363,76,1,55.10587794722896
+"""Dresden Lauterbacher Straße""","""Dresden Am Hellerhof""",198.1184634795948,98,0.8826530612244898,54.99218853346902
+"""Dresden Zur Elbinsel""","""Dresden Gondelweg""",304.4376596835909,72,1,54.798778743046356
+"""Dresden Dora-Stock-Straße""","""Dresden Rubensweg""",239.86838332129503,91,1,54.570057205594615
+"""Dresden Bonhoefferplatz""","""Dresden Clara-Zetkin-Straße""",223.13761160256038,97,1,54.1108708136209
+"""Dresden Scharfensteinstraße""","""Dresden Tännichtstraße""",266.8724470410686,81,1,54.04167052581639
+"""Dresden Rubensweg""","""Dresden Dora-Stock-Straße""",239.86838332129503,90,1,53.97038624729138
+"""Dresden Südhöhe""","""Dresden Altkaitz""",651.1375538568653,99,3,53.71884819319139
+"""Dresden Reichenhaller Straße""","""Dresden Burgenlandstraße""",310.8338900902585,69,1,53.618846040569586
+"""Dresden S-Bahnhof Niedersedlitz""","""Dresden Sosaer Straße""",297.44333534232493,72,1,53.53980036161849
+"""Dresden Tharandter Straße""","""Dresden Schillingstraße""",220.09905373394216,97,1,53.374020530480976
+"""Dresden Knappestraße""","""Dresden Liebenauer Straße""",313.55107575960125,68,1,53.30368287913221
+"""Dresden Btf Trachenberge""","""Dresden Döbelner Straße""",360.83979086361387,59,1,53.223869152383045
+"""Dresden Spitzwegstraße""","""Dresden Altleubnitz""",312.6497482775357,68,1,53.15045720718107
+"""Dresden Omsewitz""","""Dresden Adalbert-Stifter-Weg""",125.43340359866976,169,1,52.99561302043797
+"""Dresden Clara-Zetkin-Straße""","""Dresden Bonhoefferplatz""",223.13761160256038,95,1,52.99518275560809
+"""Dresden Sosaer Straße""","""Dresden S-Bahnhof Niedersedlitz""",297.44333534232493,71,1,52.79619202326268
+"""Dresden Neustadt station (Dr.-Friedrich-Wolf-Straße)""","""Dresden central station (Bayrische Straße)""",2973.508631935603,78,11,52.712198475222046
+"""Dresden Liebenauer Straße""","""Dresden Knappestraße""",313.55107575960125,67,1,52.519805189733205
+"""Dresden Altleubnitz""","""Dresden Spitzwegstraße""",312.6497482775357,67,1,52.36883283648723
+"""Dresden Schillingstraße""","""Dresden Tharandter Straße""",220.09905373394216,95,1,52.27352526181126
+"""Dresden Gondelweg""","""Dresden Zur Elbinsel""",304.4376596835909,68,0.9926470588235294,52.13776808803423
+"""Dresden Tännichtstraße""","""Dresden Scharfensteinstraße""",266.8724470410686,78,1,52.04012717300837
+"""Dresden Waldschlößchenstraße""","""DD Landesdirektion Sachsen""",375.4296877258351,55,1,51.621582062302316
+"""Dresden Clausen-Dahl-Straße""","""Dresden Zschertnitzer Straße""",297.7142412759993,68,1,50.611421016919884
+"""Dresden An der Bartlake""","""Dresden Robert-Bosch-Ring""",421.45072955882995,96,2,50.57408754705959
+"""Dresden Alnpeckstraße""","""Dresden Fritz-Meinhardt-Straße""",448.4815517846251,45,1,50.45417457577032
+"""Dresden Liebenauer Straße""","""Dresden Marienberger Straße""",296.49450842717397,68,1,50.40406643261958
+"""Dresden Robert-Bosch-Ring""","""Dresden An der Bartlake""",421.45072955882995,95,2,50.04727413511106
+"""Dresden Zschertnitzer Straße""","""Dresden Clausen-Dahl-Straße""",297.7142412759993,67,1,49.86713541372988
+"""Dresden Kadenstraße""","""Dresden Breitscheidstraße""",265.3574304960602,75,1,49.754518218011285
+"""Dresden Marienberger Straße""","""Dresden Liebenauer Straße""",296.49450842717397,67,1,49.66283016155163
+"""Dresden Clara-Zetkin-Straße""","""Dresden Frankenbergstraße""",201.12667974782312,97,1,48.77321983884711
+"""Dresden Schillingstraße""","""Dresden Löbtau Gröbelstraße""",153.38684920587926,126,1,48.31685749985197
+"""Dresden Frankenbergstraße""","""Dresden Clara-Zetkin-Straße""",201.12667974782312,95,1,47.76758644010799
+"""Dresden Angelikastraße""","""Dresden Plattleite""",2720.5060923823635,28,4,47.60885661669136
+"""Dresden Tiergartenstraße""","""Dresden Querallee""",1110.4834067413244,34,2,47.19554478650629
+"""Dresden Altleubnitz""","""Dresden Robert-Sterl-Straße""",276.09259489099014,68,1,46.935741131468326
+"""Dresden Julius-Vahlteich-Str.""","""Dresden Tharandter Straße""",1610.4112952036717,46,4,46.29932473710556
+"""Dresden Robert-Sterl-Straße""","""Dresden Altleubnitz""",276.09259489099014,67,1,46.24550964424084
+"""Dresden Zweibrüderweg""","""Dresden Scharfensteinstraße""",228.35897218875434,81,1,46.24269186822275
+"""Dresden Plattleite""","""Dresden Angelikastraße""",2720.5060923823635,27,4,45.90854030895238
+"""Dresden Käthe-Kollwitz-Platz""","""Dresden Bahnhof Klotzsche""",386.10096708503886,95,2,45.849489841348365
+"""Dresden Vollmarstraße""","""Dresden An der Rennbahn""",256.01708846060455,69,0.9710144927536232,45.481244707497694
+"""Dresden Kauscha""","""Dresden Altnickern""",807.9021805442777,45,2,45.44449765561562
+"""Dresden Waldteichstraße""","""Dresden Saßnitzer Straße""",94.65613779038964,96,0.5,45.43494613938702
+"""Dresden Walpurgisstraße""","""Dresden Hauptbahnhof""",507.32131937510553,71,2,45.024767094540614
+"""Dresden Zur Elbinsel""","""Dresden Wostra""",263.5641450243732,68,1,44.80590465414345
+"""DD Prohlis Kaufpark Nickern""","""Dresden Prohlis Gleisschleife""",138.4604648821856,129,1,44.65349992450485
+"""Dresden Scharfensteinstraße""","""Dresden Zweibrüderweg""",228.35897218875434,78,1,44.52999957680709
+"""Dresden Böhmertstraße""","""Dresden Jägerpark Heideblick""",177.64303941494921,100,1,44.410759853737304
+"""Dresden Jägerpark Heideblick""","""Dresden Böhmertstraße""",177.64303941494921,94,0.9414893617021277,44.34050554436416
+"""Dresden Prohlis Gleisschleife""","""DD Prohlis Kaufpark Nickern""",138.4604648821856,128,1,44.307348762299384
+"""Dresden Zweibrüderweg""","""Dresden Amselsteg""",383.6121907756311,46,1,44.11540193919758
+"""Dresden Schillingstraße""","""Dresden Bonhoefferplatz""",361.4874583601645,97,2,43.830354326169946
+"""Dresden Borsbergblick""","""Dresden Tronitzer Straße""",254.60139353808054,68,1,43.282236901473695
+"""Dresden Plattleite""","""Dresden Schwimmhalle Bühlau""",1216.97519435584,28,2,42.5941318024544
+"""Dresden Hauptbahnhof""","""Dresden Ammon-/Budapester Str.""",708.464362358378,72,3,42.50786174150268
+"""Dresden Altenberger Straße""","""Dresden Schaufußstraße""",249.44262953277186,68,1,42.40524702057122
+"""Dresden Platanenstraße""","""Dresden Wilder Mann""",203.80973183963562,166,2,42.290519356724396
+"""Dresden Tharandter Straße""","""Dresden Julius-Vahlteich-Str.""",1610.4112952036717,42,4,42.273296499096375
+"""Dresden Amselsteg""","""Dresden Zweibrüderweg""",383.6121907756311,44,1,42.19734098531942
+"""Dresden Albert-Hensel-Straße""","""Dresden Duckwitzstraße""",284.9931565286933,59,1,42.036490587982264
+"""Dresden Schaufußstraße""","""Dresden Altenberger Straße""",249.44262953277186,67,1,41.78164044673928
+"""Dresden Auf der Höhe""","""Dresden Hutbergstraße""",177.91179656850937,79,0.8417721518987342,41.74238805955139
+"""Dresden Zschierener Straße""","""Dresden Kurhausstraße""",245.22965302025943,68,1,41.689041013444104
+"""Dresden Pirnaischer Platz""","""Dresden Albertplatz""",1653.1357763956769,30,3,41.32839440989192
+"""Dresden Schwimmhalle Bühlau""","""Dresden Plattleite""",1216.97519435584,27,2,41.072912809509596
+"""Dresden Chemnitzer Straße""","""Dresden Tharandter Straße""",1165.8239201737997,42,3,40.80383720608299
+"""Dresden Fischhausstraße""","""Dresden Heidemühle""",4068.979975444048,20,5,40.68979975444048
+"""Dresden Hutbergstraße""","""Dresden Auf der Höhe""",177.91179656850937,82,0.9146341463414634,39.87596400422189
+"""Dresden Arno-Schellenberg-Str""","""Dresden Alter Postweg""",149.491557908741,105,1,39.24153395104451
+"""Dresden Arno-Holz-Allee""","""DD Landesdirektion Sachsen""",355.1440424543079,44,1,39.06584466997387
+"""Dresden Amselsteg""","""Dresden Malerstraße""",170.4824282472794,91,1,38.78475242625606
+"""Dresden Kipsdorfer Straße""","""Dresden Wilischstraße""",226.04610219538915,68,1,38.42783737321616
+"""Dresden Schwimmhalle Bühlau""","""Dresden Bühlau Ullersdorfer Pl""",1095.3994008766747,28,2,38.33897903068362
+"""Dresden Am Zschonergrundbad""","""Dresden Schleswiger Straße""",355.1032802314806,43,1,38.17360262488416
+"""Dresden Alnpeckstraße""","""Dresden Altnickern""",267.68949457684437,57,1,38.145752977200324
+"""Dresden Wilischstraße""","""Dresden Kipsdorfer Straße""",226.04610219538915,67,1,37.86272211772768
+"""Dresden Zweibrüderweg""","""Dresden Kotzschweg""",472.68730204590224,32,1,37.81498416367218
+"""Dresden Lassallestraße""","""Dresden Altdobritz""",200.17928181119103,75,1,37.53361533959832
+"""Dresden Fabricestraße""","""Dresden Lauterbacher Straße""",536.0483161596377,56,2,37.523382131174635
+"""Dresden Neunimptscher Straße""","""Dresden Dölzschen""",1312.7098005278242,57,5,37.41222931504299
+"""Dresden An der Rennbahn""","""Dresden Altdobritz""",216.2016541582473,69,1,37.29478534229765
+"""Dresden Schleswiger Straße""","""Dresden Am Zschonergrundbad""",355.1032802314806,42,1,37.28584442430546
+"""Dresden Robert-Sterl-Straße""","""Dresden Clausen-Dahl-Straße""",213.8410021042704,68,0.9779411764705882,37.17296217030625
+"""Dresden Meußlitzer Straße""","""Dresden Keppgrundstraße""",203.65707049656422,73,1,37.167415365622965
+"""Dresden Krebser Straße""","""Dresden Luga""",225.95442706887104,65,0.9923076923076923,37.002226913410084
+"""Dresden Bühlau Ullersdorfer Pl""","""Dresden Schwimmhalle Bühlau""",1095.3994008766747,27,2,36.96972977958777
+"""DD Schwimmhalle Klotzsche""","""Dresden Zum Kraftwerk""",420.41629761812544,35,1,36.786426041585976
+"""Dresden Zschertnitzer Straße""","""Dresden Otto-Pilz-Straße""",216.1969503613461,68,1,36.75348156142884
+"""Dresden Söbrigener Straße""","""Dresden Otto-Schindler-Straße""",942.2142476674838,31,2,36.510802097115004
+"""Dresden Am Lehmberg""","""Dresden Schunckstraße""",148.97439235701893,98,1,36.49872612746963
+"""Dresden Otto-Pilz-Straße""","""Dresden Zschertnitzer Straße""",216.1969503613461,67,1,36.21298918552547
+"""Dresden Hülßestraße""","""Dresden Hülße-Gymnasium""",113.65826970647123,127,1,36.08650063180462
+"""Dresden Hülße-Gymnasium""","""Dresden Hülßestraße""",113.65826970647123,126,1,35.802354957538434
+"""Dresden Schunckstraße""","""Dresden Am Lehmberg""",148.97439235701893,96,1,35.753854165684544
+"""DD Schwimmhalle Klotzsche""","""Dresden Industriegebiet Nord""",397.10307501234706,36,1,35.739276751111234
+"""Dresden Ebertplatz""","""Dresden Tharandter Straße""",293.37098670916725,97,2,35.57123213848653
+"""Dresden Hülßestraße""","""Dresden Am Anger""",208.652846261593,68,1,35.47098386447081
+"""Dresden Am Anger""","""Dresden Hülßestraße""",208.652846261593,67,1,34.949351748816824
+"""Dresden Meußlitzer Straße""","""Dresden Zschierener Straße""",102.59710463324626,68,0.5,34.88301557530372
+"""Dresden Hammeraue""","""Dresden Schulberg""",324.4172423864105,43,1,34.87485355653913
+"""Dresden Industriegebiet Nord""","""DD Schwimmhalle Klotzsche""",397.10307501234706,35,1,34.746519063580365
+"""Dresden Keppgrundstraße""","""Dresden Meußlitzer Straße""",203.65707049656422,68,1,34.621701984415914
+"""Dresden Altdobritz""","""Dresden Lassallestraße""",200.17928181119103,69,1,34.53092611243045
+"""Dresden Otto-Schindler-Straße""","""Dresden Söbrigener Straße""",942.2142476674838,29,2,34.155266477946284
+"""Dresden Schulberg""","""Dresden Hammeraue""",324.4172423864105,42,1,34.0638104505731
+"""Dresden Reitbahnstraße""","""Dresden Postplatz""",355.55685228966775,38,1,33.777900967518434
+"""Dresden Hutbergstraße""","""Dresden Rochwitz Bühlauer Str.""",111.30323672216315,79,0.6582278481012658,33.396322133799046
+"""Dresden Waldschlößchen""","""Dresden Waldschlößchenstraße""",241.97884369383414,55,1,33.27209100790219
+"""Dresden Amselsteg""","""Dresden Kotzschweg""",282.7213366120498,47,1,33.21975705191585
+"""Dresden Fabricestraße""","""Dresden Justizvollzugsanstalt""",459.1884905172941,57,2,32.71717994935721
+"""Dresden Dölzschen""","""Dresden Neunimptscher Straße""",1312.7098005278242,59,6,32.27078259630901
+"""Dresden Justizvollzugsanstalt""","""Dresden Fabricestraße""",459.1884905172941,56,2,32.143194336210584
+"""Dresden Kotzschweg""","""Dresden Amselsteg""",282.7213366120498,45,1,31.806150368855604
+"""Dresden Hbf (Strehlener Str.)""","""Dresden-Plauen""",2377.974843923141,42,8,31.210919826491228
+"""Dresden-Plauen""","""Dresden Hbf (Strehlener Str.)""",2377.974843923141,42,8,31.210919826491228
+"""Dresden Söbrigen""","""Dresden Söbrigener Straße""",391.4730833686864,31,1,30.339163961073194
+"""DD Blasewitzer/Fetscherstraße""","""Dresden Tatzberg""",382.01452696537416,31,1,29.6061258398165
+"""Dresden Schurichtstraße""","""DD C-D-Friedrich-Straße""",259.78883101169123,90,2,29.22624348881526
+"""Dresden Hermann-Seidel-Straße""","""Dresden Troppauer Straße""",155.47007737966277,75,1,29.150639508686766
+"""Dresden Albertplatz""","""Dresden Waldschlößchen""",2059.9109092274093,28,5,28.83875272918373
+"""Dresden Söbrigener Straße""","""Dresden Söbrigen""",391.4730833686864,29,1,28.381798544229763
+"""Dresden Körnerplatz""","""DD Obere Station Standseilbahn""",567.3422680451131,99,5,28.083442268233096
+"""DD Obere Station Standseilbahn""","""Dresden Körnerplatz""",567.3422680451131,99,5,28.083442268233096
+"""Dresden Albertplatz""","""Dresden Pirnaischer Platz""",1653.1357763956769,27,4,27.896666226677045
+"""Dresden Ikarusweg""","""Dresden Zur Steinhöhe""",482.1061544824394,23,1,27.721103882740266
+"""Dresden Troppauer Straße""","""Dresden Hermann-Seidel-Straße""",155.47007737966277,69,1,26.818588347991827
+"""Dresden Zur Steinhöhe""","""Dresden Ikarusweg""",482.1061544824394,22,1,26.515838496534165
+"""Dresden Jägerpark Heideblick""","""Dresden Fischhausstraße""",524.611183740198,20,1,26.230559187009902
+"""Dresden Schulberg""","""Dresden Schunckstraße""",483.16467115081605,43,2,25.97010107435636
+"""Dresden Pillnitzer Platz""","""Dresden Otto-Schindler-Straße""",351.53828346894426,29,1,25.486525551498456
+"""Dresden Schunckstraße""","""Dresden Schulberg""",483.16467115081605,42,2,25.366145235417843
+"""Dresden Zum Kraftwerk""","""Dresden Zum Windkanal""",277.8537448770199,36,1,25.006837038931792
+"""Dresden Querallee""","""Dresden Tiergartenstraße""",1110.4834067413244,18,2,24.9858766516798
+"""Dresden Mobschatzer Höhe""","""Dresden Am Zschonergrundbad""",231.59902774545148,43,1,24.896895482636033
+"""Dresden Mockritz""","""Dresden Zschertnitzer Straße""",103.3482202356649,78,0.8141025641025641,24.75474692573958
+"""Dresden Am Zschonergrundbad""","""Dresden Mobschatzer Höhe""",231.59902774545148,42,1,24.317897913272407
+"""Dresden Waldschlößchen""","""Dresden Albertplatz""",2059.9109092274093,27,6,23.173997728808352
+"""Dresden Junghansstraße""","""Dresden Schlüterstraße""",107.74709044088847,86,1,23.16562444479102
+"""Dresden Rochwitz Bühlauer Str.""","""Dresden Hutbergstraße""",111.30323672216315,82,0.9939024390243902,22.957146126375
+"""Dresden Zum Windkanal""","""DD Schwimmhalle Klotzsche""",249.78022056247406,36,1,22.480219850622664
+"""Dresden Obergohlis""","""Dresden Fehrmannweg""",264.3365202350031,17,0.5,22.468604219975262
+"""Dresden Schleswiger Straße""","""Dresden Hammeraue""",417.31899558280855,43,2,22.43089601257596
+"""Dresden Heidemühle""","""Dresden Fischhausstraße""",4068.979975444048,11,5,22.37938986494226
+"""Dresden Tatzberg""","""DD Blasewitzer/Fetscherstraße""",382.01452696537416,23,1,21.965835300509013
+"""Dresden Hammeraue""","""Dresden Schleswiger Straße""",417.31899558280855,42,2,21.90924726809745
+"""Dresden Kotzschweg""","""Dresden Zweibrüderweg""",472.68730204590224,37,2,21.861787719622978
+"""Dresden Hugo-Junkers-Ring""","""Dresden Ikarusweg""",355.01756923446294,23,1,20.41351023098162
+"""Dresden Löbtau Gröbelstraße""","""Dresden Tharandter Straße""",66.83298186839241,122,1,20.384059469859686
+"""Dresden Neuer Annenfriedhof""","""Dresden Conertplatz""",300.89796494119565,27,1,20.310612633530706
+"""Dresden Hauptbahnhof""","""Dresden Technische Universität""",1150.5976902287714,21,3,20.1354595790035
+"""Dresden Kolpingstraße""","""Dresden Niedergohlis Südstr""",472.33334141735304,17,1,20.074167010237506
+"""Dresden Ikarusweg""","""Dresden Hugo-Junkers-Ring""",355.01756923446294,22,0.9772727272727273,19.98005854761396
+"""Dresden Bf Neustadt (Hansastr)""","""Dresden Anton-/Leipziger Str.""",474.9417493945807,33,2,19.591347162526457
+"""Dresden Postplatz""","""Dresden Webergasse""",286.62112148725635,27,1,19.346925700389804
+"""Dresden Gartenstraße""","""Dresden Schillerstraße""",226.9706769289949,17,0.5,19.292507538964568
+"""Dresden Schillerplatz""","""Dresden Prellerstraße""",513.0319569549085,15,1,19.23869838580907
+"""Dresden Duckwitzstraße""","""Dresden Wilder Mann""",381.55904605224544,59,3,18.759986430902067
+"""Dresden Marienallee""","""Dresden Arno-Holz-Allee""",169.45978071139876,44,1,18.640575878253863
+"""Dresden Zschierener Straße""","""Dresden Meußlitzer Straße""",102.59710463324626,72,1,18.467478833984327
+"""Dresden Postplatz""","""Dresden Reitbahnstraße""",355.55685228966775,41,2,18.222288679845473
+"""Dresden Windmühlenweg""","""Dresden Obergohlis""",419.85137320993596,17,1,17.84368336142228
+"""Dresden Prellerstraße""","""Dresden Lene-Glatzer-Straße""",463.88221100117346,15,1,17.395582912544004
+"""Dresden Schillerstraße""","""Dresden Kolpingstraße""",198.83870445336237,17,0.5,16.901289878535803
+"""Dresden Königsheimplatz""","""Dresden Augsburger Straße""",306.1769885437234,11,0.5,16.839734369904786
+"""Dresden Conertplatz""","""Dresden Neuer Annenfriedhof""",300.89796494119565,22,1,16.54938807176576
+"""Dresden-Neustadt""","""Dresden-Friedrichstadt""",2528.314626853811,10,4,15.801966417836322
+"""Dresden-Friedrichstadt""","""Dresden-Neustadt""",2528.314626853811,10,4,15.801966417836322
+"""Dresden Fährstelle Pillnitz""","""DD Fährstelle Kleinzschachwitz""",167.64989814990312,112,3,15.647323827324293
+"""DD Fährstelle Kleinzschachwitz""","""Dresden Fährstelle Pillnitz""",167.64989814990312,112,3,15.647323827324293
+"""Dresden Hbf (Strehlener Str.)""","""Dresden Uhlandstraße""",434.537189593661,14,1,15.208801635778137
+"""Dresden Fehrmannweg""","""Dresden Gartenstraße""",344.8902861394937,17,1,14.657837160928484
+"""Dresden Fischhausstraße""","""Dresden Jägerpark Heideblick""",524.611183740198,11,1,14.426807552855443
+"""Dresden Tübinger Straße""","""Dresden Achtbeeteweg""",636.2038943491266,9,1,14.314587622855347
+"""Dresden Technische Universität""","""Dresden Hbf (Strehlener Str.)""",1038.9772752969484,22,4,14.285937535333039
+"""Dresden Lene-Glatzer-Straße""","""Dresden Königsheimplatz""",375.90437871848457,15,1,14.09641420194317
+"""Dresden Ammon-/Budapester Str.""","""Dresden Hauptbahnhof""",708.464362358378,63,8,13.947892133930566
+"""Dresden Dungerstraße""","""Dresden Baudissinstraße""",328.13614258472757,17,1,13.945786059850922
+"""Dresden Baudissinstraße""","""Dresden Dungerstraße""",328.13614258472757,17,1,13.945786059850922
+"""Dresden Otto-Schindler-Straße""","""Dresden Pillnitzer Platz""",351.53828346894426,31,2,13.62210848442159
+"""Dresden Am Steinigt""","""Dresden Freiheit""",525.5396179773289,10,1,13.138490449433224
+"""Dresden Tatzberg""","""Dresden Pfotenhauerstraße""",255.10780356583996,20,1,12.755390178291998
+"""Dresden Malterstraße""","""Dresden Neuer Annenfriedhof""",184.10061296981354,27,1,12.426791375462413
+"""Dresden Niedergohlis Dorfstr""","""Dresden Windmühlenweg""",291.1740637235904,17,1,12.374897708252591
+"""Dresden Freiheit""","""Dresden Leutewitz""",982.2442502681813,10,2,12.278053128352266
+"""Dresden-Friedrichstadt""","""Dresden Hbf (Strehlener Str.)""",2643.743735393577,20,11,12.017016979061715
+"""Dresden Freiheit""","""Dresden Am Steinigt""",525.5396179773289,9,1,11.8246414044899
+"""Dresden Saalhausener Straße""","""Dresden Rüdesheimer Straße""",591.2135341699955,8,1,11.824270683399908
+"""Dresden Rüdesheimer Straße""","""Dresden Saalhausener Straße""",591.2135341699955,8,1,11.824270683399908
+"""Dresden Hbf (Strehlener Str.)""","""Dresden-Friedrichstadt""",2643.743735393577,19,11,11.416166130108627
+"""Dresden Leutewitz""","""Dresden Freiheit""",982.2442502681813,9,2,11.050247815517038
+"""Dresden Friedhof Leuben""","""Dresden Rottwerndorfer Straße""",231.4392773822527,19,1,10.993365675657003
+"""Dresden Rottwerndorfer Straße""","""Dresden Friedhof Leuben""",231.4392773822527,19,1,10.993365675657003
+"""Dresden Reichenbachstraße""","""Dresden Hbf (Strehlener Str.)""",483.7458687442593,18,2,10.884282046745835
+"""Dresden Hermann-Michel-Str""","""DD Gewerbegebiet Gittersee""",472.3991009792904,9,1,10.628979772034034
+"""Dresden Neuer Annenfriedhof""","""Dresden Malterstraße""",184.10061296981354,22,1,10.125533713339744
+"""Dresden Baudissinstraße""","""Dresden Peschelstraße""",236.23868239381372,17,1,10.040144001737083
+"""Dresden Peschelstraße""","""Dresden Baudissinstraße""",236.23868239381372,17,1,10.040144001737083
+"""Dresden Stuttgarter Straße""","""Dresden Heilbronner Straße""",438.2547883509123,9,1,9.860732737895527
+"""Dresden Eschebachstraße""","""Dresden Liststraße""",562.1660358030042,7,1,9.837905626552573
+"""Dresden Eisenbahnstraße""","""Dresden Bf Neustadt (Hansastr)""",196.39245971587835,20,1,9.819622985793917
+"""Dresden Körnerplatz""","""DD Obere Station Schwebebahn""",426.8186345945183,43,5,9.176600643782145
+"""DD Obere Station Schwebebahn""","""Dresden Körnerplatz""",426.8186345945183,43,5,9.176600643782145
+"""Dresden Fährstelle Laubegast""","""DD Fährstelle Niederpoyritz""",112.21657004858992,97,3,9.07083941226102
+"""DD Fährstelle Niederpoyritz""","""Dresden Fährstelle Laubegast""",112.21657004858992,97,3,9.07083941226102
+"""Dresden Neubertstraße""","""Dresden Tatzberg""",301.67333740461197,12,1,9.050200122138358
+"""Dresden Fährstelle Johannstadt""","""Dresden Fährstelle Neustadt""",107.36820779325073,100,3,8.947350649437562
+"""Dresden Fährstelle Neustadt""","""Dresden Fährstelle Johannstadt""",107.36820779325073,100,3,8.947350649437562
+"""Dresden Am Hellerrand""","""Dresden Infineon Nord""",709.383428063312,15,3,8.867292850791399
+"""Dresden Infineon Nord""","""Dresden Am Hellerrand""",709.383428063312,15,3,8.867292850791399
+"""DD Gewerbegebiet Gittersee""","""Dresden Stuttgarter Straße""",392.4814455680038,9,1,8.830832525280083
+"""Dresden ElbePark""","""Dresden Riegelplatz""",566.4946911129201,6,1,8.497420366693802
+"""Dresden Riegelplatz""","""Dresden ElbePark""",566.4946911129201,6,1,8.497420366693802
+"""Dresden Tatzberg""","""Dresden Neubertstraße""",301.67333740461197,11,1,8.296016778626829
+"""Dresden Niedergohlis Südstr""","""Dresden Niedergohlis Dorfstr""",192.03669726510628,17,1,8.161559633767018
+"""Dresden Hans-Dankner-Straße""","""Dresden Pirnaischer Platz""",729.4413726774911,13,3,7.902281537339487
+"""Dresden Anton-/Leipziger Str.""","""Dresden Bf Neustadt (Hansastr)""",474.9417493945807,13,2,7.717803427661936
+"""Dresden Coschütz""","""Dresden Tübinger Straße""",440.5787410763951,7,1,7.710127968836915
+"""Dresden Heilbronner Straße""","""Dresden Stuttgarter Straße""",438.2547883509123,7,1,7.669458796140965
+"""DD Gewerbegebiet Gittersee""","""Dresden Hermann-Michel-Str""",472.3991009792904,6,1,7.085986514689355
+"""Dresden Pfotenhauerstraße""","""Dresden Tatzberg""",255.10780356583996,11,1,7.015464598060598
+"""Dresden Stuttgarter Straße""","""DD Gewerbegebiet Gittersee""",392.4814455680038,7,1,6.868425297440067
+"""Dresden Königsheimplatz""","""Dresden Johannstadt""",645.8158733958651,4,1,6.45815873395865
+"""Dresden Prohlis Gleisschleife""","""Dresden Fritz-Meinhardt-Straße""",502.39095762268477,10,2,6.27988697028356
+"""Dresden Zur Steinhöhe""","""Dresden Zum Kraftwerk""",96.82951950057158,23,1,5.567697371282866
+"""Dresden Heilbronner Straße""","""Dresden Tübinger Straße""",243.07806534224432,9,1,5.469256470200497
+"""Dresden Zum Kraftwerk""","""Dresden Zur Steinhöhe""",96.82951950057158,22,1,5.325623572531437
+"""Dresden Gasanstaltstraße""","""Dresden Winterbergstraße""",1053.9895525572517,4,2,5.269947762786258
+"""Dresden, Hbf""","""Dresden, Nürnberger Platz""",1026.5460112598216,6,3,5.132730056299108
+"""Dresden Tübinger Straße""","""Dresden Heilbronner Straße""",243.07806534224432,7,0.9285714285714286,4.581086616065373
+"""Dresden Jägerpark Heideblick""","""Dresden Waldschlößchen""",874.2565149298348,8,4,4.3712825746491735
+"""Dresden Bahnhof Klotzsche""","""Dresden Grüner Weg""",1107.0733176733563,6,4,4.151524941275086
+"""Dresden, Nürnberger Platz""","""Dresden, Hbf""",1026.5460112598216,7,5,3.5929110394093757
+"""Dresden-Niedersedlitz""","""Dresden-Zschachwitz Fritz-Schreiter-Str.""",1755.4867298129423,4,5,3.5109734596258844
+"""Dresden-Zschachwitz Fritz-Schreiter-Str.""","""Dresden-Niedersedlitz""",1755.4867298129423,4,5,3.5109734596258844
+"""Dresden-Strehlen""","""Dresden Hbf (Strehlener Str.)""",2147.9754333427786,5,8,3.3562116145980916
+"""Dresden Grüner Weg""","""Dresden Bahnhof Klotzsche""",1107.0733176733563,6,5,3.321219953020069
+"""Dresden Bahnhof Neustadt""","""Dresden Louisenstraße""",607.8842993275601,2,1,3.0394214966378006
+"""Dresden Beerenhut""","""Dresden Dölzschen""",1506.1843701788646,4,5,3.0123687403577293
+"""Dresden Liststraße""","""Dresden Bf Neustadt (Hansastr)""",1204.0461411984404,2,2,3.0101153529961007
+"""Dresden Hbf (Strehlener Str.)""","""Dresden-Strehlen""",2147.9754333427786,4,8,2.684969291678473
+"""Dresden, Hbf""","""Dresden, Ammon-/Budapester Str""",721.5661388605873,7,5,2.525481486012056
+"""Dresden Fritz-Meinhardt-Straße""","""Dresden Prohlis Gleisschleife""",502.39095762268477,4,2,2.5119547881134237
+"""DD Sankt-Pauli-Friedhof""","""Dresden Liststraße""",1259.5826900741192,3,4,2.3617175438889735
+"""Dresden-Kemnitz Zschonergrundstraße""","""Dresden-Cotta""",1395.5338482364587,2,3,2.325889747060764
+"""Dresden, Ammon-/Budapester Str""","""Dresden, Hbf""",721.5661388605873,6,5,2.164698416581762
+"""Dresden Altmockritz""","""Dresden Bannewitzer Straße""",856.9532096641217,2,2,2.1423830241603037
+"""Dresden-Stetzsch Am Urnenfeld""","""Dresden-Kemnitz Flensburger Straße""",1270.1418405749737,2,3,2.116903067624956
+"""Dresden Eisenbahnstraße""","""Dresden Bahnhof Neustadt""",230.79381473562484,5,2,1.442461342097655
+"""Dresden Bf Neustadt (Hansastr)""","""Dresden Am Zwingerteich""",1605.3988524654317,2,6,1.3378323770545264
+"""Dresden-Kemnitz Flensburger Straße""","""Dresden-Kemnitz Zschonergrundstraße""",521.6803515723775,2,2,1.3042008789309436
+"""Dresden Hauptbahnhof""","""Dresden Uhlandstraße""",507.4881902910284,1,1,1.2687204757275707
+"""Dresden Dölzschener Straße""","""Dresden Würzburger Straße""",487.21055423549404,2,2,1.218026385588735
+"""Dresden Prager Straße""","""Dresden Webergasse""",188.22999730304534,5,2,1.1764374831440334
+"""Dresden-Cotta""","""Dresden-Kemnitz Zschonergrundstraße""",1395.5338482364587,1,3,1.162944873530382
+"""Dresden-Kemnitz Flensburger Straße""","""Dresden-Stetzsch Am Urnenfeld""",1270.1418405749737,1,3,1.058451533812478
+"""Dresden-Neustadt""","""Dresden Flughafen""",6776.344382116203,1,18,0.9411589419605837
+"""Dresden Hauptbahnhof""","""Dresden Albertplatz""",2830.3898069721977,1,8,0.8844968146788117
+"""Dresden Ammon-/Budapester Str.""","""Dresden Pirnaischer Platz""",1404.3683266101991,1,4,0.8777302041313744
+"""Dresden Altkaditz""","""Dresden Seewiesenweg""",692.8423221798291,1,2,0.8660529027247863
+"""Dresden Wölfnitz""","""Dresden Julius-Vahlteich-Str.""",144.02054161406423,2,1,0.7201027080703211
+"""Dresden-Kemnitz Zschonergrundstraße""","""Dresden-Kemnitz Flensburger Straße""",521.6803515723775,1,2,0.6521004394654718
+"""Dresden Uhlandstraße""","""Dresden Hauptbahnhof""",507.4881902910284,1,2,0.6343602378637854
+"""Dresden Südhöhe""","""Dresden Helmholtzstraße""",757.6249153039456,1,3,0.6313540960866213
+"""Dresden Amalie-Dietrich-Platz""","""Dresden Wölfnitz""",376.16520912859295,1,2,0.47020651141074116
+"""DD Gewerbegebiet Gittersee""","""Dresden Rathausstraße""",139.61160091607903,1,1,0.34902900229019757

@@ -1,0 +1,84 @@
+Knoten Einfügen:
+
+LOAD CSV WITH HEADERS FROM 'file:///Dresden_Knoten_basic.csv' AS row
+MERGE (n:Stop {id: toInteger(row.NodeID)})
+SET n.name = trim(REPLACE(row.LocationName, '\"', '')),
+    n.loc = point({
+        srid: 4326,
+        x: toFloat(split(split(row.Location, 'x:')[1], ',')[0]),
+        y: toFloat(split(split(row.Location, 'y:')[1], '}')[0])
+    })
+RETURN n.id AS NodeID, n.name AS LocationName, n.loc AS Location
+ORDER BY n.id;
+
+Kanten Einfügen:
+LOAD CSV WITH HEADERS FROM 'file:///Dresden_Kanten_basic.csv' AS row
+MATCH (source:Stop {name: REPLACE(row.Source_Node, '\"', '')}), 
+      (target:Stop {name: REPLACE(row.Target_Node, '\"', '')})
+MERGE (source)-[r:CONNECTED_TO]->(target)
+SET r.distance = toFloat(row.Distance),
+    r.anzahl_fahrten = toInteger(row.Anzahl_Fahrten),
+    r.mittlere_fahrzeit = toInteger(row.Mittlere_Fahrzeit),
+    r.kanten_gewicht = toFloat(row.Kanten_Gewicht)
+RETURN source.name, target.name, r.kanten_gewicht;
+
+-------------------------------------------------------------------------------------------------------------------
+gds Graphen erstellen:
+CALL gds.graph.project(
+  'myGraph',                       // Name des Graphen
+  'Stop',                           // Knoten-Label
+  'CONNECTED_TO',                   // Kanten-Typ (ersetze durch den tatsächlichen Kanten-Typ)
+  {
+    relationshipProperties: ['kanten_gewicht']  // Bezieht sich auf die Kanten-Eigenschaft 'kanten_gewicht'
+  }
+)
+YIELD graphName, nodeCount, relationshipCount
+RETURN graphName, nodeCount, relationshipCount;
+
+
+
+-------------------------------------------------------------------------------------------------------------------
+Pagerank_ohne Gewicht
+
+CALL gds.pageRank.stream('myGraph', {
+  maxIterations: 1000,
+  dampingFactor: 0.95,
+  relationshipWeightProperty: 'kanten_gewicht'
+})
+YIELD nodeId, score
+MATCH (n) WHERE id(n) = nodeId
+SET n.pagerank_straight = score
+RETURN n.name AS Node_Name, n.pagerank AS PageRank_Score
+ORDER BY PageRank_Score DESC;
+------------------------------------------------------------------------------------------------------------------
+
+Pagerank_mit_Gewicht
+
+CALL gds.pageRank.stream('myGraph', {
+  maxIterations: 1000,
+  dampingFactor: 0.95
+})
+YIELD nodeId, score
+MATCH (n) WHERE id(n) = nodeId
+SET pagerank_weight = score
+RETURN n.name AS Node_Name, n.pagerank AS PageRank_Score
+ORDER BY PageRank_Score DESC;
+
+
+-------------------------------------------------------------------------------------------
+
+Ausgabe:
+
+MATCH (n)
+RETURN n.name AS Name, 
+       n.id AS ID, 
+       n.loc AS Location,
+       n.pagerank_straight AS PageRank_Straight, 
+       n.pagerank_weight AS PageRank_Weight
+ORDER BY n.pagerank_weight DESC;
+
+---------
+MATCH (n:Stop)
+WHERE NOT (n)-[]->() AND NOT ()-[:CONNECTED_TO]->(n)
+RETURN n.name AS Node_Name, n.id AS Node_ID, n.pagerank_straight AS PageRank_Straight, n.pagerank_weight AS PageRank_Weight, n.loc AS Location
+ORDER BY Node_ID
